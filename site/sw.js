@@ -1,9 +1,9 @@
 // Offline support. App shell: cache-first. Data: network-first, falling back to the
 // last cached copy. The UI labels cached data by its own as-of time, never as fresh.
-const VERSION = 'mf-v1';
+const VERSION = 'mf-v2';
 const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/lib/dom.js', 'js/lib/format.js', 'js/lib/store.js', 'js/lib/data.js',
   'js/lib/market-hours.js', 'js/lib/ui.js', 'js/lib/terms.js', 'js/lib/charts.js', 'js/views/today.js', 'js/views/quiz.js', 'js/views/markets.js',
-  'js/views/sector.js', 'js/views/earnings.js', 'js/views/learn.js', 'js/views/about.js', 'content/sectors.json', 'content/glossary.json',
+  'js/views/sector.js', 'js/views/earnings.js', 'js/views/learn.js', 'js/views/about.js', 'js/views/review.js', 'js/views/predictions.js', 'content/sectors.json', 'content/glossary.json',
   'content/lessons.json', 'fonts/geist.woff2', 'fonts/newsreader.woff2', 'icons/icon.svg', 'manifest.webmanifest'];
 
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });

@@ -5,12 +5,16 @@ import * as store from '../lib/store.js';
 import { allTerms, getTerm, rich } from '../lib/terms.js';
 import { state, saveBtn, pageHead, loading } from '../lib/ui.js';
 import { quizBlock, question } from './quiz.js';
+import { reviewCard } from './review.js';
+import { dueCard } from './predictions.js';
 
 export async function render(root, [sub, id]) {
   if (sub === 'lesson') return lesson(root, id);
   if (sub === 'glossary') return glossary(root, id);
   if (sub === 'saved') return saved(root);
   if (sub === 'journal') return journalView(root);
+  if (sub === 'review') return (await import('./review.js')).render(root);
+  if (sub === 'predictions') return (await import('./predictions.js')).render(root);
   return hub(root);
 }
 
@@ -20,6 +24,8 @@ async function hub(root) {
   const L = data?.lessons || [];
   const done = L.filter((l) => store.lessons.done(l.id)).length;
   root.replaceChildren(pageHead('Learn', 'Short lessons, a daily check, the glossary, and your own notes.'));
+  const dues = [dueCard(), reviewCard()].filter(Boolean);
+  if (dues.length) root.append(h('div', { class: 'navcards' }, dues));
   root.append(await quizBlock());
   root.append(h('section', { class: 'card', 'aria-labelledby': 'les-h' },
     h('h2', { id: 'les-h' }, 'Teach me this'),
@@ -29,10 +35,15 @@ async function hub(root) {
       h('span', { class: 'l-title' }, l.title), h('span', { class: 'muted small' }, `${l.minutes} min`), icon('chevron', { size: 16 })))))));
   const nav = (href, ic, title, text) => h('a', { class: 'navcard', href }, icon(ic, { size: 22 }), h('span', null, h('b', null, title), h('span', { class: 'muted small' }, text)), icon('chevron', { size: 16 }));
   root.append(h('div', { class: 'navcards' },
-    nav('#/learn/glossary', 'search', 'Glossary', `${allTerms().length} terms with examples`),
+    nav('#/learn/glossary', 'search', 'Glossary', `${allTerms().length} terms${newCount() ? `, ${newCount()} new this week` : ' with examples'}`),
+    nav('#/learn/predictions', 'markets', 'Prediction log', `${plural(store.predictions.all().length, 'call', 'calls')} so far`),
+    nav('#/learn/review', 'refresh', 'Review', `${plural(Object.keys(store.review.all()).length, 'term', 'terms')} in your queue`),
     nav('#/learn/saved', 'bookmark', 'Watchlist', `${plural(store.watch.all().length, 'saved item', 'saved items')}`),
     nav('#/learn/journal', 'pen', 'Learning journal', `${plural(store.journal.all().length, 'note', 'notes')}, kept on this device`)));
 }
+
+const isNew = (t) => t.addedOn && (Date.now() - new Date(t.addedOn + 'T12:00').getTime()) / 864e5 <= 7;
+const newCount = () => allTerms().filter(isNew).length;
 
 async function lesson(root, id) {
   const { data } = await loadContent('lessons');
@@ -70,9 +81,10 @@ function glossary(root, id) {
 
 function entry(t, open) {
   return h('details', { class: 'gentry', id: `g-${t.id}`, open: open || null },
-    h('summary', null, h('span', { class: 'g-term' }, t.term), h('span', { class: 'g-short' }, t.short)),
+    h('summary', null, h('span', { class: 'g-term' }, t.term, isNew(t) ? h('span', { class: 'badge t-live', title: `Added ${t.addedOn} from the daily briefing` }, 'New') : null), h('span', { class: 'g-short' }, t.short)),
     h('div', { class: 'g-body' }, h('p', null, t.long), h('p', { class: 'def-ex' }, h('b', null, 'Example. '), t.example),
       t.related?.length ? h('p', { class: 'small' }, 'Related: ', t.related.map(getTerm).filter(Boolean).map((r, i) => [i ? ', ' : '', h('a', { href: `#/learn/glossary/${r.id}` }, r.term)])) : null,
+      t.addedOn ? h('p', { class: 'muted small' }, `Added ${new Date(t.addedOn + 'T12:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })} from the daily briefing.`) : null,
       saveBtn('term', t.id, t.term)));
 }
 

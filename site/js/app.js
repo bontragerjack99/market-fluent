@@ -65,7 +65,7 @@ async function paintStatus() {
 async function refresh(btn) {
   btn.disabled = true; btn.classList.add('spin');
   clearMemo();
-  try { await Promise.all(['briefing', 'market', 'earnings', 'earnings-notes', 'quiz'].map((n) => loadData(n, { force: true }))); } catch { /* states render per view */ }
+  try { await Promise.all(['briefing', 'market', 'earnings', 'earnings-notes', 'quiz', 'glossary-added'].map((n) => loadData(n, { force: true }))); } catch { /* states render per view */ }
   await paintStatus(); await route();
   btn.disabled = false; btn.classList.remove('spin');
 }

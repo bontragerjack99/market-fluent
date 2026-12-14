@@ -5,6 +5,9 @@ import { marketStatus } from '../lib/market-hours.js';
 import { rich } from '../lib/terms.js';
 import { badge, change, sourceLine, state, demoBanner, saveBtn, loading } from '../lib/ui.js';
 import { quizBlock } from './quiz.js';
+import { reviewCard } from './review.js';
+import { dueCard, predictionForm } from './predictions.js';
+import * as store from '../lib/store.js';
 
 const CONF = {
   'well-supported': { label: 'Well supported', cls: 'c-strong', help: 'Timing, primary sources, and related markets line up.' },
@@ -52,6 +55,15 @@ function takeaway(t, srcMap) {
     t.learn ? h('a', { class: 'teach', href: `#/learn/lesson/${t.learn}` }, icon('learn', { size: 18 }), 'Teach me this', icon('chevron', { size: 16 })) : null);
 }
 
+async function callCard() {
+  const today = store.predictions.all().find((p) => store.localDay(new Date(p.made)) === store.localDay());
+  if (today) return h('a', { class: 'callmade', href: '#/learn/predictions' }, icon('check', { size: 16 }), h('span', null, h('b', null, "Today's call: "), today.text));
+  const body = h('div');
+  const d = h('details', { class: 'card call' }, h('summary', null, h('span', null, h('b', null, 'Make your call first'), h('span', { class: 'muted small' }, 'One line on what you expect this week, before you read the briefing.')), icon('chevron', { size: 16 })), body);
+  d.addEventListener('toggle', async () => { if (d.open && !body.firstChild) body.append(await predictionForm({ compact: true, onSaved: () => setTimeout(async () => d.replaceWith(await callCard()), 900) })); }, { once: false });
+  return d;
+}
+
 export async function render(root) {
   root.append(loading('Loading briefing'));
   const [b, m] = await Promise.all([loadData('briefing'), loadData('market')]);
@@ -63,6 +75,9 @@ export async function render(root) {
     root.append(statusStrip(now), state('error', "Couldn't load today's briefing", `The briefing file didn't load (${b.error}). If you're offline, reopen the app when you're back online.`, h('button', { class: 'btn', type: 'button', onclick: () => location.reload() }, 'Try again')));
     return;
   }
+  const dues = [dueCard(), reviewCard()].filter(Boolean);
+  if (dues.length) root.append(h('div', { class: 'navcards' }, dues));
+  root.append(await callCard());
   const B = b.data, meta = B.meta || {};
   const health = fileHealth(meta, now);
   root.append(

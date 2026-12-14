@@ -39,11 +39,27 @@ else {
     for (const s of t.sources || []) if (!ids.has(s)) bad('briefing.json', `takeaway ${t.id} cites unknown source ${s}`);
   }
   for (const [sec, items] of Object.entries(b.sectorNews || {})) for (const n of items) for (const s of n.sources || []) if (!ids.has(s)) bad('briefing.json', `sectorNews.${sec} cites unknown source ${s}`);
-  const terms = new Set(((await readJSON('../content/glossary.json'))?.terms || []).map((t) => t.id));
+  const terms = new Set([...((await readJSON('../content/glossary.json'))?.terms || []), ...((await readJSON('glossary-added.json'))?.terms || [])].map((t) => t.id));
   for (const p of b.summary || []) for (const [, id] of p.matchAll(/\[\[([a-z0-9-]+)\|/g)) if (!terms.has(id)) bad('briefing.json', `unknown glossary term [[${id}]]`);
 }
 
+// Terms the daily briefing adds to the glossary
+const core = new Set(((await readJSON('../content/glossary.json'))?.terms || []).map((t) => t.id));
+const ga = await readJSON('glossary-added.json');
+if (!ga) bad('glossary-added.json', 'missing or invalid JSON');
+const seen = new Set();
+for (const t of ga?.terms || []) {
+  if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(t.id || '')) bad('glossary-added.json', `bad id "${t.id}"`);
+  if (core.has(t.id) || seen.has(t.id)) bad('glossary-added.json', `duplicate term id ${t.id}`);
+  seen.add(t.id);
+  for (const k of ['term', 'short', 'long', 'example']) if (!t[k]) bad('glossary-added.json', `${t.id} missing ${k}`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(t.addedOn || '')) bad('glossary-added.json', `${t.id} needs addedOn as YYYY-MM-DD`);
+  for (const r of t.related || []) if (!core.has(r) && !(ga.terms || []).some((x) => x.id === r)) bad('glossary-added.json', `${t.id} relates to unknown term ${r}`);
+}
+
 const q = await readJSON('quiz.json');
+const allTerms = new Set([...core, ...seen]);
+for (const [i, x] of (q?.questions || []).entries()) if (x.term && !allTerms.has(x.term)) bad('quiz.json', `question ${i} uses unknown term ${x.term}`);
 for (const [i, x] of (q?.questions || []).entries()) if (!(x.answer >= 0 && x.answer < x.choices.length)) bad('quiz.json', `question ${i} answer index out of range`);
 
 const e = await readJSON('earnings.json');

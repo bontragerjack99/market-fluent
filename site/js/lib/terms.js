@@ -1,13 +1,15 @@
 // Inline jargon: text like "the [[yield-curve|yield curve]] flattened" becomes an
 // expandable definition right below the paragraph (no modal).
 import { h, icon } from './dom.js';
-import { loadContent } from './data.js';
+import { loadContent, loadData } from './data.js';
 import { saveBtn } from './ui.js';
 
 let glossary = new Map();
 export async function initTerms() {
-  const { data } = await loadContent('glossary');
+  // Core terms ship with the app; the daily briefing adds new ones to data/glossary-added.json.
+  const [{ data }, added] = await Promise.all([loadContent('glossary'), loadData('glossary-added')]);
   glossary = new Map((data?.terms || []).map((t) => [t.id, t]));
+  for (const t of added.data?.terms || []) if (t?.id && !glossary.has(t.id)) glossary.set(t.id, { related: [], ...t });
   return glossary;
 }
 export const getTerm = (id) => glossary.get(id);

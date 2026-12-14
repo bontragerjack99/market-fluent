@@ -19,8 +19,9 @@ export function question(q, key, idx) {
     });
     const ok = i === q.answer;
     fb.replaceChildren(h('p', { class: ok ? 'fb-ok' : 'fb-no' }, ok ? 'Correct. ' : 'Not quite. ', q.why),
+      !ok && q.term && !silent ? h('p', { class: 'muted small' }, 'Added to your review queue. It comes back tomorrow.') : null,
       q.term ? h('a', { href: `#/learn/glossary/${q.term}` }, 'Review the term') : null);
-    if (!silent) store.quiz.set(key, i);
+    if (!silent) { store.quiz.set(key, i); if (!ok && q.term) store.review.missed(q.term); }
   }
   box.append(h('div', { class: 'choices' }, btns), fb);
   if (saved != null) pick(saved, true);
