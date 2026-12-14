@@ -1,7 +1,7 @@
 {
  "meta": {
   "mode": "live",
-  "generatedAt": "2026-12-14T20:23:15.908Z",
+  "generatedAt": "2026-12-14T23:00:16.982Z",
   "generator": "scripts/fetch-earnings.mjs",
   "status": "ok"
  },
@@ -10,15 +10,6 @@
   "note": "Consensus estimates aggregated by Finnhub. Other providers may differ."
  },
  "upcoming": [
-  {
-   "ticker": "ORCL",
-   "company": "Oracle Corporation",
-   "date": "2026-12-14",
-   "hour": "amc",
-   "epsEstimate": 1.9322,
-   "revenueEstimate": 21741804991,
-   "dataType": "eod"
-  },
   {
    "ticker": "GIS",
    "company": "General Mills Inc",
@@ -164,5 +155,29 @@
    "dataType": "eod"
   }
  ],
- "reported": []
+ "reported": [
+  {
+   "ticker": "ORCL",
+   "company": "Oracle Corporation",
+   "period": "Q2 2027",
+   "reportedAt": "2026-12-14T12:00:00Z",
+   "reportedDateOnly": true,
+   "hour": "amc",
+   "dataType": "eod",
+   "figures": {
+    "revenue": {
+     "actual": 22089000000,
+     "estimate": 21741804991
+    },
+    "eps": {
+     "actual": 2.04,
+     "estimate": 1.9322,
+     "basis": "as reported by Finnhub, usually adjusted"
+    }
+   },
+   "links": {
+    "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ORCL&type=8-K&dateb=&owner=include&count=10"
+   }
+  }
+ ]
 }
