@@ -30,7 +30,7 @@ const AV_PROXIES = [
 const SECTORS = { tech: 'XLK', fin: 'XLF', health: 'XLV', discr: 'XLY', staples: 'XLP', energy: 'XLE', indust: 'XLI', mat: 'XLB', util: 'XLU', re: 'XLRE', comm: 'XLC' };
 const LOOKBACK = { '1D': 1, '1W': 5, '1M': 21, '3M': 63 };
 
-const diff = (kind, a, b) => (a == null || b == null ? null : kind === 'pct' ? ((a - b) / b) * 100 : kind === 'bp' ? Math.round((a - b) * 100) : +(a - b).toFixed(2));
+const diff = (kind, a, b) => (a == null || b == null ? null : kind === 'pct' ? +(((a - b) / b) * 100).toFixed(3) : kind === 'bp' ? Math.round((a - b) * 100) : +(a - b).toFixed(2));
 const errors = [];
 
 async function fred([id, label, group, series, unit, kind, term]) {
@@ -39,7 +39,7 @@ async function fred([id, label, group, series, unit, kind, term]) {
   const obs = (j.observations || []).filter((o) => o.value !== '.').map((o) => ({ d: o.date, v: +o.value }));
   if (obs.length < 2) throw new Error(`not enough observations for ${series}`);
   return { id, label, group, unit, term, value: obs[0].v, change: diff(kind, obs[0].v, obs[1].v), changeKind: kind, week: obs[5] ? diff(kind, obs[0].v, obs[5].v) : null,
-    asOf: nyClose(obs[0].d), dataType: 'eod', source: { ...FRED_SRC, url: FRED_SRC.url + series }, decimals: 2 };
+    asOf: nyClose(obs[0].d), dataType: ['DTWEXBGS', 'DCOILWTICO'].includes(series) ? 'official' : 'eod', source: { ...FRED_SRC, url: FRED_SRC.url + series }, decimals: 2 };
 }
 
 async function avDaily(symbol) {
@@ -68,7 +68,10 @@ if (SOURCES.has('fred') && FRED_KEY) {
     try { out.indicators.push(await fred(s)); live = true; } catch (e) { const k = keep(oldInd[s[0]], s[0], redact(e.message, FRED_KEY)); if (k) out.indicators.push(k); else errors.push(`${s[0]}: ${redact(e.message, FRED_KEY)}`); }
     await sleep(600);
   }
-} else for (const s of FRED_SERIES) if (oldInd[s[0]]) out.indicators.push(oldInd[s[0]]);
+} else {
+  if (SOURCES.has('fred')) errors.push('FRED_API_KEY is not set');
+  for (const s of FRED_SERIES) if (oldInd[s[0]]) out.indicators.push(oldInd[s[0]]);
+}
 
 if (SOURCES.has('av') && AV_KEY) {
   const pull = async (sym) => { const r = await avDaily(sym); await sleep(13000); return r; };
@@ -77,7 +80,7 @@ if (SOURCES.has('av') && AV_KEY) {
       const r = await pull(sym);
       out.indicators.push({ id, label, group, unit: 'USD per share', term, proxy, value: r.rows[0].c, change: r.returns['1D'], changeKind: 'pct', week: r.returns['1W'], asOf: r.asOf, dataType: 'eod', source: AV_SRC, decimals: 2 });
       live = true;
-    } catch (e) { const k = keep(oldInd[id], id, redact(e.message, AV_KEY)); if (k) out.indicators.push(k); }
+    } catch (e) { const k = keep(oldInd[id], id, redact(e.message, AV_KEY)); if (k) out.indicators.push(k); else { errors.push(`${sym}: ${redact(e.message, AV_KEY)}`); if (oldInd[id]) out.indicators.push(oldInd[id]); } }
   }
   for (const [key, sym, label] of [['benchmark', 'SPY', 'S&P 500 (SPY)'], ['equalWeight', 'RSP', 'S&P 500 Equal Weight (RSP)']]) {
     try { const r = await pull(sym); out[key] = { etf: sym, label, returns: r.returns, asOf: r.asOf, dataType: 'eod', source: AV_SRC }; }
@@ -85,9 +88,10 @@ if (SOURCES.has('av') && AV_KEY) {
   }
   for (const [id, etf] of Object.entries(SECTORS)) {
     try { const r = await pull(etf); out.sectors.push({ id, etf, returns: r.returns, asOf: r.asOf, dataType: 'eod', source: AV_SRC }); }
-    catch (e) { const k = keep(oldSec[id], id, redact(e.message, AV_KEY)); out.sectors.push(k || oldSec[id]); }
+    catch (e) { const k = keep(oldSec[id], id, redact(e.message, AV_KEY)); if (!k) errors.push(`${etf}: ${redact(e.message, AV_KEY)}`); out.sectors.push(k || oldSec[id]); }
   }
 } else {
+  if (SOURCES.has('av')) errors.push('ALPHAVANTAGE_API_KEY is not set, so sector and ETF values are still demo');
   for (const [id] of AV_PROXIES) if (oldInd[id]) out.indicators.push(oldInd[id]);
   out.sectors = old.sectors || [];
 }

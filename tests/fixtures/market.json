@@ -1,0 +1,430 @@
+{
+ "meta": {
+  "mode": "demo",
+  "generatedAt": "2026-12-14T11:00:00Z",
+  "status": "ok",
+  "generator": "demo",
+  "message": "Demo values. Add free API keys to switch to real data."
+ },
+ "indicators": [
+  {
+   "id": "spx",
+   "label": "S&P 500",
+   "group": "equities",
+   "value": 6812.4,
+   "unit": "index points",
+   "change": -0.42,
+   "changeKind": "pct",
+   "week": 0.9,
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "FRED (St. Louis Fed)",
+    "url": "https://fred.stlouisfed.org/"
+   },
+   "proxy": null,
+   "term": "index",
+   "decimals": 2
+  },
+  {
+   "id": "ndx",
+   "label": "Nasdaq Composite",
+   "group": "equities",
+   "value": 23140.2,
+   "unit": "index points",
+   "change": -0.71,
+   "changeKind": "pct",
+   "week": 1.3,
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "FRED (St. Louis Fed)",
+    "url": "https://fred.stlouisfed.org/"
+   },
+   "proxy": null,
+   "term": "index",
+   "decimals": 2
+  },
+  {
+   "id": "dji",
+   "label": "Dow Jones Industrial Average",
+   "group": "equities",
+   "value": 48210.6,
+   "unit": "index points",
+   "change": 0.12,
+   "changeKind": "pct",
+   "week": 0.4,
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "FRED (St. Louis Fed)",
+    "url": "https://fred.stlouisfed.org/"
+   },
+   "proxy": null,
+   "term": "index",
+   "decimals": 2
+  },
+  {
+   "id": "rut",
+   "label": "Russell 2000 (IWM ETF)",
+   "group": "equities",
+   "value": 246.31,
+   "unit": "USD per share",
+   "change": 0.85,
+   "changeKind": "pct",
+   "week": 2.1,
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "Alpha Vantage (end-of-day)",
+    "url": "https://www.alphavantage.co/"
+   },
+   "proxy": "IWM ETF price used as a proxy for the Russell 2000 index.",
+   "term": "small-cap",
+   "decimals": 2
+  },
+  {
+   "id": "us10y",
+   "label": "10-year Treasury yield",
+   "group": "rates",
+   "value": 4.18,
+   "unit": "percent",
+   "change": 3,
+   "changeKind": "bp",
+   "week": -6,
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "FRED (St. Louis Fed)",
+    "url": "https://fred.stlouisfed.org/"
+   },
+   "proxy": null,
+   "term": "treasury-yield",
+   "decimals": 2
+  },
+  {
+   "id": "us2y",
+   "label": "2-year Treasury yield",
+   "group": "rates",
+   "value": 3.61,
+   "unit": "percent",
+   "change": -2,
+   "changeKind": "bp",
+   "week": -11,
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "FRED (St. Louis Fed)",
+    "url": "https://fred.stlouisfed.org/"
+   },
+   "proxy": null,
+   "term": "treasury-yield",
+   "decimals": 2
+  },
+  {
+   "id": "curve",
+   "label": "2s10s spread",
+   "group": "rates",
+   "value": 0.57,
+   "unit": "percentage points",
+   "change": 5,
+   "changeKind": "bp",
+   "week": 5,
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "FRED (St. Louis Fed)",
+    "url": "https://fred.stlouisfed.org/"
+   },
+   "proxy": null,
+   "term": "yield-curve",
+   "decimals": 2
+  },
+  {
+   "id": "usd",
+   "label": "U.S. dollar (broad index)",
+   "group": "fx",
+   "value": 119.84,
+   "unit": "index (Jan 2006 = 100)",
+   "change": -0.21,
+   "changeKind": "pct",
+   "week": -0.6,
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "FRED (St. Louis Fed)",
+    "url": "https://fred.stlouisfed.org/"
+   },
+   "proxy": null,
+   "term": "dollar-index",
+   "decimals": 2
+  },
+  {
+   "id": "wti",
+   "label": "WTI crude oil",
+   "group": "commodities",
+   "value": 63.42,
+   "unit": "USD per barrel",
+   "change": 1.64,
+   "changeKind": "pct",
+   "week": 3.2,
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "FRED (St. Louis Fed)",
+    "url": "https://fred.stlouisfed.org/"
+   },
+   "proxy": null,
+   "term": "wti",
+   "decimals": 2
+  },
+  {
+   "id": "gold",
+   "label": "Gold (GLD ETF)",
+   "group": "commodities",
+   "value": 388.15,
+   "unit": "USD per share",
+   "change": 0.37,
+   "changeKind": "pct",
+   "week": 1.1,
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "Alpha Vantage (end-of-day)",
+    "url": "https://www.alphavantage.co/"
+   },
+   "proxy": "GLD ETF price used as a proxy for gold. Free sources do not offer a spot gold price.",
+   "term": "commodity",
+   "decimals": 2
+  },
+  {
+   "id": "vix",
+   "label": "VIX",
+   "group": "volatility",
+   "value": 16.8,
+   "unit": "index (annualized %)",
+   "change": 1.1,
+   "changeKind": "abs",
+   "week": -0.9,
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "FRED (St. Louis Fed)",
+    "url": "https://fred.stlouisfed.org/"
+   },
+   "proxy": null,
+   "term": "vix",
+   "decimals": 2
+  }
+ ],
+ "benchmark": {
+  "etf": "SPY",
+  "label": "S&P 500 (SPY)",
+  "returns": {
+   "1D": -0.4,
+   "1W": 0.9,
+   "1M": 2.0,
+   "3M": 4.6
+  },
+  "asOf": "2026-12-11T21:00:00Z",
+  "dataType": "demo",
+  "source": {
+   "name": "Alpha Vantage (end-of-day)",
+   "url": "https://www.alphavantage.co/"
+  }
+ },
+ "equalWeight": {
+  "etf": "RSP",
+  "label": "S&P 500 Equal Weight (RSP)",
+  "returns": {
+   "1D": 0.31,
+   "1W": 1.5,
+   "1M": 2.6,
+   "3M": 3.0
+  },
+  "asOf": "2026-12-11T21:00:00Z",
+  "dataType": "demo",
+  "source": {
+   "name": "Alpha Vantage (end-of-day)",
+   "url": "https://www.alphavantage.co/"
+  }
+ },
+ "sectors": [
+  {
+   "id": "tech",
+   "etf": "XLK",
+   "returns": {
+    "1D": -1.1,
+    "1W": 0.6,
+    "1M": 2.4,
+    "3M": 6.1
+   },
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "Alpha Vantage (end-of-day)",
+    "url": "https://www.alphavantage.co/"
+   }
+  },
+  {
+   "id": "fin",
+   "etf": "XLF",
+   "returns": {
+    "1D": 0.55,
+    "1W": 1.4,
+    "1M": 3.1,
+    "3M": 4.0
+   },
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "Alpha Vantage (end-of-day)",
+    "url": "https://www.alphavantage.co/"
+   }
+  },
+  {
+   "id": "health",
+   "etf": "XLV",
+   "returns": {
+    "1D": 0.31,
+    "1W": 1.9,
+    "1M": 4.2,
+    "3M": 7.5
+   },
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "Alpha Vantage (end-of-day)",
+    "url": "https://www.alphavantage.co/"
+   }
+  },
+  {
+   "id": "discr",
+   "etf": "XLY",
+   "returns": {
+    "1D": -0.62,
+    "1W": 0.2,
+    "1M": -0.8,
+    "3M": 1.9
+   },
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "Alpha Vantage (end-of-day)",
+    "url": "https://www.alphavantage.co/"
+   }
+  },
+  {
+   "id": "staples",
+   "etf": "XLP",
+   "returns": {
+    "1D": 0.18,
+    "1W": 0.9,
+    "1M": 1.2,
+    "3M": -1.4
+   },
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "Alpha Vantage (end-of-day)",
+    "url": "https://www.alphavantage.co/"
+   }
+  },
+  {
+   "id": "energy",
+   "etf": "XLE",
+   "returns": {
+    "1D": 1.42,
+    "1W": 3.6,
+    "1M": 5.0,
+    "3M": 2.2
+   },
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "Alpha Vantage (end-of-day)",
+    "url": "https://www.alphavantage.co/"
+   }
+  },
+  {
+   "id": "indust",
+   "etf": "XLI",
+   "returns": {
+    "1D": 0.47,
+    "1W": 1.6,
+    "1M": 3.4,
+    "3M": 5.2
+   },
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "Alpha Vantage (end-of-day)",
+    "url": "https://www.alphavantage.co/"
+   }
+  },
+  {
+   "id": "mat",
+   "etf": "XLB",
+   "returns": {
+    "1D": 0.66,
+    "1W": 2.2,
+    "1M": 2.9,
+    "3M": 1.1
+   },
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "Alpha Vantage (end-of-day)",
+    "url": "https://www.alphavantage.co/"
+   }
+  },
+  {
+   "id": "util",
+   "etf": "XLU",
+   "returns": {
+    "1D": 0.09,
+    "1W": -0.4,
+    "1M": -1.9,
+    "3M": 3.0
+   },
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "Alpha Vantage (end-of-day)",
+    "url": "https://www.alphavantage.co/"
+   }
+  },
+  {
+   "id": "re",
+   "etf": "XLRE",
+   "returns": {
+    "1D": 0.24,
+    "1W": 0.8,
+    "1M": -0.6,
+    "3M": -2.3
+   },
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "Alpha Vantage (end-of-day)",
+    "url": "https://www.alphavantage.co/"
+   }
+  },
+  {
+   "id": "comm",
+   "etf": "XLC",
+   "returns": {
+    "1D": -0.35,
+    "1W": 1.1,
+    "1M": 1.6,
+    "3M": 8.9
+   },
+   "asOf": "2026-12-11T21:00:00Z",
+   "dataType": "demo",
+   "source": {
+    "name": "Alpha Vantage (end-of-day)",
+    "url": "https://www.alphavantage.co/"
+   }
+  }
+ ]
+}

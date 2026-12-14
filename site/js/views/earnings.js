@@ -60,7 +60,7 @@ export async function render(root) {
 
   const estSrc = E.estimateSource?.name || 'source unknown';
   root.append(h('section', { 'aria-labelledby': 'rep-h' }, h('h2', { id: 'rep-h', class: 'sec-h' }, 'Recently reported'),
-    E.reported?.length ? E.reported.map((r) => reportCard(r, sectors, estSrc)) : state('empty', 'No reports in the last 24 hours', 'Earnings cluster in a few busy weeks each quarter. Check the upcoming list.')));
+    E.reported?.length ? E.reported.map((r) => reportCard(r, sectors, estSrc)) : state('empty', 'No large-company reports in the past 2 days', 'Earnings cluster in a few busy weeks each quarter. Check the upcoming list.')));
 
   const byDate = new Map();
   for (const u of E.upcoming || []) { if (!byDate.has(u.date)) byDate.set(u.date, []); byDate.get(u.date).push(u); }

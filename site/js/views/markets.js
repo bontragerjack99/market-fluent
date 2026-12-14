@@ -74,6 +74,7 @@ export async function render(root) {
   const M = m.data, sectors = sc.data?.sectors || [];
   const health = fileHealth(M.meta);
   if (M.meta?.mode === 'demo') root.append(demoBanner(M.meta.message));
+  else if (M.meta?.mode === 'mixed') root.append(demoBanner('Some values below are still demo values because a data source is not connected yet. Each one is tagged Demo.'));
   else if (!health.ok) root.append(state('error', 'Market data is out of date', `${health.text}. Showing the last successful update from ${dateTime(M.meta.generatedAt)}.`));
   root.append(statusStrip());
 

@@ -8,6 +8,13 @@ const SHOTS = new URL('./screenshots/', import.meta.url).pathname;
 const srv = await serve(PORT);
 await mkdir(SHOTS, { recursive: true });
 const browser = await chromium.launch();
+// Tests run against the demo fixtures so results don't depend on today's live data.
+const FIX = new URL('./fixtures/', import.meta.url).pathname;
+const { readFile } = await import('node:fs/promises');
+const useFixtures = (ctx) => ctx.route('**/data/*.json', async (r) => {
+  const name = new URL(r.request().url()).pathname.split('/').pop();
+  try { await r.fulfill({ contentType: 'application/json', body: await readFile(FIX + name, 'utf8') }); } catch { await r.continue(); }
+});
 let fails = 0;
 const ok = (cond, msg) => { console.log(`${cond ? '✓' : '✗'} ${msg}`); if (!cond) fails++; };
 
@@ -16,7 +23,8 @@ const ROUTES = ['#/', '#/markets', '#/sector/energy', '#/earnings', '#/learn', '
 
 for (const [name, w, hgt] of SIZES) {
   for (const scheme of ['light', 'dark']) {
-    const ctx = await browser.newContext({ viewport: { width: w, height: hgt }, deviceScaleFactor: 2, colorScheme: scheme, isMobile: w < 900, hasTouch: w < 900 });
+    const ctx = await browser.newContext({ viewport: { width: w, height: hgt }, deviceScaleFactor: 2, colorScheme: scheme, isMobile: w < 900, hasTouch: w < 900, serviceWorkers: 'block' });
+    await useFixtures(ctx);
     const page = await ctx.newPage();
     const errors = [];
     page.on('pageerror', (e) => errors.push(e.message));
@@ -35,7 +43,8 @@ for (const [name, w, hgt] of SIZES) {
 }
 
 // Interactions (phone size)
-const ctx = await browser.newContext({ viewport: { width: 393, height: 852 }, isMobile: true, hasTouch: true });
+const ctx = await browser.newContext({ viewport: { width: 393, height: 852 }, isMobile: true, hasTouch: true, serviceWorkers: 'block' });
+await useFixtures(ctx);
 const p = await ctx.newPage();
 await p.goto(BASE + '#/');
 await p.waitForSelector('.brief-head h1');

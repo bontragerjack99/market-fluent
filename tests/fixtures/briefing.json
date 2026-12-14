@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "mode": "demo",
+    "generatedAt": "2026-12-14T11:00:00Z",
+    "generator": "demo",
+    "coversFrom": "2026-12-11T11:00:00Z",
+    "coversTo": "2026-12-14T11:00:00Z",
+    "status": "ok",
+    "message": "Sample briefing that shows the layout. The events, numbers and sources below are illustrative, not real news."
+  },
+  "headline": "Small-caps led while big tech slipped; yields barely moved",
+  "summary": [
+    "In this sample, Friday's session ended mixed. The S&P 500 slipped 0.4% while the Russell 2000 rose 0.9%, a sign of [[breadth|broader participation]] beyond the largest companies. The [[equal-weight|equal-weight S&P 500]] beat the regular index, which says the typical stock did better than the giants.",
+    "Rates were calm. The 10-year [[treasury-yield|Treasury yield]] rose 3 [[basis-point|basis points]] and the 2-year fell 2, so the [[yield-curve|yield curve]] steepened slightly. Oil gained 1.6%, helping Energy lead the sectors.",
+    "Since today is Monday, this briefing covers Friday's session and weekend news. U.S. stocks did not trade Saturday or Sunday."
+  ],
+  "byAsset": [
+    { "asset": "U.S. stocks", "text": "Mixed. Mega-cap tech fell; small-caps, Energy and Materials rose." },
+    { "asset": "International", "text": "Not covered in demo mode. The live briefing summarizes Europe and Asia from credible reporting." },
+    { "asset": "Bonds and yields", "text": "Small moves. 10-year +3 bp, 2-year −2 bp: a slight steepening." },
+    { "asset": "Currencies", "text": "The broad dollar index eased 0.2%." },
+    { "asset": "Commodities", "text": "WTI crude +1.6%. Gold, tracked through the GLD ETF, +0.4%." },
+    { "asset": "Volatility", "text": "VIX up 1.1 points to 16.8, still near its long-run average range." },
+    { "asset": "Crypto", "text": "Not covered in demo mode." }
+  ],
+  "takeaways": [
+    {
+      "id": "t1",
+      "title": "Tech lagged after a chip company's cautious outlook",
+      "confidence": "uncertain",
+      "reported": "An illustrative chip designer said in its quarterly release that next-quarter revenue would grow more slowly than analysts expected.",
+      "marketDid": "Information Technology fell 1.1% on the day, the worst sector, while the equal-weight S&P 500 rose 0.3%.",
+      "relationship": "The timing fits: the release came out before the open and the sector was weak from the start. Semiconductor stocks often move together on one large company's outlook.",
+      "uncertain": "Tech had risen sharply over the prior three months, so some selling may be profit-taking unrelated to the release. One day does not show a lasting shift away from tech.",
+      "counterpoints": ["Tech is still up over 1 month and 3 months in this sample.", "One company's guidance may not reflect industry-wide demand."],
+      "wouldChange": "Other chipmakers confirming or contradicting the slowdown in their own reports.",
+      "whyMatters": "Tech is the largest sector in the S&P 500, so its moves have an outsized effect on the index.",
+      "sources": ["s1", "s3"],
+      "learn": "catalysts"
+    },
+    {
+      "id": "t2",
+      "title": "Rates were calm ahead of this week's Fed meeting",
+      "confidence": "well-supported",
+      "reported": "In this sample, the Federal Reserve's policy meeting is scheduled for this week, with a decision Wednesday at 2:00 p.m. ET.",
+      "marketDid": "The 2-year yield, which tracks Fed expectations closely, fell 2 bp. The 10-year rose 3 bp.",
+      "relationship": "Small, offsetting moves are typical before a scheduled Fed decision, when traders wait for new information.",
+      "uncertain": "The slight steepening could reflect several things, including longer-term inflation views or Treasury supply. The data alone cannot separate them.",
+      "counterpoints": ["Moves of 2 to 3 bp are within normal daily noise."],
+      "wouldChange": "A surprise in the Fed's statement or its projections for future rates.",
+      "whyMatters": "Interest rates affect borrowing costs, how investors value future profits, and rate-sensitive sectors such as Utilities and Real Estate.",
+      "sources": ["s2"],
+      "learn": "yields"
+    }
+  ],
+  "watchNext": [
+    { "when": "2026-12-16T19:00:00Z", "event": "Fed policy decision (illustrative)", "why": "Changes in the rate outlook ripple through yields, the dollar, and stock valuations.", "source": "s2" },
+    { "when": "2026-12-17T13:30:00Z", "event": "Weekly jobless claims (illustrative)", "why": "An early read on the job market, which shapes Fed expectations.", "source": null }
+  ],
+  "sources": [
+    { "id": "s1", "title": "Quarterly results press release (illustrative example)", "publisher": "Example Chip Co.", "type": "primary", "url": null, "publishedAt": "2026-12-11T12:05:00Z", "illustrative": true },
+    { "id": "s2", "title": "FOMC meeting calendar (illustrative example)", "publisher": "Federal Reserve Board", "type": "primary", "url": null, "publishedAt": null, "illustrative": true },
+    { "id": "s3", "title": "Chip stocks slide on outlook (illustrative example)", "publisher": "Example Wire", "type": "reporting", "url": null, "publishedAt": "2026-12-11T15:40:00Z", "illustrative": true }
+  ],
+  "teach": ["catalysts", "rotation"]
+}
