@@ -1,67 +1,63 @@
 {
  "meta": {
-  "mode": "demo",
-  "generatedAt": "2026-12-14T11:00:00Z",
-  "status": "ok",
-  "generator": "demo",
-  "message": "Demo values. Add free API keys to switch to real data."
+  "mode": "mixed",
+  "generatedAt": "2026-12-14T20:08:24.443Z",
+  "generator": "scripts/fetch-market.mjs",
+  "status": "ok"
  },
  "indicators": [
   {
    "id": "spx",
    "label": "S&P 500",
    "group": "equities",
-   "value": 6812.4,
    "unit": "index points",
-   "change": -0.42,
+   "term": "index",
+   "value": 7066.17,
+   "change": 0.2781495110387091,
    "changeKind": "pct",
-   "week": 0.9,
-   "asOf": "2026-12-11T21:00:00Z",
-   "dataType": "demo",
+   "week": -3.164283746764107,
+   "asOf": "2026-12-11T21:00:00.000Z",
+   "dataType": "eod",
    "source": {
     "name": "FRED (St. Louis Fed)",
-    "url": "https://fred.stlouisfed.org/"
+    "url": "https://fred.stlouisfed.org/series/SP500"
    },
-   "proxy": null,
-   "term": "index",
    "decimals": 2
   },
   {
    "id": "ndx",
    "label": "Nasdaq Composite",
    "group": "equities",
-   "value": 23140.2,
    "unit": "index points",
-   "change": -0.71,
+   "term": "index",
+   "value": 23587.96,
+   "change": 1.0868959653454908,
    "changeKind": "pct",
-   "week": 1.3,
-   "asOf": "2026-12-11T21:00:00Z",
-   "dataType": "demo",
+   "week": -2.4758153007552046,
+   "asOf": "2026-12-11T21:00:00.000Z",
+   "dataType": "eod",
    "source": {
     "name": "FRED (St. Louis Fed)",
-    "url": "https://fred.stlouisfed.org/"
+    "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
    },
-   "proxy": null,
-   "term": "index",
    "decimals": 2
   },
   {
    "id": "dji",
    "label": "Dow Jones Industrial Average",
    "group": "equities",
-   "value": 48210.6,
    "unit": "index points",
-   "change": 0.12,
+   "term": "index",
+   "value": 48993.88,
+   "change": -0.3147801391657404,
    "changeKind": "pct",
-   "week": 0.4,
-   "asOf": "2026-12-11T21:00:00Z",
-   "dataType": "demo",
+   "week": -3.480855991405972,
+   "asOf": "2026-12-11T21:00:00.000Z",
+   "dataType": "eod",
    "source": {
     "name": "FRED (St. Louis Fed)",
-    "url": "https://fred.stlouisfed.org/"
+    "url": "https://fred.stlouisfed.org/series/DJIA"
    },
-   "proxy": null,
-   "term": "index",
    "decimals": 2
   },
   {
@@ -87,95 +83,90 @@
    "id": "us10y",
    "label": "10-year Treasury yield",
    "group": "rates",
-   "value": 4.18,
    "unit": "percent",
-   "change": 3,
+   "term": "treasury-yield",
+   "value": 4.93,
+   "change": 1,
    "changeKind": "bp",
-   "week": -6,
-   "asOf": "2026-12-11T21:00:00Z",
-   "dataType": "demo",
+   "week": -15,
+   "asOf": "2026-12-10T21:00:00.000Z",
+   "dataType": "eod",
    "source": {
     "name": "FRED (St. Louis Fed)",
-    "url": "https://fred.stlouisfed.org/"
+    "url": "https://fred.stlouisfed.org/series/DGS10"
    },
-   "proxy": null,
-   "term": "treasury-yield",
    "decimals": 2
   },
   {
    "id": "us2y",
    "label": "2-year Treasury yield",
    "group": "rates",
-   "value": 3.61,
    "unit": "percent",
-   "change": -2,
+   "term": "treasury-yield",
+   "value": 4.78,
+   "change": 0,
    "changeKind": "bp",
-   "week": -11,
-   "asOf": "2026-12-11T21:00:00Z",
-   "dataType": "demo",
+   "week": -8,
+   "asOf": "2026-12-10T21:00:00.000Z",
+   "dataType": "eod",
    "source": {
     "name": "FRED (St. Louis Fed)",
-    "url": "https://fred.stlouisfed.org/"
+    "url": "https://fred.stlouisfed.org/series/DGS2"
    },
-   "proxy": null,
-   "term": "treasury-yield",
    "decimals": 2
   },
   {
    "id": "curve",
    "label": "2s10s spread",
    "group": "rates",
-   "value": 0.57,
    "unit": "percentage points",
-   "change": 5,
+   "term": "yield-curve",
+   "value": 0.14,
+   "change": -1,
    "changeKind": "bp",
-   "week": 5,
-   "asOf": "2026-12-11T21:00:00Z",
-   "dataType": "demo",
+   "week": -8,
+   "asOf": "2026-12-11T21:00:00.000Z",
+   "dataType": "eod",
    "source": {
     "name": "FRED (St. Louis Fed)",
-    "url": "https://fred.stlouisfed.org/"
+    "url": "https://fred.stlouisfed.org/series/T10Y2Y"
    },
-   "proxy": null,
-   "term": "yield-curve",
    "decimals": 2
   },
   {
    "id": "usd",
    "label": "U.S. dollar (broad index)",
    "group": "fx",
-   "value": 119.84,
    "unit": "index (Jan 2006 = 100)",
-   "change": -0.21,
+   "term": "dollar-index",
+   "value": 124.5892,
+   "change": -0.021024688762375017,
    "changeKind": "pct",
-   "week": -0.6,
-   "asOf": "2026-12-11T21:00:00Z",
-   "dataType": "demo",
+   "week": 0.48480459011792454,
+   "asOf": "2026-12-04T21:00:00.000Z",
+   "dataType": "eod",
    "source": {
     "name": "FRED (St. Louis Fed)",
-    "url": "https://fred.stlouisfed.org/"
+    "url": "https://fred.stlouisfed.org/series/DTWEXBGS"
    },
-   "proxy": null,
-   "term": "dollar-index",
    "decimals": 2
   },
   {
    "id": "wti",
    "label": "WTI crude oil",
    "group": "commodities",
-   "value": 63.42,
    "unit": "USD per barrel",
-   "change": 1.64,
+   "term": "wti",
+   "value": 84.21,
+   "change": 0.7537688442211001,
    "changeKind": "pct",
-   "week": 3.2,
-   "asOf": "2026-12-11T21:00:00Z",
-   "dataType": "demo",
+   "week": -2.894372693726943,
+   "asOf": "2026-12-08T21:00:00.000Z",
+   "dataType": "eod",
    "source": {
     "name": "FRED (St. Louis Fed)",
-    "url": "https://fred.stlouisfed.org/"
+    "url": "https://fred.stlouisfed.org/series/DCOILWTICO"
    },
-   "proxy": null,
-   "term": "wti",
    "decimals": 2
   },
   {
@@ -201,19 +192,18 @@
    "id": "vix",
    "label": "VIX",
    "group": "volatility",
-   "value": 16.8,
    "unit": "index (annualized %)",
-   "change": 1.1,
+   "term": "vix",
+   "value": 23.25,
+   "change": -2.98,
    "changeKind": "abs",
-   "week": -0.9,
-   "asOf": "2026-12-11T21:00:00Z",
-   "dataType": "demo",
+   "week": 1.58,
+   "asOf": "2026-12-11T21:00:00.000Z",
+   "dataType": "eod",
    "source": {
     "name": "FRED (St. Louis Fed)",
-    "url": "https://fred.stlouisfed.org/"
+    "url": "https://fred.stlouisfed.org/series/VIXCLS"
    },
-   "proxy": null,
-   "term": "vix",
    "decimals": 2
   }
  ],
@@ -223,7 +213,7 @@
   "returns": {
    "1D": -0.4,
    "1W": 0.9,
-   "1M": 2.0,
+   "1M": 2,
    "3M": 4.6
   },
   "asOf": "2026-12-11T21:00:00Z",
@@ -240,7 +230,7 @@
    "1D": 0.31,
    "1W": 1.5,
    "1M": 2.6,
-   "3M": 3.0
+   "3M": 3
   },
   "asOf": "2026-12-11T21:00:00Z",
   "dataType": "demo",
@@ -273,7 +263,7 @@
     "1D": 0.55,
     "1W": 1.4,
     "1M": 3.1,
-    "3M": 4.0
+    "3M": 4
    },
    "asOf": "2026-12-11T21:00:00Z",
    "dataType": "demo",
@@ -336,7 +326,7 @@
    "returns": {
     "1D": 1.42,
     "1W": 3.6,
-    "1M": 5.0,
+    "1M": 5,
     "3M": 2.2
    },
    "asOf": "2026-12-11T21:00:00Z",
@@ -385,7 +375,7 @@
     "1D": 0.09,
     "1W": -0.4,
     "1M": -1.9,
-    "3M": 3.0
+    "3M": 3
    },
    "asOf": "2026-12-11T21:00:00Z",
    "dataType": "demo",

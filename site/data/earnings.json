@@ -1,55 +1,168 @@
 {
-  "meta": { "mode": "demo", "generatedAt": "2026-12-14T11:00:00Z", "generator": "demo", "status": "ok",
-    "message": "Fictional companies with illustrative numbers. With a free Finnhub key, the calendar and estimates come from Finnhub; the daily Claude task adds release details with links to SEC filings." },
-  "estimateSource": { "name": "Demo values", "note": "In live mode, consensus estimates come from Finnhub's earnings calendar. Other providers may show different consensus numbers." },
-  "upcoming": [
-    { "ticker": "NWSC", "company": "Northwind Semiconductor (fictional)", "sector": "tech", "date": "2026-12-15", "hour": "amc", "epsEstimate": 1.12, "revenueEstimate": 4.85e9, "dataType": "demo" },
-    { "ticker": "HRBR", "company": "Harbor Foods (fictional)", "sector": "staples", "date": "2026-12-16", "hour": "bmo", "epsEstimate": 0.74, "revenueEstimate": 3.1e9, "dataType": "demo" },
-    { "ticker": "CRST", "company": "Crestline Logistics (fictional)", "sector": "indust", "date": "2026-12-17", "hour": "bmo", "epsEstimate": 2.05, "revenueEstimate": 6.2e9, "dataType": "demo" },
-    { "ticker": "LMNA", "company": "Lumina Software (fictional)", "sector": "tech", "date": "2026-12-17", "hour": "amc", "epsEstimate": null, "revenueEstimate": null, "dataType": "demo" },
-    { "ticker": "PIKE", "company": "Pike Outdoor Retail (fictional)", "sector": "discr", "date": "2026-12-18", "hour": "unknown", "epsEstimate": 0.38, "revenueEstimate": 1.45e9, "dataType": "demo" }
-  ],
-  "reported": [
-    {
-      "ticker": "ORCV", "company": "Orchard Valley Retail (fictional)", "sector": "discr", "period": "Q3 fiscal 2026",
-      "reportedAt": "2026-12-11T12:00:00Z", "hour": "bmo", "dataType": "demo",
-      "figures": {
-        "revenue": { "actual": 8.42e9, "estimate": 8.30e9, "yoyPct": 4.1, "note": "Comparable-store sales +2.3%" },
-        "eps": { "actual": 1.52, "estimate": 1.45, "basis": "adjusted", "gaap": 1.31, "gaapNote": "GAAP EPS includes a $0.21 per share store-closure charge" },
-        "grossMargin": { "actual": 33.4, "prior": 34.5, "unit": "%", "note": "Down 1.1 points year over year on heavier discounting" },
-        "fcf": { "actual": 0.41e9, "prior": 0.62e9, "note": "Year to date, lower on inventory build" }
-      },
-      "guidance": { "change": "lowered", "text": "Full-year adjusted EPS now $5.70 to $5.85, down from $5.90 to $6.10.", "attribution": "Company statement in the earnings release" },
-      "reaction": { "pct": -7.2, "window": "Previous close (Dec 10, 4:00 p.m. ET) to close on report day (Dec 11, 4:00 p.m. ET)", "dataType": "demo" },
-      "statements": [
-        { "kind": "company", "speaker": "CEO, on the earnings call", "text": "Management said shoppers have become more selective and promotions were deeper than planned.", "isQuote": false },
-        { "kind": "analyst", "speaker": "Sell-side analyst note (illustrative)", "text": "The analyst argued the margin pressure may persist into the holiday quarter.", "isQuote": false }
-      ],
-      "meaning": "The company beat on revenue and adjusted EPS, but gross margin fell and full-year guidance was cut. The beat partly reflects a lower tax rate, so the core business looked weaker than the headline.",
-      "risks": ["Continued discounting could squeeze margins further", "Inventory is building while cash flow declines", "Guidance cut suggests management sees a softer holiday season"],
-      "questions": ["How much of the EPS beat came from the tax rate versus operations?", "Is the margin decline industry-wide or company-specific?", "What does the inventory level look like compared with sales growth?"],
-      "links": { "release": null, "filing": null, "presentation": null, "transcript": null },
-      "linksNote": "Fictional company: no documents exist. In live mode these link to SEC EDGAR filings and the company's investor relations page."
-    },
-    {
-      "ticker": "BRKL", "company": "Brookline Cloud Systems (fictional)", "sector": "tech", "period": "Q2 fiscal 2027",
-      "reportedAt": "2026-12-10T21:05:00Z", "hour": "amc", "dataType": "demo",
-      "figures": {
-        "revenue": { "actual": 2.96e9, "estimate": 2.88e9, "yoyPct": 18.6, "note": "Cloud subscription revenue +24%" },
-        "eps": { "actual": 0.88, "estimate": 0.81, "basis": "adjusted", "gaap": 0.52, "gaapNote": "Difference is mainly stock-based compensation" },
-        "grossMargin": { "actual": 76.2, "prior": 75.8, "unit": "%" },
-        "fcf": { "actual": 0.71e9, "prior": 0.55e9 }
-      },
-      "guidance": { "change": "raised", "text": "Full-year revenue guidance raised to $11.9 to $12.1 billion from $11.6 to $11.9 billion.", "attribution": "Company statement in the earnings release" },
-      "reaction": { "pct": 4.3, "window": "Close before report (Dec 10, 4:00 p.m. ET) to next close (Dec 11, 4:00 p.m. ET)", "dataType": "demo" },
-      "statements": [
-        { "kind": "company", "speaker": "CFO, on the earnings call", "text": "The CFO said large customers signed longer contracts than a year earlier.", "isQuote": false }
-      ],
-      "meaning": "Revenue and adjusted EPS beat estimates, margins held, free cash flow grew, and guidance rose. The GAAP-to-adjusted gap is large, mostly from stock-based compensation, which is a real cost to shareholders through dilution.",
-      "risks": ["Valuation may already assume strong growth", "Large gap between GAAP and adjusted earnings", "Rising competition in AI-related cloud services"],
-      "questions": ["How fast is stock-based compensation growing versus revenue?", "How concentrated is revenue among the largest customers?"],
-      "links": { "release": null, "filing": null, "presentation": null, "transcript": null },
-      "linksNote": "Fictional company: no documents exist."
-    }
-  ]
+ "meta": {
+  "mode": "live",
+  "generatedAt": "2026-12-14T20:08:24.496Z",
+  "generator": "scripts/fetch-earnings.mjs",
+  "status": "ok"
+ },
+ "estimateSource": {
+  "name": "Finnhub consensus",
+  "note": "Consensus estimates aggregated by Finnhub. Other providers may differ."
+ },
+ "upcoming": [
+  {
+   "ticker": "ORCL",
+   "company": "Oracle Corporation",
+   "date": "2026-12-14",
+   "hour": "amc",
+   "epsEstimate": 1.9322,
+   "revenueEstimate": 21741804991,
+   "dataType": "eod"
+  },
+  {
+   "ticker": "GIS",
+   "company": "General Mills Inc",
+   "date": "2026-12-15",
+   "hour": "unknown",
+   "epsEstimate": 0.9441,
+   "revenueEstimate": 4756490717,
+   "dataType": "eod"
+  },
+  {
+   "ticker": "HEI",
+   "company": "HEICO Corporation",
+   "date": "2026-12-15",
+   "hour": "amc",
+   "epsEstimate": 1.6647,
+   "revenueEstimate": 1446453673,
+   "dataType": "eod"
+  },
+  {
+   "ticker": "TTC",
+   "company": "The Toro Company",
+   "date": "2026-12-15",
+   "hour": "amc",
+   "epsEstimate": 0.9848,
+   "revenueEstimate": 1120178546,
+   "dataType": "eod"
+  },
+  {
+   "ticker": "ABM",
+   "company": "ABM Industries Inc",
+   "date": "2026-12-16",
+   "hour": "bmo",
+   "epsEstimate": 1.2575,
+   "revenueEstimate": 2394401071,
+   "dataType": "eod"
+  },
+  {
+   "ticker": "JBL",
+   "company": "Jabil Inc.",
+   "date": "2026-12-16",
+   "hour": "bmo",
+   "epsEstimate": 4.0907,
+   "revenueEstimate": 11029594910,
+   "dataType": "eod"
+  },
+  {
+   "ticker": "LEN",
+   "company": "Lennar Corporation",
+   "date": "2026-12-16",
+   "hour": "amc",
+   "epsEstimate": 1.4935,
+   "revenueEstimate": 8905113126,
+   "dataType": "eod"
+  },
+  {
+   "ticker": "MLKN",
+   "company": "MillerKnoll, Inc.",
+   "date": "2026-12-16",
+   "hour": "amc",
+   "epsEstimate": 0.4641,
+   "revenueEstimate": 1006403400,
+   "dataType": "eod"
+  },
+  {
+   "ticker": "NKE",
+   "company": "NIKE, Inc.",
+   "date": "2026-12-16",
+   "hour": "amc",
+   "epsEstimate": 0.3852,
+   "revenueEstimate": 11210844601,
+   "dataType": "eod"
+  },
+  {
+   "ticker": "ACN",
+   "company": "Accenture PLC",
+   "date": "2026-12-17",
+   "hour": "bmo",
+   "epsEstimate": 3.9838,
+   "revenueEstimate": 19552155336,
+   "dataType": "eod"
+  },
+  {
+   "ticker": "CAG",
+   "company": "Conagra Brands, Inc.",
+   "date": "2026-12-17",
+   "hour": "unknown",
+   "epsEstimate": 0.3477,
+   "revenueEstimate": 2953240868,
+   "dataType": "eod"
+  },
+  {
+   "ticker": "CTAS",
+   "company": "Cintas Corporation",
+   "date": "2026-12-17",
+   "hour": "bmo",
+   "epsEstimate": 1.3942,
+   "revenueEstimate": 3088940460,
+   "dataType": "eod"
+  },
+  {
+   "ticker": "KMX",
+   "company": "Carmax Inc",
+   "date": "2026-12-17",
+   "hour": "bmo",
+   "epsEstimate": 0.4592,
+   "revenueEstimate": 6701101105,
+   "dataType": "eod"
+  },
+  {
+   "ticker": "MU",
+   "company": "Micron Technology, Inc.",
+   "date": "2026-12-17",
+   "hour": "amc",
+   "epsEstimate": 39.3884,
+   "revenueEstimate": 63849053984,
+   "dataType": "eod"
+  },
+  {
+   "ticker": "PAYX",
+   "company": "Paychex, Inc.",
+   "date": "2026-12-17",
+   "hour": "unknown",
+   "epsEstimate": 1.2992,
+   "revenueEstimate": 1659208204,
+   "dataType": "eod"
+  },
+  {
+   "ticker": "CCL",
+   "company": "Carnival Corporation Ltd",
+   "date": "2026-12-18",
+   "hour": "bmo",
+   "epsEstimate": 0.224,
+   "revenueEstimate": 6460486563,
+   "dataType": "eod"
+  },
+  {
+   "ticker": "DRI",
+   "company": "Darden Restaurants Inc",
+   "date": "2026-12-18",
+   "hour": "bmo",
+   "epsEstimate": 2.283,
+   "revenueEstimate": 3304962672,
+   "dataType": "eod"
+  }
+ ],
+ "reported": []
 }
