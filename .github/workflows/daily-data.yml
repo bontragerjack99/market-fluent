@@ -1,0 +1,33 @@
+name: Daily market data
+on:
+  schedule:
+    - cron: '0 11 * * 1-6'   # ~6-7 a.m. ET: FRED publishes the prior day's values overnight
+    - cron: '45 21 * * 1-5'  # ~4:45-5:45 p.m. ET: end-of-day ETF prices
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: data, cancel-in-progress: false }
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Market data
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          ALPHAVANTAGE_API_KEY: ${{ secrets.ALPHAVANTAGE_API_KEY }}
+        # Alpha Vantage's free tier allows 25 calls a day, so ETF prices load only in the evening run.
+        run: node scripts/fetch-market.mjs --sources ${{ github.event.schedule == '0 11 * * 1-6' && 'fred' || 'fred,av' }}
+      - name: Earnings calendar
+        env: { FINNHUB_API_KEY: '${{ secrets.FINNHUB_API_KEY }}' }
+        run: node scripts/fetch-earnings.mjs
+        continue-on-error: true
+      - run: node scripts/validate-data.mjs
+      - name: Commit
+        run: |
+          git config user.name "market-fluent-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data
+          git diff --cached --quiet || (git commit -m "data: refresh $(date -u +%F)" && git pull --rebase && git push)

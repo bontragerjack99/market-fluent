@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Market Fluent</title>
+  <meta name="description" content="A daily, sourced market briefing and learning app.">
+  <meta name="theme-color" content="#F4F1EA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B1320" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Market Fluent">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/app.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="top-in">
+      <a class="brand" href="#/" aria-label="Market Fluent, today">
+        <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--ink)"/><path d="M7 21l5-6 4 3 9-9" fill="none" stroke="var(--accent-on-ink)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Market Fluent</span>
+      </a>
+      <nav class="tabs" id="tabs" aria-label="Main"></nav>
+      <div class="top-actions">
+        <span id="status"></span>
+        <button id="refresh" class="iconbtn" type="button" aria-label="Reload the latest published data"></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="foot">
+    <p>For education only. Not investment advice. <a href="#/about">About the data</a></p>
+  </footer>
+  <noscript><p class="noscript">Market Fluent needs JavaScript to load the daily data.</p></noscript>
+</body>
+</html>

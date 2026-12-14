@@ -1,0 +1,104 @@
+{
+  "about": "The Global Industry Classification Standard (GICS) was created by MSCI and S&P Dow Jones Indices. It sorts companies into 11 sectors by their main business. Performance here uses the Select Sector SPDR ETFs as proxies for the S&P 500 sector groups. These ETFs are weighted by company size, so a few very large companies can dominate a sector's move.",
+  "sectors": [
+    {
+      "id": "tech", "name": "Information Technology", "etf": "XLK",
+      "includes": "Software, IT services, semiconductors and chip equipment, hardware, and electronic components. Since 2023, payment networks such as Visa and Mastercard sit in Financials, not here.",
+      "drivers": ["Business and consumer spending on technology", "The semiconductor and AI investment cycle", "Interest rates, because many tech valuations depend on profits expected far in the future", "Export rules and trade policy, especially for chips"],
+      "risks": ["High concentration: a handful of mega-cap companies drive most of the sector's move", "Valuations that assume strong long-term growth", "Inventory swings in semiconductors", "Regulation and export controls"],
+      "catalysts": ["Earnings from the largest companies", "Data-center and AI capital spending plans", "Semiconductor sales data", "Changes in rate expectations"],
+      "cyclical": "Growth-oriented; often sensitive to long-term interest rates.",
+      "examples": ["Apple", "Microsoft", "NVIDIA", "Broadcom", "Oracle"]
+    },
+    {
+      "id": "fin", "name": "Financials", "etf": "XLF",
+      "includes": "Banks, insurers, asset managers, exchanges, consumer finance, and payment networks.",
+      "drivers": ["The shape of the yield curve, because banks borrow short and lend long", "Loan growth and credit quality", "Capital markets activity such as trading, deal-making, and IPOs", "Bank regulation and capital rules"],
+      "risks": ["Rising loan losses in a slowdown", "Deposit outflows or funding stress", "A flat or inverted yield curve squeezing lending margins", "Regulatory changes"],
+      "catalysts": ["Large bank earnings, which usually open each earnings season", "Federal Reserve stress test results", "Credit data and delinquency reports"],
+      "cyclical": "Cyclical; tied to economic growth and rate structure.",
+      "examples": ["JPMorgan Chase", "Berkshire Hathaway", "Visa", "Mastercard", "Bank of America"]
+    },
+    {
+      "id": "health", "name": "Health Care", "etf": "XLV",
+      "includes": "Pharmaceuticals, biotechnology, medical devices, health insurers, hospitals, and life-science tools.",
+      "drivers": ["Drug approvals and clinical trial results", "Patent expirations", "Government drug-pricing policy and reimbursement rules", "Medical cost trends for insurers"],
+      "risks": ["Policy and pricing pressure", "Failed trials or safety issues", "Patent cliffs on major drugs", "Litigation"],
+      "catalysts": ["FDA decisions", "Medical conferences with trial data", "Medicare rate announcements"],
+      "cyclical": "Often treated as defensive, because demand for care changes little in recessions.",
+      "examples": ["Eli Lilly", "UnitedHealth Group", "Johnson & Johnson", "AbbVie", "Merck"]
+    },
+    {
+      "id": "discr", "name": "Consumer Discretionary", "etf": "XLY",
+      "includes": "Retailers, e-commerce, automakers, restaurants, hotels, travel, homebuilders, and apparel. Products people can delay or skip.",
+      "drivers": ["Employment and wage growth", "Consumer confidence", "Credit availability and borrowing costs", "Gasoline prices, which affect spare cash"],
+      "risks": ["Very sensitive to recessions", "Tariffs on imported goods", "Concentration: Amazon and Tesla are a large share of the ETF"],
+      "catalysts": ["Monthly retail sales", "Holiday shopping data", "Results from large retailers"],
+      "cyclical": "Highly cyclical.",
+      "examples": ["Amazon", "Tesla", "Home Depot", "McDonald's", "Booking Holdings"]
+    },
+    {
+      "id": "staples", "name": "Consumer Staples", "etf": "XLP",
+      "includes": "Food, beverages, household products, tobacco, and grocery and discount retailers. Things people buy in most economic conditions.",
+      "drivers": ["Pricing power versus input costs such as commodities and packaging", "Sales volume trends", "Currency moves for global brands", "Interest rates, because investors sometimes compare their dividends with bond yields"],
+      "risks": ["Shoppers switching to cheaper store brands", "Input cost inflation", "Slow growth", "Changing consumer habits"],
+      "catalysts": ["Quarterly volume and pricing data in earnings", "Commodity price swings"],
+      "cyclical": "Defensive.",
+      "examples": ["Costco", "Walmart", "Procter & Gamble", "Coca-Cola", "PepsiCo"]
+    },
+    {
+      "id": "energy", "name": "Energy", "etf": "XLE",
+      "includes": "Oil and gas producers, integrated oil majors, refiners, pipelines, and oilfield services. Renewable equipment makers are mostly classified elsewhere.",
+      "drivers": ["Oil and natural gas prices", "OPEC+ production decisions", "Global demand, especially from China", "Capital discipline and shareholder payouts"],
+      "risks": ["Commodity price swings", "Geopolitical supply shocks in either direction", "Energy transition policy", "Small sector weight, so moves can be sharp"],
+      "catalysts": ["OPEC+ meetings", "Weekly U.S. inventory data from the EIA", "Geopolitical events"],
+      "cyclical": "Cyclical and commodity-driven.",
+      "examples": ["Exxon Mobil", "Chevron", "ConocoPhillips", "EOG Resources", "Schlumberger"]
+    },
+    {
+      "id": "indust", "name": "Industrials", "etf": "XLI",
+      "includes": "Aerospace and defense, machinery, construction and engineering, airlines, railroads, trucking, and business services.",
+      "drivers": ["Manufacturing activity and business investment", "Government spending, including infrastructure and defense", "Freight volumes", "Fuel costs for transport companies"],
+      "risks": ["Economic slowdown", "Supply-chain disruption", "Labor and material costs", "Program delays in aerospace"],
+      "catalysts": ["ISM manufacturing survey", "Durable goods orders", "Defense budget news"],
+      "cyclical": "Cyclical.",
+      "examples": ["GE Aerospace", "Caterpillar", "RTX", "Union Pacific", "Honeywell"]
+    },
+    {
+      "id": "mat", "name": "Materials", "etf": "XLB",
+      "includes": "Chemicals, metals and mining, construction materials, and packaging.",
+      "drivers": ["Global industrial demand", "Commodity prices such as copper, steel, and gold", "Construction activity", "The U.S. dollar, because commodities are priced in dollars"],
+      "risks": ["Commodity cycles", "China's economic demand", "Energy input costs", "Environmental rules"],
+      "catalysts": ["China economic data", "Commodity price moves", "Housing and construction data"],
+      "cyclical": "Cyclical.",
+      "examples": ["Linde", "Sherwin-Williams", "Freeport-McMoRan", "Ecolab", "Newmont"]
+    },
+    {
+      "id": "util", "name": "Utilities", "etf": "XLU",
+      "includes": "Electric, gas, and water utilities, and independent power producers.",
+      "drivers": ["Interest rates, because utilities borrow heavily and pay steady dividends", "Rate cases approved by state regulators", "Electricity demand growth, recently including data centers", "Fuel costs"],
+      "risks": ["Rising interest rates", "Unfavorable regulatory decisions", "Wildfire and storm liabilities", "Large capital spending needs"],
+      "catalysts": ["Regulatory rulings", "Data-center power deals", "Treasury yield moves"],
+      "cyclical": "Defensive and rate-sensitive.",
+      "examples": ["NextEra Energy", "Southern Company", "Duke Energy", "Constellation Energy", "Vistra"]
+    },
+    {
+      "id": "re", "name": "Real Estate", "etf": "XLRE",
+      "includes": "Real estate investment trusts (REITs) that own offices, apartments, warehouses, data centers, cell towers, and shopping centers, plus real estate services firms. Created as its own sector in 2016.",
+      "drivers": ["Interest rates and financing costs", "Occupancy and rent growth", "Property values", "Supply of new buildings"],
+      "risks": ["Rising rates", "Weak segments such as some office properties", "Debt refinancing needs", "Local economic downturns"],
+      "catalysts": ["Treasury yield moves", "Occupancy reports", "Commercial property price data"],
+      "cyclical": "Rate-sensitive; mixed by property type.",
+      "examples": ["Prologis", "American Tower", "Equinix", "Welltower", "Simon Property Group"]
+    },
+    {
+      "id": "comm", "name": "Communication Services", "etf": "XLC",
+      "includes": "Internet search and social media, media and entertainment, video games, and telecom carriers. Created in 2018, when Alphabet and Meta moved here from Technology.",
+      "drivers": ["Digital advertising spending", "Subscriber growth and pricing", "AI investment by the large platforms", "Content costs"],
+      "risks": ["Concentration: Alphabet and Meta are a large share of the ETF", "Antitrust and privacy regulation", "Advertising slowdowns in recessions"],
+      "catalysts": ["Earnings from the large platforms", "Antitrust rulings", "Advertising market data"],
+      "cyclical": "Mixed: advertising is cyclical, telecom is defensive.",
+      "examples": ["Alphabet", "Meta Platforms", "Netflix", "Walt Disney", "Verizon"]
+    }
+  ]
+}

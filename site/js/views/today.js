@@ -1,0 +1,111 @@
+import { h, icon } from '../lib/dom.js';
+import { loadData, fileHealth } from '../lib/data.js';
+import { dateTime, dateOnly, pct, bp, num } from '../lib/format.js';
+import { marketStatus } from '../lib/market-hours.js';
+import { rich } from '../lib/terms.js';
+import { badge, change, sourceLine, state, demoBanner, saveBtn, loading } from '../lib/ui.js';
+import { quizBlock } from './quiz.js';
+
+const CONF = {
+  'well-supported': { label: 'Well supported', cls: 'c-strong', help: 'Timing, primary sources, and related markets line up.' },
+  uncertain: { label: 'Uncertain', cls: 'c-mid', help: 'Plausible, but other explanations fit the evidence too.' },
+  disputed: { label: 'Disputed', cls: 'c-weak', help: 'Credible sources disagree, or evidence points different ways.' },
+};
+
+export function statusStrip(now = new Date()) {
+  const s = marketStatus(now);
+  return h('div', { class: `mstatus ms-${s.state}`, role: 'status' },
+    h('span', { class: 'dot', 'aria-hidden': 'true' }),
+    h('div', null, h('p', { class: 'ms-label' }, s.label), h('p', { class: 'ms-detail' }, s.detail)));
+}
+
+export function quoteTile(ind) {
+  const fmtChg = ind.changeKind === 'bp' ? bp : ind.changeKind === 'abs' ? (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + num(Math.abs(v)) : pct;
+  const val = ind.unit === 'percent' ? num(ind.value) + '%' : ind.unit === 'percentage points' ? num(ind.value) + ' pts' : num(ind.value, ind.decimals ?? 2);
+  return h('a', { class: 'tile', href: '#/markets' },
+    h('span', { class: 'tile-label' }, ind.label),
+    h('span', { class: 'tile-val' }, val),
+    change(ind.change, { fmt: fmtChg, label: ind.label }),
+    h('span', { class: 'tile-foot' }, badge(ind)));
+}
+
+function layer(label, text, cls) {
+  return h('div', { class: `layer ${cls}` }, h('p', { class: 'layer-label' }, label), h('p', null, text));
+}
+
+function takeaway(t, srcMap) {
+  const c = CONF[t.confidence] || CONF.uncertain;
+  const srcs = (t.sources || []).map((id) => srcMap.get(id)).filter(Boolean);
+  return h('article', { class: 'take card', 'aria-labelledby': `tk-${t.id}` },
+    h('div', { class: 'take-top' },
+      h('span', { class: `conf ${c.cls}`, title: c.help }, h('span', { class: 'conf-bars', 'aria-hidden': 'true' }, h('i'), h('i'), h('i')), c.label)),
+    h('h3', { id: `tk-${t.id}` }, t.title),
+    h('div', { class: 'layers' },
+      layer('What the source reported', t.reported, 'l-rep'),
+      layer('What the market did', t.marketDid, 'l-mkt'),
+      layer('The possible link', t.relationship, 'l-link'),
+      layer('What remains uncertain', t.uncertain, 'l-unc')),
+    t.counterpoints?.length ? h('div', { class: 'counter' }, h('p', { class: 'mini-h' }, 'Counterpoints'), h('ul', null, t.counterpoints.map((x) => h('li', null, x)))) : null,
+    t.wouldChange ? h('p', { class: 'would' }, h('b', null, 'What would change this view: '), t.wouldChange) : null,
+    t.whyMatters ? h('div', { class: 'why' }, h('p', { class: 'mini-h' }, 'Why this matters'), h('p', null, t.whyMatters)) : null,
+    srcs.length ? h('details', { class: 'srcs' }, h('summary', null, `Sources (${srcs.length})`), h('ul', null, srcs.map(sourceLine))) : h('p', { class: 'muted small' }, 'No source attached to this takeaway.'),
+    t.learn ? h('a', { class: 'teach', href: `#/learn/lesson/${t.learn}` }, icon('learn', { size: 18 }), 'Teach me this', icon('chevron', { size: 16 })) : null);
+}
+
+export async function render(root) {
+  root.append(loading('Loading briefing'));
+  const [b, m] = await Promise.all([loadData('briefing'), loadData('market')]);
+  root.replaceChildren();
+  const now = new Date();
+  root.append(h('p', { class: 'kicker-date' }, dateOnly(now.toISOString())));
+
+  if (b.error) {
+    root.append(statusStrip(now), state('error', "Couldn't load today's briefing", `The briefing file didn't load (${b.error}). If you're offline, reopen the app when you're back online.`, h('button', { class: 'btn', type: 'button', onclick: () => location.reload() }, 'Try again')));
+    return;
+  }
+  const B = b.data, meta = B.meta || {};
+  const health = fileHealth(meta, now);
+  root.append(
+    h('header', { class: 'brief-head' },
+      h('h1', null, B.headline),
+      h('p', { class: 'brief-meta' }, icon('clock', { size: 15 }),
+        `Briefing generated ${dateTime(meta.generatedAt)}. Covers ${dateTime(meta.coversFrom)} to ${dateTime(meta.coversTo)}.`)),
+  );
+  if (meta.mode === 'demo') root.append(demoBanner(meta.message));
+  else if (!health.ok) root.append(state('error', "Today's briefing hasn't arrived yet", `${health.text}. You're seeing the last successful briefing, from ${dateTime(meta.generatedAt)}.`));
+  root.append(statusStrip(now));
+
+  if (m.data?.indicators) {
+    const pick = ['spx', 'us10y', 'wti', 'vix'];
+    const tiles = pick.map((id) => m.data.indicators.find((i) => i.id === id)).filter(Boolean);
+    root.append(h('section', { class: 'snap', 'aria-label': 'Market snapshot' },
+      h('div', { class: 'tiles' }, tiles.map(quoteTile)),
+      h('a', { class: 'more', href: '#/markets' }, 'All markets and sectors', icon('chevron', { size: 16 }))));
+  }
+
+  root.append(h('section', { class: 'summary', 'aria-label': 'Summary' }, (B.summary || []).map((p) => rich(p))));
+
+  if (B.byAsset?.length) root.append(h('section', { class: 'card across', 'aria-labelledby': 'across-h' },
+    h('h2', { id: 'across-h' }, 'Across markets'),
+    h('dl', null, B.byAsset.map((a) => [h('dt', null, a.asset), h('dd', null, a.text)]))));
+
+  const srcMap = new Map((B.sources || []).map((s) => [s.id, s]));
+  root.append(h('section', { 'aria-labelledby': 'tk-h', class: 'takes' },
+    h('h2', { id: 'tk-h', class: 'sec-h' }, 'Key takeaways'),
+    h('p', { class: 'sec-sub' }, 'Each claim separates what was reported, what markets did, how they might connect, and what is still unknown.'),
+    (B.takeaways || []).length ? B.takeaways.map((t) => takeaway(t, srcMap)) : state('empty', 'No major takeaways today', 'Quiet sessions happen. Check the dashboard for the numbers.')));
+
+  if (B.watchNext?.length) root.append(h('section', { class: 'card watchnext', 'aria-labelledby': 'wn-h' },
+    h('h2', { id: 'wn-h' }, 'What to watch next'),
+    h('ul', null, B.watchNext.map((w) => h('li', null,
+      h('p', { class: 'wn-when' }, dateTime(w.when)),
+      h('p', { class: 'wn-event' }, w.event),
+      h('p', { class: 'wn-why' }, w.why))))));
+
+  root.append(await quizBlock({ compact: true }));
+
+  if (B.sources?.length) root.append(h('section', { class: 'card', 'aria-labelledby': 'src-h' },
+    h('h2', { id: 'src-h' }, 'All sources'),
+    h('p', { class: 'sec-sub' }, 'Primary sources are official documents. Reporting comes from established publishers. Commentary is opinion or analysis.'),
+    h('ul', { class: 'srclist' }, B.sources.map(sourceLine))));
+}

@@ -1,0 +1,55 @@
+{
+  "meta": { "mode": "demo", "generatedAt": "2026-12-14T11:00:00Z", "generator": "demo", "status": "ok",
+    "message": "Fictional companies with illustrative numbers. With a free Finnhub key, the calendar and estimates come from Finnhub; the daily Claude task adds release details with links to SEC filings." },
+  "estimateSource": { "name": "Demo values", "note": "In live mode, consensus estimates come from Finnhub's earnings calendar. Other providers may show different consensus numbers." },
+  "upcoming": [
+    { "ticker": "NWSC", "company": "Northwind Semiconductor (fictional)", "sector": "tech", "date": "2026-12-15", "hour": "amc", "epsEstimate": 1.12, "revenueEstimate": 4.85e9, "dataType": "demo" },
+    { "ticker": "HRBR", "company": "Harbor Foods (fictional)", "sector": "staples", "date": "2026-12-16", "hour": "bmo", "epsEstimate": 0.74, "revenueEstimate": 3.1e9, "dataType": "demo" },
+    { "ticker": "CRST", "company": "Crestline Logistics (fictional)", "sector": "indust", "date": "2026-12-17", "hour": "bmo", "epsEstimate": 2.05, "revenueEstimate": 6.2e9, "dataType": "demo" },
+    { "ticker": "LMNA", "company": "Lumina Software (fictional)", "sector": "tech", "date": "2026-12-17", "hour": "amc", "epsEstimate": null, "revenueEstimate": null, "dataType": "demo" },
+    { "ticker": "PIKE", "company": "Pike Outdoor Retail (fictional)", "sector": "discr", "date": "2026-12-18", "hour": "unknown", "epsEstimate": 0.38, "revenueEstimate": 1.45e9, "dataType": "demo" }
+  ],
+  "reported": [
+    {
+      "ticker": "ORCV", "company": "Orchard Valley Retail (fictional)", "sector": "discr", "period": "Q3 fiscal 2026",
+      "reportedAt": "2026-12-11T12:00:00Z", "hour": "bmo", "dataType": "demo",
+      "figures": {
+        "revenue": { "actual": 8.42e9, "estimate": 8.30e9, "yoyPct": 4.1, "note": "Comparable-store sales +2.3%" },
+        "eps": { "actual": 1.52, "estimate": 1.45, "basis": "adjusted", "gaap": 1.31, "gaapNote": "GAAP EPS includes a $0.21 per share store-closure charge" },
+        "grossMargin": { "actual": 33.4, "prior": 34.5, "unit": "%", "note": "Down 1.1 points year over year on heavier discounting" },
+        "fcf": { "actual": 0.41e9, "prior": 0.62e9, "note": "Year to date, lower on inventory build" }
+      },
+      "guidance": { "change": "lowered", "text": "Full-year adjusted EPS now $5.70 to $5.85, down from $5.90 to $6.10.", "attribution": "Company statement in the earnings release" },
+      "reaction": { "pct": -7.2, "window": "Previous close (Dec 10, 4:00 p.m. ET) to close on report day (Dec 11, 4:00 p.m. ET)", "dataType": "demo" },
+      "statements": [
+        { "kind": "company", "speaker": "CEO, on the earnings call", "text": "Management said shoppers have become more selective and promotions were deeper than planned.", "isQuote": false },
+        { "kind": "analyst", "speaker": "Sell-side analyst note (illustrative)", "text": "The analyst argued the margin pressure may persist into the holiday quarter.", "isQuote": false }
+      ],
+      "meaning": "The company beat on revenue and adjusted EPS, but gross margin fell and full-year guidance was cut. The beat partly reflects a lower tax rate, so the core business looked weaker than the headline.",
+      "risks": ["Continued discounting could squeeze margins further", "Inventory is building while cash flow declines", "Guidance cut suggests management sees a softer holiday season"],
+      "questions": ["How much of the EPS beat came from the tax rate versus operations?", "Is the margin decline industry-wide or company-specific?", "What does the inventory level look like compared with sales growth?"],
+      "links": { "release": null, "filing": null, "presentation": null, "transcript": null },
+      "linksNote": "Fictional company: no documents exist. In live mode these link to SEC EDGAR filings and the company's investor relations page."
+    },
+    {
+      "ticker": "BRKL", "company": "Brookline Cloud Systems (fictional)", "sector": "tech", "period": "Q2 fiscal 2027",
+      "reportedAt": "2026-12-10T21:05:00Z", "hour": "amc", "dataType": "demo",
+      "figures": {
+        "revenue": { "actual": 2.96e9, "estimate": 2.88e9, "yoyPct": 18.6, "note": "Cloud subscription revenue +24%" },
+        "eps": { "actual": 0.88, "estimate": 0.81, "basis": "adjusted", "gaap": 0.52, "gaapNote": "Difference is mainly stock-based compensation" },
+        "grossMargin": { "actual": 76.2, "prior": 75.8, "unit": "%" },
+        "fcf": { "actual": 0.71e9, "prior": 0.55e9 }
+      },
+      "guidance": { "change": "raised", "text": "Full-year revenue guidance raised to $11.9 to $12.1 billion from $11.6 to $11.9 billion.", "attribution": "Company statement in the earnings release" },
+      "reaction": { "pct": 4.3, "window": "Close before report (Dec 10, 4:00 p.m. ET) to next close (Dec 11, 4:00 p.m. ET)", "dataType": "demo" },
+      "statements": [
+        { "kind": "company", "speaker": "CFO, on the earnings call", "text": "The CFO said large customers signed longer contracts than a year earlier.", "isQuote": false }
+      ],
+      "meaning": "Revenue and adjusted EPS beat estimates, margins held, free cash flow grew, and guidance rose. The GAAP-to-adjusted gap is large, mostly from stock-based compensation, which is a real cost to shareholders through dilution.",
+      "risks": ["Valuation may already assume strong growth", "Large gap between GAAP and adjusted earnings", "Rising competition in AI-related cloud services"],
+      "questions": ["How fast is stock-based compensation growing versus revenue?", "How concentrated is revenue among the largest customers?"],
+      "links": { "release": null, "filing": null, "presentation": null, "transcript": null },
+      "linksNote": "Fictional company: no documents exist."
+    }
+  ]
+}

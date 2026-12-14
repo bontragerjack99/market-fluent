@@ -1,0 +1,53 @@
+// Checks the published data files against the integrity rules before they are committed.
+// Run: node scripts/validate-data.mjs   (exits 1 on any problem)
+import { readJSON } from './lib.mjs';
+const problems = [];
+const bad = (file, msg) => problems.push(`${file}: ${msg}`);
+const DT = ['live', 'delayed', 'eod', 'cached', 'demo', 'official'];
+const isoOk = (s) => typeof s === 'string' && !Number.isNaN(Date.parse(s));
+
+const m = await readJSON('market.json');
+if (!m) bad('market.json', 'missing or invalid JSON');
+else {
+  for (const i of [...(m.indicators || []), ...(m.sectors || [])]) {
+    const id = i.id || i.etf;
+    if (!DT.includes(i.dataType)) bad('market.json', `${id} has no valid dataType`);
+    if (i.dataType !== 'demo' && !isoOk(i.asOf)) bad('market.json', `${id} has no valid asOf`);
+    if (!i.source?.name) bad('market.json', `${id} has no source`);
+  }
+  if ((m.sectors || []).length !== 11) bad('market.json', `expected 11 sectors, found ${(m.sectors || []).length}`);
+}
+
+const b = await readJSON('briefing.json');
+if (!b) bad('briefing.json', 'missing or invalid JSON');
+else {
+  const demo = b.meta?.mode === 'demo';
+  for (const k of ['generatedAt', 'coversFrom', 'coversTo']) if (!isoOk(b.meta?.[k])) bad('briefing.json', `meta.${k} missing or invalid`);
+  const ids = new Set();
+  for (const s of b.sources || []) {
+    ids.add(s.id);
+    if (!['primary', 'reporting', 'commentary', 'data'].includes(s.type)) bad('briefing.json', `source ${s.id} has invalid type`);
+    if (!s.publisher) bad('briefing.json', `source ${s.id} has no publisher`);
+    if (!demo && !s.illustrative && !/^https:\/\//.test(s.url || '')) bad('briefing.json', `source ${s.id} needs an https URL`);
+    if (!demo && s.illustrative) bad('briefing.json', `source ${s.id} is illustrative in a live briefing`);
+    if (s.publishedAt != null && !isoOk(s.publishedAt)) bad('briefing.json', `source ${s.id} publishedAt invalid`);
+  }
+  for (const t of b.takeaways || []) {
+    if (!['well-supported', 'uncertain', 'disputed'].includes(t.confidence)) bad('briefing.json', `takeaway ${t.id} confidence invalid`);
+    for (const k of ['reported', 'marketDid', 'relationship', 'uncertain']) if (!t[k]) bad('briefing.json', `takeaway ${t.id} missing ${k}`);
+    if (!t.sources?.length) bad('briefing.json', `takeaway ${t.id} has no sources`);
+    for (const s of t.sources || []) if (!ids.has(s)) bad('briefing.json', `takeaway ${t.id} cites unknown source ${s}`);
+  }
+  for (const [sec, items] of Object.entries(b.sectorNews || {})) for (const n of items) for (const s of n.sources || []) if (!ids.has(s)) bad('briefing.json', `sectorNews.${sec} cites unknown source ${s}`);
+  const terms = new Set(((await readJSON('../content/glossary.json'))?.terms || []).map((t) => t.id));
+  for (const p of b.summary || []) for (const [, id] of p.matchAll(/\[\[([a-z0-9-]+)\|/g)) if (!terms.has(id)) bad('briefing.json', `unknown glossary term [[${id}]]`);
+}
+
+const q = await readJSON('quiz.json');
+for (const [i, x] of (q?.questions || []).entries()) if (!(x.answer >= 0 && x.answer < x.choices.length)) bad('quiz.json', `question ${i} answer index out of range`);
+
+const e = await readJSON('earnings.json');
+for (const r of e?.reported || []) for (const s of r.statements || []) if (!['company', 'analyst'].includes(s.kind)) bad('earnings.json', `${r.ticker} statement kind must be company or analyst`);
+
+if (problems.length) { console.error(problems.map((p) => '✗ ' + p).join('\n')); process.exit(1); }
+console.log('✓ data files pass integrity checks');

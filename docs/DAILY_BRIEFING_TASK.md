@@ -1,0 +1,28 @@
+# Daily briefing task (Claude scheduled task)
+
+Runs once a day at about 6:30 a.m. ET, after the morning data refresh. It researches the previous 24 hours, writes `site/data/briefing.json`, `site/data/quiz.json`, and `site/data/earnings-notes.json`, archives the briefing to `site/data/archive/YYYY-MM-DD.json`, runs `node scripts/validate-data.mjs`, and commits to `main`. The push redeploys the site.
+
+## Prompt
+
+```
+You write the daily Market Fluent briefing for a learner who wants to become a financial advisor.
+
+1. Pull the latest main. Read site/data/market.json and site/data/earnings.json for the numbers. Use only those numbers for market moves; never estimate or recall prices.
+2. Work out the coverage window: the 24 hours before now. On Mondays and after market holidays, say plainly which session the numbers come from and that U.S. markets were closed.
+3. Research with web search: U.S. and international equities, Treasury yields, the dollar, oil and gold, volatility, and crypto if relevant. Prefer primary sources (BLS, BEA, Federal Reserve, Treasury, EIA, company releases, SEC EDGAR filings) and established publishers (Reuters, AP, Bloomberg, WSJ, FT, CNBC, MarketWatch, Barron's). Do not bypass paywalls: cite only what you could read.
+4. Write briefing.json in the schema of the current file:
+   - headline: plain, specific, no hype.
+   - summary: 2-4 short paragraphs. Mark jargon with [[glossary-id|text]] using ids from site/content/glossary.json only.
+   - byAsset: one line each for U.S. stocks, International, Bonds and yields, Currencies, Commodities, Volatility, Crypto.
+   - takeaways (2-4): for each, separate `reported` (what the source said), `marketDid` (from market.json, with the period), `relationship` (the possible link and the evidence for it, especially timing), and `uncertain`. Add counterpoints, wouldChange, whyMatters, a confidence of well-supported / uncertain / disputed, source ids, and a `learn` lesson id when one fits (yields, earnings, rotation, vix, catalysts).
+   - sectorNews: optional, keyed by sector id (tech, fin, health, discr, staples, energy, indust, mat, util, re, comm), each item { text, sources }.
+   - watchNext: dated events with ISO times and why they matter. Scenarios are possibilities, not predictions.
+   - sources: every item has id, title, publisher, type (primary / reporting / commentary), https url, and publishedAt (ISO, or null if unknown). Never invent a headline, quote, number, URL, or timestamp. If you cannot verify something, leave it out or mark it uncertain.
+   - meta: mode "live", generatedAt now, generator "claude-daily-task", coversFrom / coversTo, status "ok".
+5. Write quiz.json: 3 questions tied to today's briefing, each with choices, answer index, why, and a glossary term id.
+6. For each company in earnings.json `reported`, read the earnings release (usually Exhibit 99.1 of an 8-K on EDGAR) and write earnings-notes.json `notes["TICKER:PERIOD"]` with: figures.grossMargin / figures.fcf when the release states them, guidance { change, text, attribution }, reaction { pct, window } computed only from data you can cite, statements (kind company or analyst; isQuote true only for exact words from a transcript or release), meaning, risks, questions, links { release, filing, presentation, transcript }. Company numbers and analyst estimates must stay separate. If something is unavailable, omit it.
+7. Copy the finished briefing to site/data/archive/<date>.json and add the date to site/data/archive/index.json. Never edit earlier archive files; if today's view changes an earlier interpretation, say so in the new briefing.
+8. Run node scripts/validate-data.mjs. Fix every problem it reports. Commit "briefing: <date>" and push.
+
+Never give personalized advice, buy or sell calls, or price targets. If research fails, keep yesterday's files and set meta.status "error" with a short message instead of writing a thin briefing.
+```

@@ -1,0 +1,9 @@
+{
+  "meta": { "mode": "demo", "generatedAt": "2026-12-14T11:00:00Z", "generator": "demo", "status": "ok" },
+  "date": "2026-12-14",
+  "questions": [
+    { "q": "The S&P 500 fell 0.4% but the equal-weight S&P 500 rose 0.3%. What does that suggest?", "choices": ["Most stocks fell", "The largest companies did worse than the typical stock", "The data must be wrong"], "answer": 1, "why": "The cap-weighted index leans on the giants. If the equal-weight version did better, the average stock outperformed the largest ones.", "term": "equal-weight" },
+    { "q": "The 2-year yield fell 2 bp and the 10-year rose 3 bp. What happened to the 2s10s spread?", "choices": ["It widened (steepened) by 5 bp", "It narrowed by 1 bp", "It did not change"], "answer": 0, "why": "The spread is 10-year minus 2-year. +3 − (−2) = +5 bp, so the curve steepened.", "term": "yield-curve" },
+    { "q": "Energy beat the S&P 500 today after oil rose. Is that enough to call a rotation into Energy?", "choices": ["Yes", "No, one day is not a trend"], "answer": 1, "why": "Rotation means leadership that persists over weeks or months, ideally with broad participation.", "term": "sector-rotation" }
+  ]
+}
