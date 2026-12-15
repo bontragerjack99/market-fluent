@@ -1,66 +1,94 @@
 {
   "meta": {
-    "mode": "demo",
-    "generatedAt": "2026-12-14T11:00:00Z",
-    "generator": "demo",
-    "coversFrom": "2026-12-11T11:00:00Z",
-    "coversTo": "2026-12-14T11:00:00Z",
+    "mode": "live",
+    "generatedAt": "2026-12-15T12:55:00Z",
+    "generator": "claude-daily-task",
+    "coversFrom": "2026-12-14T12:40:00Z",
+    "coversTo": "2026-12-15T12:40:00Z",
     "status": "ok",
-    "message": "Sample briefing that shows the layout. The events, numbers and sources below are illustrative, not real news."
+    "message": "Covers Monday's U.S. session (Dec. 14) and overnight trading in Asia. Some official series lag: the FRED S&P 500, 10-year yield, VIX and dollar values are as of Friday, Dec. 11, and WTI is as of Dec. 8. Monday's S&P 500 move below uses the SPY ETF."
   },
-  "headline": "Small-caps led while big tech slipped; yields barely moved",
+  "headline": "Banks and tech pulled stocks lower Monday as an early rally faded; Oracle beat after the close",
   "summary": [
-    "In this sample, Friday's session ended mixed. The S&P 500 slipped 0.4% while the Russell 2000 rose 0.9%, a sign of [[breadth|broader participation]] beyond the largest companies. The [[equal-weight|equal-weight S&P 500]] beat the regular index, which says the typical stock did better than the giants.",
-    "Rates were calm. The 10-year [[treasury-yield|Treasury yield]] rose 3 [[basis-point|basis points]] and the 2-year fell 2, so the [[yield-curve|yield curve]] steepened slightly. Oil gained 1.6%, helping Energy lead the sectors.",
-    "Since today is Monday, this briefing covers Friday's session and weekend news. U.S. stocks did not trade Saturday or Sunday."
+    "U.S. stocks gave up an early gain and closed lower Monday. SPY, the ETF that tracks the S&P 500, fell 1.11%, the Nasdaq Composite fell 1.18%, and the Dow fell 1.01%. The Associated Press said banks were among the heaviest drags, on worries that high interest rates will slow the economy. That came five days after the Federal Reserve raised its [[fed-funds|federal funds rate]] range by a quarter point to 4% to 4.25%, citing its [[dual-mandate|dual mandate]] and inflation that \"remains elevated.\"",
+    "The selling was not just about banks. Technology (XLK) fell 1.85% and Communication Services (XLC) fell 1.92%, the two worst sectors. Over the past month SPY is down 7.88% while the [[equal-weight|equal-weight S&P 500]] (RSP) is down 4.75%, so the largest companies have been doing worse than the typical stock.",
+    "After the close, Oracle reported quarterly revenue of $22.1 billion, up 38%, ahead of analyst [[consensus|consensus]]. Its contracted backlog, called [[rpo|remaining performance obligations]], reached $638 billion. But it spent $30.8 billion on [[capex|capital spending]] in the quarter, leaving [[fcf|free cash flow]] at negative $24.4 billion.",
+    "Today brings the November [[ppi|Producer Price Index]] at 8:30 a.m. ET, a wholesale inflation reading the AP says is expected to show slower but still too-high inflation. Retail sales follow Wednesday and Micron reports Thursday."
   ],
   "byAsset": [
-    { "asset": "U.S. stocks", "text": "Mixed. Mega-cap tech fell; small-caps, Energy and Materials rose." },
-    { "asset": "International", "text": "Not covered in demo mode. The live briefing summarizes Europe and Asia from credible reporting." },
-    { "asset": "Bonds and yields", "text": "Small moves. 10-year +3 bp, 2-year −2 bp: a slight steepening." },
-    { "asset": "Currencies", "text": "The broad dollar index eased 0.2%." },
-    { "asset": "Commodities", "text": "WTI crude +1.6%. Gold, tracked through the GLD ETF, +0.4%." },
-    { "asset": "Volatility", "text": "VIX up 1.1 points to 16.8, still near its long-run average range." },
-    { "asset": "Crypto", "text": "Not covered in demo mode." }
+    { "asset": "U.S. stocks", "text": "Lower Monday: SPY −1.11%, Nasdaq −1.18%, Dow −1.01%, small caps (IWM) −0.89%. Only Utilities (+0.81%) and Consumer Discretionary (+0.14%) rose. SPY is down 3.29% over the past week." },
+    { "asset": "International", "text": "Per AP, Europe was mixed Monday. Asia fell Tuesday on renewed selling of AI-linked stocks: South Korea's Kospi −4.3%, Taiwan's Taiex −2.5%, Japan's Nikkei 225 −1.1%, Hong Kong's Hang Seng −1.2%. AP said U.S. futures were higher early Tuesday." },
+    { "asset": "Bonds and yields", "text": "Latest official data (Dec. 11): 10-year Treasury 4.88% (−5 bp on the day, −13 bp on the week), 2-year 4.74%. The 2s10s spread was 0.14 points on Dec. 14. AP reported the 10-year near 4.85% Monday, down from 5.08% earlier this month." },
+    { "asset": "Currencies", "text": "The broad dollar index was little changed (−0.03%) on Dec. 11, the latest official reading, and up 0.46% on the week. AP reported the euro at $1.0737 early Tuesday." },
+    { "asset": "Commodities", "text": "Gold, tracked through GLD, fell 1.59% Monday. The official WTI series last printed $84.21 on Dec. 8, so it misses recent moves; AP reported U.S. crude at $77.72 and Brent at $84.85 early Tuesday, after Brent's drop Friday to a four-month low." },
+    { "asset": "Volatility", "text": "VIX was 23.25 on Dec. 11 (latest official value), down 2.98 points that day but up 1.58 on the week. Above 20 signals more expected turbulence than usual." },
+    { "asset": "Crypto", "text": "Not covered today: no verified reporting on crypto prices in the coverage window." }
   ],
   "takeaways": [
     {
       "id": "t1",
-      "title": "Tech lagged after a chip company's cautious outlook",
+      "title": "Banks led Monday's decline on worries that high rates will slow the economy",
       "confidence": "uncertain",
-      "reported": "An illustrative chip designer said in its quarterly release that next-quarter revenue would grow more slowly than analysts expected.",
-      "marketDid": "Information Technology fell 1.1% on the day, the worst sector, while the equal-weight S&P 500 rose 0.3%.",
-      "relationship": "The timing fits: the release came out before the open and the sector was weak from the start. Semiconductor stocks often move together on one large company's outlook.",
-      "uncertain": "Tech had risen sharply over the prior three months, so some selling may be profit-taking unrelated to the release. One day does not show a lasting shift away from tech.",
-      "counterpoints": ["Tech is still up over 1 month and 3 months in this sample.", "One company's guidance may not reflect industry-wide demand."],
-      "wouldChange": "Other chipmakers confirming or contradicting the slowdown in their own reports.",
-      "whyMatters": "Tech is the largest sector in the S&P 500, so its moves have an outsized effect on the index.",
-      "sources": ["s1", "s3"],
-      "learn": "catalysts"
+      "reported": "AP reported that banks were among the heaviest drags, with JPMorgan Chase down 2.9% at the close and about 19% below its August record. AP tied the weakness to worries that high interest rates will slow the economy, raise loan defaults and discourage borrowing. The Fed raised its target range to 4% to 4.25% on Dec. 9, and AP said investors expect at least a couple more hikes in 2027.",
+      "marketDid": "Financials (XLF) fell 1.20% Monday, 4.60% over the past week and 7.82% over the past month. SPY fell 1.11% Monday.",
+      "relationship": "The timing fits a rate story: the Fed hiked last week, signaled more hikes, and banks have weakened since. Higher rates can help banks earn more on loans, but they also raise the risk that borrowers default and loan demand shrinks. AP's reporting says investors are focused on that second effect.",
+      "uncertain": "The whole market fell, so banks may simply be moving with it. Financials dropped about as much as SPY on Monday. AP's explanation is reporters summarizing investor worries, not a measured cause.",
+      "counterpoints": ["Technology and Communication Services fell more than Financials on Monday.", "The 10-year yield has eased from 5.08% earlier in the month, per AP, which would normally take some pressure off rate-sensitive stocks."],
+      "wouldChange": "Rising loan-loss provisions or weaker loan growth when banks report in January would support the slowdown worry. A cooler PPI or retail sales report that lowers expectations for 2027 hikes could ease it.",
+      "whyMatters": "Financials are one of the largest S&P 500 sectors, and bank stocks are often read as a gauge of how investors see the economy and credit conditions.",
+      "sources": ["s1", "s3", "s4", "s10"],
+      "learn": "yields"
     },
     {
       "id": "t2",
-      "title": "Rates were calm ahead of this week's Fed meeting",
+      "title": "Oracle beat on revenue, but its AI spending turned free cash flow sharply negative",
+      "confidence": "uncertain",
+      "reported": "Oracle's release said fiscal Q2 revenue rose 38% to $22.1 billion, cloud revenue rose 80% to $14.3 billion, and remaining performance obligations reached $638 billion. Capital spending was $30.8 billion and free cash flow was negative $24.4 billion. Oracle kept its fiscal 2027 outlook of more than $90 billion in revenue and $90 billion to $95 billion in capex.",
+      "marketDid": "Technology (XLK), which includes Oracle, fell 1.85% Monday, before the report. Oracle's own after-hours move is not in our data; AP reported a 1.7% after-hours gain, and other outlets reported early moves of about 3.6% to 4.4%.",
+      "relationship": "The report came after the close, so it did not drive Monday's tech decline. AP said AI data-center stocks swung sharply lower in the last minutes of trading, which suggests investors are weighing heavy AI spending against the returns it will bring. Oracle's numbers show both sides: fast growth and a large cash drain.",
+      "uncertain": "After-hours prices are thin and the reported moves differ by source. Tuesday's regular session is a better read of the reaction. Whether the backlog converts into cash on schedule is not yet known.",
+      "counterpoints": ["Revenue beat the Finnhub consensus by about 1.6%, a solid but not huge margin.", "Oracle says the negative cash flow funds contracted demand, and it expects second-half free cash flow near negative $5 billion, a big improvement."],
+      "wouldChange": "Micron's results Thursday and Asian chip stocks' direction will show whether AI-hardware worries are spreading or fading.",
+      "whyMatters": "Large AI-related companies carry heavy weight in the S&P 500. How investors treat AI spending shapes the index, not just a few stocks.",
+      "sources": ["s5", "s6", "s7", "s3", "s10"],
+      "learn": "earnings"
+    },
+    {
+      "id": "t3",
+      "title": "The typical stock is holding up better than the giants",
       "confidence": "well-supported",
-      "reported": "In this sample, the Federal Reserve's policy meeting is scheduled for this week, with a decision Wednesday at 2:00 p.m. ET.",
-      "marketDid": "The 2-year yield, which tracks Fed expectations closely, fell 2 bp. The 10-year rose 3 bp.",
-      "relationship": "Small, offsetting moves are typical before a scheduled Fed decision, when traders wait for new information.",
-      "uncertain": "The slight steepening could reflect several things, including longer-term inflation views or Treasury supply. The data alone cannot separate them.",
-      "counterpoints": ["Moves of 2 to 3 bp are within normal daily noise."],
-      "wouldChange": "A surprise in the Fed's statement or its projections for future rates.",
-      "whyMatters": "Interest rates affect borrowing costs, how investors value future profits, and rate-sensitive sectors such as Utilities and Real Estate.",
-      "sources": ["s2"],
-      "learn": "yields"
+      "reported": "No single report; this comes from the sector and index ETF data in the app.",
+      "marketDid": "Over the past month SPY fell 7.88% while the equal-weight RSP fell 4.75%. Over three months SPY fell 7.92% and RSP fell only 1.74%. Technology (XLK) is down 16.63% over three months.",
+      "relationship": "SPY weights companies by size, so the largest tech names drive it. RSP gives each company the same weight. When RSP beats SPY by this much for months, the biggest companies are the main source of the decline.",
+      "uncertain": "This shows where losses came from, not why. Equal-weight also fell, so most stocks are still down. Leadership can flip quickly.",
+      "counterpoints": ["Over the past week RSP (−3.47%) did slightly worse than SPY (−3.29%), so the gap was not widening in the latest stretch."],
+      "wouldChange": "If RSP starts falling faster than SPY over several weeks, the weakness would be spreading beyond the largest companies.",
+      "whyMatters": "Clients often judge 'the market' by the S&P 500 alone. Knowing whether a decline is concentrated or broad helps explain why a diversified portfolio may behave differently from the headline index.",
+      "sources": ["s10"],
+      "learn": "rotation"
     }
   ],
+  "sectorNews": {
+    "fin": [{ "text": "Banks were among Monday's heaviest drags; JPMorgan fell 2.9%, about 19% below its August record, per AP.", "sources": ["s1", "s3"] }],
+    "tech": [{ "text": "Oracle reported fiscal Q2 revenue of $22.1 billion (+38%) and a $638 billion backlog after Monday's close, with free cash flow of negative $24.4 billion.", "sources": ["s5"] }],
+    "health": [{ "text": "Bristol Myers Squibb fell 8.4% after discouraging results from a trial of its stroke drug milvexian, per AP.", "sources": ["s2", "s3"] }]
+  },
   "watchNext": [
-    { "when": "2026-12-16T19:00:00Z", "event": "Fed policy decision (illustrative)", "why": "Changes in the rate outlook ripple through yields, the dollar, and stock valuations.", "source": "s2" },
-    { "when": "2026-12-17T13:30:00Z", "event": "Weekly jobless claims (illustrative)", "why": "An early read on the job market, which shapes Fed expectations.", "source": null }
+    { "when": "2026-12-15T13:30:00Z", "event": "November Producer Price Index (BLS)", "why": "Wholesale prices can feed into consumer inflation. A hot reading could firm up expectations for more Fed hikes in 2027; a cool one could ease them.", "source": "s8" },
+    { "when": "2026-12-16T13:30:00Z", "event": "November retail sales (Census Bureau)", "why": "A read on consumer spending, the largest part of the economy. Weak sales would feed the slowdown worry weighing on banks.", "source": "s9" },
+    { "when": "2026-12-17T21:00:00Z", "event": "Micron earnings, after the close (exact release time not confirmed)", "why": "A major AI memory-chip supplier. Its outlook is a test of whether AI hardware demand is holding up after this week's swings in AI-linked stocks.", "source": null }
   ],
   "sources": [
-    { "id": "s1", "title": "Quarterly results press release (illustrative example)", "publisher": "Example Chip Co.", "type": "primary", "url": null, "publishedAt": "2026-12-11T12:05:00Z", "illustrative": true },
-    { "id": "s2", "title": "FOMC meeting calendar (illustrative example)", "publisher": "Federal Reserve Board", "type": "primary", "url": null, "publishedAt": null, "illustrative": true },
-    { "id": "s3", "title": "Chip stocks slide on outlook (illustrative example)", "publisher": "Example Wire", "type": "reporting", "url": null, "publishedAt": "2026-12-11T15:40:00Z", "illustrative": true }
+    { "id": "s1", "title": "How major US stock indexes fared Monday 12/14/2026", "publisher": "Associated Press (via Yahoo Finance)", "type": "reporting", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html", "publishedAt": "2026-12-14T21:22:00Z" },
+    { "id": "s2", "title": "S&P 500 drops 1.2% after an early gain for U.S. stocks quickly evaporates", "publisher": "Associated Press (via BNN Bloomberg)", "type": "reporting", "url": "https://www.bnnbloomberg.ca/markets/2026/12/14/us-stocks-remain-relatively-steady-following-last-weeks-sell-off/", "publishedAt": "2026-12-14T11:18:00Z" },
+    { "id": "s3", "title": "Asian markets fall while US futures advance after a retreat on Wall St", "publisher": "Associated Press (via WPXI)", "type": "reporting", "url": "https://www.wpxi.com/news/business/asian-stocks-drop/45TCOZ2AUU7GXAY6Y46XULUNYY/", "publishedAt": "2026-12-15T04:52:00Z" },
+    { "id": "s4", "title": "Federal Reserve issues FOMC statement (Dec. 9, 2026)", "publisher": "Federal Reserve Board", "type": "primary", "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf", "publishedAt": "2026-12-09T19:00:00Z" },
+    { "id": "s5", "title": "Oracle Announces Strong Q2 Results, Beating Revenue Guidance by Nearly $1 Billion", "publisher": "Oracle (press release via PR Newswire, StockTitan copy)", "type": "primary", "url": "https://www.stocktitan.net/news/ORCL/oracle-announces-strong-q2-results-beating-revenue-guidance-by-6g7trb5eb9z1.html", "publishedAt": "2026-12-14T21:05:00Z" },
+    { "id": "s6", "title": "Oracle beats on earnings and revenue", "publisher": "Yahoo Finance", "type": "reporting", "url": "https://finance.yahoo.com/markets/stocks/article/oracle-beats-on-earnings-and-revenue-210729373.html", "publishedAt": "2026-12-14T21:07:00Z" },
+    { "id": "s7", "title": "Oracle Shares Surge as Much as 6% Post-Market as Q2 Cloud Revenue Grows 80%, Free Cash Flow at Negative $24.4 Billion", "publisher": "TradingKey", "type": "commentary", "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262348498-oracle-q2-earnings-oci-free-cash-flow-tradingkey", "publishedAt": null },
+    { "id": "s8", "title": "Schedule of releases for the Producer Price Index", "publisher": "U.S. Bureau of Labor Statistics", "type": "primary", "url": "https://www.bls.gov/schedule/news_release/ppi.htm", "publishedAt": null },
+    { "id": "s9", "title": "US Retail Sales, 16 December 2026 (economic calendar)", "publisher": "Forex Fundamentals", "type": "commentary", "url": "https://forexfundamentals.com/economic-calendar/us-retail-sales/2026-12-16", "publishedAt": null },
+    { "id": "s10", "title": "Sector and index ETF end-of-day returns (SPY, RSP, XLF, XLK and others)", "publisher": "Alpha Vantage", "type": "data", "url": "https://www.alphavantage.co/", "publishedAt": null }
   ],
-  "teach": ["catalysts", "rotation"]
+  "teach": ["yields", "earnings", "rotation"]
 }

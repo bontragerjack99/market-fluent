@@ -1,1 +1,40 @@
-{ "meta": { "mode": "demo", "generatedAt": "2026-12-14T11:00:00Z", "generator": "demo" }, "notes": {} }
+{
+  "meta": { "mode": "live", "generatedAt": "2026-12-15T12:55:00Z", "generator": "claude-daily-task" },
+  "notes": {
+    "ORCL:Q2 2027": {
+      "figures": {
+        "revenue": { "actual": 22089000000, "estimate": 21741804991, "yoyPct": 38, "note": "Cloud revenue was $14.3 billion, up 80%. Remaining performance obligations reached $638 billion, up $115 billion from a year earlier." },
+        "eps": { "actual": 2.04, "estimate": 1.9322, "basis": "as reported by Finnhub, usually adjusted", "gaap": 1.58, "gaapNote": "Down from $2.10 a year earlier. Oracle says non-GAAP EPS fell 10% but rose 33% excluding a one-time gain in the prior-year quarter." },
+        "fcf": { "actual": -24400000000, "note": "Stated in the release. Operating cash flow was $6.4 billion and capital spending was $30.8 billion in the quarter." }
+      },
+      "guidance": {
+        "change": "maintained",
+        "text": "Q3: revenue growth of 36% to 40% in USD (38% to 42% constant currency), cloud growth of 75% to 81% in USD, non-GAAP EPS of $2.03 to $2.11 in USD. Fiscal 2027: revenue above $90 billion, non-GAAP EPS above $8.10, capex of $90 billion to $95 billion, and second-half free cash flow of about negative $5 billion.",
+        "attribution": "Figures from Oracle's Dec. 14 release. 'Maintained' for the full-year outlook per TradingKey's reading; we did not see the prior guidance document ourselves."
+      },
+      "reaction": {
+        "pct": 1.7,
+        "window": "After-hours Dec. 14, per AP. Other outlets reported early after-hours gains of about 3.6% to 4.4%; thin trading makes these unreliable. Regular-session move Dec. 14 before the report: +1.5% per AP."
+      },
+      "statements": [
+        { "kind": "company", "speaker": "Oracle earnings release", "isQuote": false, "text": "Oracle expects fiscal 2027 capital spending of $90 billion to $95 billion, with a net cash outlay of about $70 billion, and second-half free cash flow of about negative $5 billion." },
+        { "kind": "analyst", "speaker": "Yahoo Finance, citing Wall Street expectations", "isQuote": false, "text": "Revenue of $22.09 billion and adjusted EPS of $2.04 topped expectations of $21.3 billion and $1.89." }
+      ],
+      "meaning": "Demand for Oracle's cloud capacity is strong and contracted far into the future, but Oracle is paying for it now. The quarter traded near-term cash for long-term revenue. Investors are judging whether the backlog will turn into profit fast enough to justify the spending.",
+      "risks": [
+        "Free cash flow of negative $24.4 billion in one quarter means Oracle relies on borrowing or other financing to fund its build-out.",
+        "A backlog concentrated in large AI customers can shrink if those customers pull back.",
+        "GAAP EPS fell from a year earlier even as revenue rose 38%."
+      ],
+      "questions": [
+        "How much of the $638 billion backlog is expected to be recognized in the next 12 months?",
+        "How is Oracle financing the gap between operating cash flow and capex, and how has its debt changed?",
+        "Does the second-half free cash flow target of about negative $5 billion depend on capex slowing?"
+      ],
+      "links": {
+        "release": "https://www.stocktitan.net/news/ORCL/oracle-announces-strong-q2-results-beating-revenue-guidance-by-6g7trb5eb9z1.html",
+        "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ORCL&type=8-K&dateb=&owner=include&count=10"
+      }
+    }
+  }
+}

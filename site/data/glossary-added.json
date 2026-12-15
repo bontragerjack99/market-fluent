@@ -1,1 +1,32 @@
-{ "meta": { "generatedAt": "2026-12-14T20:40:00Z", "generator": "seed" }, "terms": [] }
+{
+  "meta": { "generatedAt": "2026-12-15T12:55:00Z", "generator": "claude-daily-task" },
+  "terms": [
+    {
+      "id": "ppi",
+      "term": "Producer Price Index (PPI)",
+      "short": "A monthly government measure of the prices businesses receive for their goods and services.",
+      "long": "The Bureau of Labor Statistics publishes the PPI each month. It tracks wholesale prices, before goods reach consumers, so it can hint at where consumer inflation is heading. Markets watch it because it shapes expectations for Fed rate decisions.",
+      "example": "If the PPI for final demand rises 0.5% in a month, businesses on average received 0.5% more for what they sold than the month before. Some of that cost may later show up in consumer prices.",
+      "related": ["inflation", "fed", "fed-funds"],
+      "addedOn": "2026-12-15"
+    },
+    {
+      "id": "rpo",
+      "term": "Remaining performance obligations (RPO)",
+      "short": "Revenue a company has under signed contracts but has not yet recognized.",
+      "long": "RPO is a contracted backlog. It is common for software and cloud companies that sign multi-year deals. A large RPO suggests future revenue, but it arrives over years, and the company may need to spend heavily to deliver it.",
+      "example": "Oracle reported RPO of $638 billion for its fiscal Q2 2027, against quarterly revenue of $22.1 billion, so the backlog is roughly 29 quarters of current revenue.",
+      "related": ["revenue", "guidance", "capex"],
+      "addedOn": "2026-12-15"
+    },
+    {
+      "id": "dual-mandate",
+      "term": "Dual mandate",
+      "short": "The Federal Reserve's two goals set by Congress: maximum employment and stable prices.",
+      "long": "The Fed sets interest rates to balance jobs and inflation. When inflation runs well above its 2% target, the Fed may raise rates even if that risks slowing hiring. Its statements explain decisions in terms of these two goals.",
+      "example": "On Dec. 9, 2026 the Fed raised its target range to 4% to 4.25% in support of its dual mandate, saying inflation remains elevated while the unemployment rate has changed little.",
+      "related": ["fed", "fed-funds", "inflation"],
+      "addedOn": "2026-12-15"
+    }
+  ]
+}
