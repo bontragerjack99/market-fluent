@@ -1,28 +1,37 @@
 {
  "meta": {
   "mode": "live",
-  "generatedAt": "2026-12-15T12:18:27.472Z",
+  "generatedAt": "2026-12-15T12:51:37.055Z",
   "generator": "scripts/fetch-market.mjs",
   "status": "ok"
  },
  "indicators": [
   {
    "id": "spx",
-   "label": "S&P 500",
+   "label": "S&P 500 (SPY ETF)",
    "group": "equities",
-   "unit": "index points",
+   "unit": "USD per share",
    "term": "index",
-   "value": 7066.17,
-   "change": 0.278,
+   "value": 697.43,
+   "change": -1.11,
    "changeKind": "pct",
-   "week": -3.164,
-   "asOf": "2026-12-11T21:00:00.000Z",
+   "week": -3.29,
+   "asOf": "2026-12-14T21:00:00.000Z",
    "dataType": "eod",
    "source": {
-    "name": "FRED (St. Louis Fed)",
-    "url": "https://fred.stlouisfed.org/series/SP500"
+    "name": "Alpha Vantage (end-of-day)",
+    "url": "https://www.alphavantage.co/"
    },
-   "decimals": 2
+   "decimals": 2,
+   "proxy": "SPY ETF used because FRED publishes the S&P 500 index level a day late.",
+   "index": {
+    "value": 7066.17,
+    "asOf": "2026-12-11T21:00:00.000Z",
+    "source": {
+     "name": "FRED (St. Louis Fed)",
+     "url": "https://fred.stlouisfed.org/series/SP500"
+    }
+   }
   },
   {
    "id": "ndx",
@@ -85,15 +94,15 @@
    "group": "rates",
    "unit": "percent",
    "term": "treasury-yield",
-   "value": 4.88,
-   "change": -5,
+   "value": 4.86,
+   "change": -2,
    "changeKind": "bp",
-   "week": -13,
-   "asOf": "2026-12-11T21:00:00.000Z",
-   "dataType": "eod",
+   "week": -15,
+   "asOf": "2026-12-14T21:00:00.000Z",
+   "dataType": "official",
    "source": {
-    "name": "FRED (St. Louis Fed)",
-    "url": "https://fred.stlouisfed.org/series/DGS10"
+    "name": "U.S. Treasury (daily par yield curve)",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
    },
    "decimals": 2
   },
@@ -103,15 +112,15 @@
    "group": "rates",
    "unit": "percent",
    "term": "treasury-yield",
-   "value": 4.74,
-   "change": -4,
+   "value": 4.72,
+   "change": -2,
    "changeKind": "bp",
-   "week": -5,
-   "asOf": "2026-12-11T21:00:00.000Z",
-   "dataType": "eod",
+   "week": -7,
+   "asOf": "2026-12-14T21:00:00.000Z",
+   "dataType": "official",
    "source": {
-    "name": "FRED (St. Louis Fed)",
-    "url": "https://fred.stlouisfed.org/series/DGS2"
+    "name": "U.S. Treasury (daily par yield curve)",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
    },
    "decimals": 2
   },
@@ -194,15 +203,15 @@
    "group": "volatility",
    "unit": "index (annualized %)",
    "term": "vix",
-   "value": 23.25,
-   "change": -2.98,
+   "value": 24.61,
+   "change": 1.36,
    "changeKind": "abs",
-   "week": 1.58,
-   "asOf": "2026-12-11T21:00:00.000Z",
+   "week": 1.35,
+   "asOf": "2026-12-14T21:00:00.000Z",
    "dataType": "eod",
    "source": {
-    "name": "FRED (St. Louis Fed)",
-    "url": "https://fred.stlouisfed.org/series/VIXCLS"
+    "name": "Cboe (VIX daily history)",
+    "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/"
    },
    "decimals": 2
   }
