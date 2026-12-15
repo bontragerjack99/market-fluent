@@ -1,7 +1,7 @@
 {
  "meta": {
   "mode": "live",
-  "generatedAt": "2026-12-15T12:51:37.092Z",
+  "generatedAt": "2026-12-15T22:58:45.080Z",
   "generator": "scripts/fetch-earnings.mjs",
   "status": "ok"
  },
@@ -17,15 +17,6 @@
    "hour": "unknown",
    "epsEstimate": 0.9441,
    "revenueEstimate": 4756490717,
-   "dataType": "eod"
-  },
-  {
-   "ticker": "HEI",
-   "company": "HEICO Corporation",
-   "date": "2026-12-15",
-   "hour": "amc",
-   "epsEstimate": 1.6647,
-   "revenueEstimate": 1446453673,
    "dataType": "eod"
   },
   {
@@ -156,6 +147,29 @@
   }
  ],
  "reported": [
+  {
+   "ticker": "HEI",
+   "company": "HEICO Corporation",
+   "period": "Q4 2026",
+   "reportedAt": "2026-12-15T12:00:00Z",
+   "reportedDateOnly": true,
+   "hour": "amc",
+   "dataType": "eod",
+   "figures": {
+    "revenue": {
+     "actual": 1459140000,
+     "estimate": 1446453673
+    },
+    "eps": {
+     "actual": 1.77,
+     "estimate": 1.6647,
+     "basis": "as reported by Finnhub, usually adjusted"
+    }
+   },
+   "links": {
+    "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=HEI&type=8-K&dateb=&owner=include&count=10"
+   }
+  },
   {
    "ticker": "ORCL",
    "company": "Oracle Corporation",
