@@ -63,6 +63,27 @@ const oldSec = Object.fromEntries((old.sectors || []).map((s) => [s.id, s]));
 const out = { meta: {}, indicators: [], benchmark: old.benchmark, equalWeight: old.equalWeight, sectors: [] };
 let live = false;
 
+// Same-day sources that need no key. FRED republishes both a day later, so they win when newer.
+async function getText(url) { const r = await fetch(url, { headers: { 'User-Agent': 'market-fluent-data-bot' } }); if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.text(); }
+const mdy = (s) => { const [m, d, y] = s.replace(/"/g, '').split('/'); return `${y}-${m.padStart(2, '0')}-${d.padStart(2, '0')}`; };
+const parseCsv = (t) => { const [head, ...rows] = t.trim().split(/\r?\n/); const cols = head.split(',').map((c) => c.replace(/"/g, '').trim()); return rows.map((r) => Object.fromEntries(r.split(',').map((v, i) => [cols[i], v.replace(/"/g, '').trim()]))); };
+const sameDay = [];
+try {
+  const y = new Date().getUTCFullYear();
+  const tUrl = (yr) => `https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/${yr}/all?type=daily_treasury_yield_curve&field_tdr_date_value=${yr}&page&_format=csv`;
+  let rows = parseCsv(await getText(tUrl(y)));
+  if (rows.length < 7) rows = rows.concat(parseCsv(await getText(tUrl(y - 1))));
+  rows = rows.map((r) => ({ d: mdy(r.Date), y2: +r['2 Yr'], y10: +r['10 Yr'] })).filter((r) => r.y2 && r.y10).sort((a, b) => (a.d < b.d ? 1 : -1));
+  const T = { name: 'U.S. Treasury (daily par yield curve)', url: 'https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve' };
+  const mk = (id, label, unit, term, f) => ({ id, label, group: 'rates', unit, term, value: +f(rows[0]).toFixed(2), change: diff('bp', f(rows[0]), f(rows[1])), changeKind: 'bp', week: rows[5] ? diff('bp', f(rows[0]), f(rows[5])) : null, asOf: nyClose(rows[0].d), dataType: 'official', source: T, decimals: 2 });
+  sameDay.push(mk('us10y', '10-year Treasury yield', 'percent', 'treasury-yield', (r) => r.y10), mk('us2y', '2-year Treasury yield', 'percent', 'treasury-yield', (r) => r.y2), mk('curve', '2s10s spread', 'percentage points', 'yield-curve', (r) => r.y10 - r.y2));
+} catch (e) { errors.push(`Treasury yields: ${e.message}; using FRED`); }
+try {
+  const rows = parseCsv(await getText('https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv')).map((r) => ({ d: mdy(r.DATE), v: +r.CLOSE })).filter((r) => r.v).sort((a, b) => (a.d < b.d ? 1 : -1));
+  sameDay.push({ id: 'vix', label: 'VIX', group: 'volatility', unit: 'index (annualized %)', term: 'vix', value: rows[0].v, change: diff('abs', rows[0].v, rows[1].v), changeKind: 'abs', week: rows[5] ? diff('abs', rows[0].v, rows[5].v) : null,
+    asOf: nyClose(rows[0].d), dataType: 'eod', source: { name: 'Cboe (VIX daily history)', url: 'https://www.cboe.com/tradable_products/vix/vix_historical_data/' }, decimals: 2 });
+} catch (e) { errors.push(`Cboe VIX: ${e.message}; using FRED`); }
+
 if (SOURCES.has('fred') && FRED_KEY) {
   for (const s of FRED_SERIES) {
     try { out.indicators.push(await fred(s)); live = true; } catch (e) { const k = keep(oldInd[s[0]], s[0], redact(e.message, FRED_KEY)); if (k) out.indicators.push(k); else errors.push(`${s[0]}: ${redact(e.message, FRED_KEY)}`); }
@@ -83,7 +104,14 @@ if (SOURCES.has('av') && AV_KEY) {
     } catch (e) { const k = keep(oldInd[id], id, redact(e.message, AV_KEY)); if (k) out.indicators.push(k); else { errors.push(`${sym}: ${redact(e.message, AV_KEY)}`); if (oldInd[id]) out.indicators.push(oldInd[id]); } }
   }
   for (const [key, sym, label] of [['benchmark', 'SPY', 'S&P 500 (SPY)'], ['equalWeight', 'RSP', 'S&P 500 Equal Weight (RSP)']]) {
-    try { const r = await pull(sym); out[key] = { etf: sym, label, returns: r.returns, asOf: r.asOf, dataType: 'eod', source: AV_SRC }; }
+    try {
+      const r = await pull(sym); out[key] = { etf: sym, label, returns: r.returns, asOf: r.asOf, dataType: 'eod', source: AV_SRC };
+      if (sym === 'SPY') {
+        // FRED posts the S&P 500 level a day late, so the dashboard row uses SPY's same-day close.
+        out.indicators.push({ id: 'spx', label: 'S&P 500 (SPY ETF)', group: 'equities', unit: 'USD per share', term: 'index', value: r.rows[0].c, change: r.returns['1D'], changeKind: 'pct', week: r.returns['1W'],
+          asOf: r.asOf, dataType: 'eod', source: AV_SRC, decimals: 2, proxy: 'SPY ETF used because FRED publishes the S&P 500 index level a day late.'});
+      }
+    }
     catch (e) { out[key] = keep(old[key], sym, redact(e.message, AV_KEY)) || old[key]; }
   }
   for (const [id, etf] of Object.entries(SECTORS)) {
@@ -95,6 +123,18 @@ if (SOURCES.has('av') && AV_KEY) {
   for (const [id] of AV_PROXIES) if (oldInd[id]) out.indicators.push(oldInd[id]);
   out.sectors = old.sectors || [];
 }
+
+// For each id keep the freshest real value: a same-day source, this run's fetch, or an earlier run's newer one.
+const byId = new Map();
+for (const cand of [...out.indicators, ...sameDay, ...Object.values(oldInd).filter((o) => o.dataType !== 'demo' && o.dataType !== 'cached')]) {
+  const cur = byId.get(cand.id);
+  if (cand.id === 'spx' && !cand.source?.name?.startsWith('Alpha')) continue; // S&P row is SPY-based; FRED level goes in .index below
+  if (!cur || (cur.dataType === 'demo' && cand.dataType !== 'demo') || (cand.dataType !== 'demo' && cand.asOf > cur.asOf)) byId.set(cand.id, cand);
+}
+const fredSpx = out.indicators.find((i) => i.id === 'spx' && i.source?.url?.includes('SP500'));
+if (byId.has('spx') && fredSpx) byId.get('spx').index = { value: fredSpx.value, asOf: fredSpx.asOf, source: fredSpx.source };
+else if (!byId.has('spx') && fredSpx) byId.set('spx', fredSpx); // no SPY data yet: fall back to FRED, labeled with its date
+out.indicators = [...byId.values()];
 
 // Keep a stable display order.
 const order = [...FRED_SERIES.map((s) => s[0]), ...AV_PROXIES.map((s) => s[0])];

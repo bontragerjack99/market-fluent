@@ -22,6 +22,9 @@ export function statusStrip(now = new Date()) {
     h('div', null, h('p', { class: 'ms-label' }, s.label), h('p', { class: 'ms-detail' }, s.detail)));
 }
 
+// "Mon, Dec 14" for the session a value comes from, in New York time.
+export const closeDate = (iso) => (iso ? new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', weekday: 'short', month: 'short', day: 'numeric' }).format(new Date(iso)) : 'date unknown');
+
 export function quoteTile(ind) {
   const fmtChg = ind.changeKind === 'bp' ? bp : ind.changeKind === 'abs' ? (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + num(Math.abs(v)) : pct;
   const val = ind.unit === 'percent' ? num(ind.value) + '%' : ind.unit === 'percentage points' ? num(ind.value) + ' pts' : num(ind.value, ind.decimals ?? 2);
@@ -29,7 +32,7 @@ export function quoteTile(ind) {
     h('span', { class: 'tile-label' }, ind.label),
     h('span', { class: 'tile-val' }, val),
     change(ind.change, { fmt: fmtChg, label: ind.label }),
-    h('span', { class: 'tile-foot' }, badge(ind)));
+    h('span', { class: 'tile-foot' }, badge(ind), h('span', { class: 'tile-date' }, ind.dataType === 'demo' ? '' : closeDate(ind.asOf))));
 }
 
 function layer(label, text, cls) {
@@ -95,6 +98,7 @@ export async function render(root) {
     const tiles = pick.map((id) => m.data.indicators.find((i) => i.id === id)).filter(Boolean);
     root.append(h('section', { class: 'snap', 'aria-label': 'Market snapshot' },
       h('div', { class: 'tiles' }, tiles.map(quoteTile)),
+      tiles.some((t) => t.asOf?.slice(0, 10) !== tiles[0].asOf?.slice(0, 10)) && tiles.every((t) => t.dataType !== 'demo') ? h('p', { class: 'muted small' }, 'These values come from different sessions because sources publish on different schedules. Check each date.') : null,
       h('a', { class: 'more', href: '#/markets' }, 'All markets and sectors', icon('chevron', { size: 16 }))));
   }
 

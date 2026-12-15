@@ -24,7 +24,8 @@ function row(i) {
     h('div', { class: 'q-chg' }, change(i.change, { fmt: fmtChg(i), label: `${i.label} today` })),
     h('div', { class: 'q-week' }, h('span', { class: 'muted' }, '1W '), i.week == null ? 'n/a' : fmtChg(i)(i.week)),
     h('div', { class: 'q-meta' }, badge(i), h('span', null, `${i.unit} · as of ${dateTime(i.asOf)} · `, i.source?.url ? h('a', { href: i.source.url, target: '_blank', rel: 'noopener noreferrer' }, i.source.name) : i.source?.name || 'source unknown'),
-      i.proxy ? h('span', { class: 'proxy' }, i.proxy) : null));
+      i.proxy ? h('span', { class: 'proxy' }, i.proxy) : null,
+      i.index ? h('span', { class: 'proxy' }, `S&P 500 index level ${num(i.index.value)} as of ${dateTime(i.index.asOf, { dateOnly: true })} (${i.index.source?.name || 'FRED'}).`) : null));
   if (info) info.addEventListener('click', () => {
     const open = li.querySelector('.def');
     if (open) { open.remove(); info.setAttribute('aria-expanded', 'false'); return; }

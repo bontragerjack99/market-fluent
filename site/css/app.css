@@ -127,7 +127,8 @@ main { max-width: 760px; margin: 0 auto; padding: 18px 18px 40px; outline: none;
 .tile:hover { transform: translateY(-2px); } .tile:active { transform: scale(.98); }
 .tile-label { font-size: .78rem; color: var(--ink-3); font-weight: 500; }
 .tile-val { font: 600 1.3rem/1.2 var(--sans); font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
-.tile .chg { font-size: .85rem; } .tile-foot { margin-top: 4px; }
+.tile .chg { font-size: .85rem; } .tile-foot { margin-top: 4px; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.tile-date { font-size: .74rem; color: var(--ink-3); font-variant-numeric: tabular-nums; }
 .more { align-self: flex-end; font-size: .88rem; font-weight: 500; text-decoration: none; display: inline-flex; gap: 2px; align-items: center; }
 
 /* Briefing text */
