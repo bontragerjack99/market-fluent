@@ -1,7 +1,7 @@
 {
  "meta": {
   "mode": "live",
-  "generatedAt": "2026-12-14T23:00:16.934Z",
+  "generatedAt": "2026-12-15T12:18:27.472Z",
   "generator": "scripts/fetch-market.mjs",
   "status": "ok"
  },
@@ -30,11 +30,11 @@
    "group": "equities",
    "unit": "index points",
    "term": "index",
-   "value": 23587.96,
-   "change": 1.087,
+   "value": 23308.75,
+   "change": -1.184,
    "changeKind": "pct",
-   "week": -2.476,
-   "asOf": "2026-12-11T21:00:00.000Z",
+   "week": -2.171,
+   "asOf": "2026-12-14T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "FRED (St. Louis Fed)",
@@ -48,11 +48,11 @@
    "group": "equities",
    "unit": "index points",
    "term": "index",
-   "value": 48993.88,
-   "change": -0.315,
+   "value": 48499.55,
+   "change": -1.009,
    "changeKind": "pct",
-   "week": -3.481,
-   "asOf": "2026-12-11T21:00:00.000Z",
+   "week": -3.81,
+   "asOf": "2026-12-14T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "FRED (St. Louis Fed)",
