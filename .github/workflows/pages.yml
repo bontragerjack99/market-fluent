@@ -4,10 +4,12 @@ on:
   workflow_dispatch:
 permissions: { contents: read, pages: write, id-token: write }
 concurrency: { group: pages, cancel-in-progress: true }
+# Upload and deploy are separate jobs, as in GitHub's Pages starter workflow. In one job,
+# deploy-pages looked up the artifact ~200 ms after upload and intermittently found none
+# ("No artifacts named github-pages"), which left the site on the previous day's data.
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment: { name: github-pages, url: '${{ steps.d.outputs.page_url }}' }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -16,5 +18,17 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.d.outputs.page_url || steps.d2.outputs.page_url }}' }
+    steps:
       - id: d
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      # If the artifact still wasn't visible, wait and try once more before failing.
+      - if: steps.d.outcome == 'failure'
+        run: sleep 30
+      - id: d2
+        if: steps.d.outcome == 'failure'
         uses: actions/deploy-pages@v4
