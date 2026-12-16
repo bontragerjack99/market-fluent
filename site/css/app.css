@@ -367,3 +367,13 @@ textarea { font-size: 16px; }
 .o-right { background: var(--up-soft); color: var(--up); } .o-wrong { background: var(--down-soft); color: var(--down); }
 .g-term { display: inline-flex; gap: 8px; align-items: center; }
 .call > div:empty { display: none; }
+
+/* Reading the market */
+.reading { border-top: 3px solid var(--warn); }
+.reading > .mini-h { color: var(--warn); }
+.reading > h2 { font: 500 1.3rem/1.25 var(--serif); letter-spacing: -.01em; }
+.rl-claim { margin: 0; padding: 12px 14px; border-radius: var(--r-sm); background: var(--warn-soft); font-style: italic; color: var(--ink); }
+.rl-claim .layer-label { font-style: normal; }
+.rl-why { display: flex; flex-direction: column; gap: 10px; margin-top: 6px; padding-left: 20px; list-style: decimal; font-size: .95rem; }
+.rl-why li::marker { color: var(--ink-3); font-weight: 600; }
+.rl-claim .layer-label::before { display: none; }
