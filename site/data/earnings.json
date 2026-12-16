@@ -1,7 +1,7 @@
 {
  "meta": {
   "mode": "live",
-  "generatedAt": "2026-12-15T22:58:45.080Z",
+  "generatedAt": "2026-12-16T11:35:11.240Z",
   "generator": "scripts/fetch-earnings.mjs",
   "status": "ok"
  },
@@ -10,24 +10,6 @@
   "note": "Consensus estimates aggregated by Finnhub. Other providers may differ."
  },
  "upcoming": [
-  {
-   "ticker": "GIS",
-   "company": "General Mills Inc",
-   "date": "2026-12-15",
-   "hour": "unknown",
-   "epsEstimate": 0.9441,
-   "revenueEstimate": 4756490717,
-   "dataType": "eod"
-  },
-  {
-   "ticker": "TTC",
-   "company": "The Toro Company",
-   "date": "2026-12-15",
-   "hour": "amc",
-   "epsEstimate": 0.9848,
-   "revenueEstimate": 1120178546,
-   "dataType": "eod"
-  },
   {
    "ticker": "ABM",
    "company": "ABM Industries Inc",
@@ -143,6 +125,15 @@
    "hour": "bmo",
    "epsEstimate": 2.283,
    "revenueEstimate": 3304962672,
+   "dataType": "eod"
+  },
+  {
+   "ticker": "WS",
+   "company": "Worthington Steel Inc",
+   "date": "2026-12-23",
+   "hour": "unknown",
+   "epsEstimate": 1.0197,
+   "revenueEstimate": 3030414500,
    "dataType": "eod"
   }
  ],
