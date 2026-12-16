@@ -1,6 +1,6 @@
 # Daily briefing task (Claude scheduled task)
 
-Runs once a day at about 6:30 a.m. ET, after the morning data refresh. It researches the previous 24 hours, writes `site/data/briefing.json`, `site/data/quiz.json`, and `site/data/earnings-notes.json`, archives the briefing to `site/data/archive/YYYY-MM-DD.json`, runs `node scripts/validate-data.mjs`, and commits to `main`. The push redeploys the site.
+Runs once a day at about 6:30 a.m. ET, after the morning data refresh. It researches the previous 24 hours, writes `site/data/briefing.json`, `site/data/quiz.json`, and `site/data/earnings-notes.json`, archives the briefing to `site/data/archive/YYYY-MM-DD.json`, runs `node scripts/validate-data.mjs`, commits to `main`, then confirms the Pages deploy published that commit, starts one fresh deploy if it didn't, and leads its summary (sent to Jackson as a push notification) with a clear warning if the site still didn't update.
 
 ## Prompt
 
@@ -24,6 +24,15 @@ You write the daily Market Fluent briefing for a learner who wants to become a f
 7. For each company in earnings.json `reported`, read the earnings release (usually Exhibit 99.1 of an 8-K on EDGAR) and write earnings-notes.json `notes["TICKER:PERIOD"]` with: figures.grossMargin / figures.fcf when the release states them, guidance { change, text, attribution }, reaction { pct, window } computed only from data you can cite, statements (kind company or analyst; isQuote true only for exact words from a transcript or release), meaning, risks, questions, links { release, filing, presentation, transcript }. Company numbers and analyst estimates must stay separate. If something is unavailable, omit it.
 8. Copy the finished briefing to site/data/archive/<date>.json and add the date to site/data/archive/index.json. Never edit earlier archive files; if today's view changes an earlier interpretation, say so in the new briefing.
 9. Run node scripts/validate-data.mjs. Fix every problem it reports. Commit "briefing: <date>" and push.
+10. Confirm the site actually published. Use `gh api` (REST only). Let SHA be origin/main HEAD after your push.
+   a. Every 30 seconds for up to 10 minutes, check `gh api "repos/bontragerjack99/market-fluent/actions/runs?head_sha=$SHA&per_page=10"` until the "Deploy site" run is completed.
+   b. Published means: that run's conclusion is success AND the newest deployment in `gh api "repos/bontragerjack99/market-fluent/deployments?environment=github-pages&per_page=1"` has sha SHA (or a later main commit) with latest status (from .../deployments/<id>/statuses) state "success".
+   c. If not published (failed, cancelled, or no run appeared), start ONE fresh deploy: `gh api -X POST repos/bontragerjack99/market-fluent/actions/workflows/pages.yml/dispatches -f ref=main`. Never re-run the old run (rerun / rerun-failed-jobs): it uploads a second artifact and fails with "Multiple artifacts named github-pages". Wait up to 10 more minutes and check the new workflow_dispatch run the same way.
+   d. If it still did not publish, read the error from `gh api repos/bontragerjack99/market-fluent/actions/jobs/<job_id>/logs` (lines with "##[error]") and stop retrying.
+11. Your final summary is sent to Jackson's phone as a notification, so its first line must state the outcome:
+   - Success: "Briefing live: <headline>", then one line on anything you could not verify.
+   - Site not updated: exactly "⚠️ SITE NOT UPDATED: today's briefing is saved but the app will still show yesterday's." Then the error, the run URL (https://github.com/bontragerjack99/market-fluent/actions/runs/<run_id>), and "Fix: GitHub, Actions tab, Deploy site, Run workflow."
+   - Briefing failed (research or validation): "⚠️ BRIEFING FAILED: <one-line reason>".
 
 Never give personalized advice, buy or sell calls, or price targets. If research fails, keep yesterday's files and set meta.status "error" with a short message instead of writing a thin briefing.
 ```
