@@ -1,7 +1,7 @@
 {
  "meta": {
   "mode": "live",
-  "generatedAt": "2026-12-16T11:35:11.240Z",
+  "generatedAt": "2026-12-16T22:23:19.446Z",
   "generator": "scripts/fetch-earnings.mjs",
   "status": "ok"
  },
@@ -10,24 +10,6 @@
   "note": "Consensus estimates aggregated by Finnhub. Other providers may differ."
  },
  "upcoming": [
-  {
-   "ticker": "ABM",
-   "company": "ABM Industries Inc",
-   "date": "2026-12-16",
-   "hour": "bmo",
-   "epsEstimate": 1.2575,
-   "revenueEstimate": 2394401071,
-   "dataType": "eod"
-  },
-  {
-   "ticker": "JBL",
-   "company": "Jabil Inc.",
-   "date": "2026-12-16",
-   "hour": "bmo",
-   "epsEstimate": 4.0907,
-   "revenueEstimate": 11029594910,
-   "dataType": "eod"
-  },
   {
    "ticker": "LEN",
    "company": "Lennar Corporation",
@@ -138,6 +120,52 @@
   }
  ],
  "reported": [
+  {
+   "ticker": "ABM",
+   "company": "ABM Industries Inc",
+   "period": "Q4 2026",
+   "reportedAt": "2026-12-16T12:00:00Z",
+   "reportedDateOnly": true,
+   "hour": "bmo",
+   "dataType": "eod",
+   "figures": {
+    "revenue": {
+     "actual": 2427800000,
+     "estimate": 2394401071
+    },
+    "eps": {
+     "actual": 1.34,
+     "estimate": 1.2575,
+     "basis": "as reported by Finnhub, usually adjusted"
+    }
+   },
+   "links": {
+    "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ABM&type=8-K&dateb=&owner=include&count=10"
+   }
+  },
+  {
+   "ticker": "JBL",
+   "company": "Jabil Inc.",
+   "period": "Q1 2027",
+   "reportedAt": "2026-12-16T12:00:00Z",
+   "reportedDateOnly": true,
+   "hour": "bmo",
+   "dataType": "eod",
+   "figures": {
+    "revenue": {
+     "actual": 12546000000,
+     "estimate": 11029594910
+    },
+    "eps": {
+     "actual": 4.96,
+     "estimate": 4.0907,
+     "basis": "as reported by Finnhub, usually adjusted"
+    }
+   },
+   "links": {
+    "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=JBL&type=8-K&dateb=&owner=include&count=10"
+   }
+  },
   {
    "ticker": "HEI",
    "company": "HEICO Corporation",
