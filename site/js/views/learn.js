@@ -12,6 +12,7 @@ export async function render(root, [sub, id]) {
   if (sub === 'lesson') return lesson(root, id);
   if (sub === 'glossary') return glossary(root, id);
   if (sub === 'saved') return saved(root);
+  if (sub === 'reading') return readingList(root, id);
   if (sub === 'journal') return journalView(root);
   if (sub === 'review') return (await import('./review.js')).render(root);
   if (sub === 'predictions') return (await import('./predictions.js')).render(root);
@@ -33,8 +34,10 @@ async function hub(root) {
     h('ul', { class: 'lessons' }, L.map((l) => h('li', null, h('a', { href: `#/learn/lesson/${l.id}` },
       h('span', { class: `ldot${store.lessons.done(l.id) ? ' done' : ''}`, 'aria-label': store.lessons.done(l.id) ? 'Completed' : 'Not completed', role: 'img' }, store.lessons.done(l.id) ? icon('check', { size: 14 }) : null),
       h('span', { class: 'l-title' }, l.title), h('span', { class: 'muted small' }, `${l.minutes} min`), icon('chevron', { size: 16 })))))));
+  const rl = (await loadData('reading-lessons')).data?.lessons || [];
   const nav = (href, ic, title, text) => h('a', { class: 'navcard', href }, icon(ic, { size: 22 }), h('span', null, h('b', null, title), h('span', { class: 'muted small' }, text)), icon('chevron', { size: 16 }));
   root.append(h('div', { class: 'navcards' },
+    rl.length ? nav('#/learn/reading', 'markets', 'Reading the market', `${plural(rl.length, 'lesson', 'lessons')} on interpreting real moves`) : null,
     nav('#/learn/glossary', 'search', 'Glossary', `${allTerms().length} terms${newCount() ? `, ${newCount()} new this week` : ' with examples'}`),
     nav('#/learn/predictions', 'markets', 'Prediction log', `${plural(store.predictions.all().length, 'call', 'calls')} so far`),
     nav('#/learn/review', 'refresh', 'Review', `${plural(Object.keys(store.review.all()).length, 'term', 'terms')} in your queue`),
@@ -86,6 +89,17 @@ function entry(t, open) {
       t.related?.length ? h('p', { class: 'small' }, 'Related: ', t.related.map(getTerm).filter(Boolean).map((r, i) => [i ? ', ' : '', h('a', { href: `#/learn/glossary/${r.id}` }, r.term)])) : null,
       t.addedOn ? h('p', { class: 'muted small' }, `Added ${new Date(t.addedOn + 'T12:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })} from the daily briefing.`) : null,
       saveBtn('term', t.id, t.term)));
+}
+
+async function readingList(root, id) {
+  root.append(h('a', { class: 'back', href: '#/learn' }, icon('back', { size: 16 }), 'Learn'),
+    pageHead('Reading the market', 'Conclusions the data seems to suggest, why they go too far, and how to test them. Added from the daily briefing.'));
+  const { data, error } = await loadData('reading-lessons');
+  const L = [...(data?.lessons || [])].sort((a, b) => b.date.localeCompare(a.date));
+  if (error || !L.length) { root.append(state('empty', 'No reading lessons yet', 'They appear in the briefing on days with a good example.')); return; }
+  const { readingCard } = await import('./today.js');
+  for (const l of L) root.append(h('p', { class: 'muted small', id: `r-${l.id}` }, new Date(l.date + 'T12:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' })), readingCard(l, { full: true }));
+  if (id) requestAnimationFrame(() => document.getElementById(`r-${id}`)?.scrollIntoView({ block: 'start' }));
 }
 
 function saved(root) {

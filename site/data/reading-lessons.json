@@ -1,0 +1,23 @@
+{
+ "lessons": [
+  {
+   "id": "sector-returns-vs-spending",
+   "date": "2026-12-16",
+   "title": "Do sector returns tell you what consumers are doing?",
+   "claim": "Consumer discretionary is up over three months almost as much as health care and staples, so people must not be worried about saving and are still spending on things they want.",
+   "prompt": "From the 3-month sector returns as of Dec. 15: Staples (XLP) +5.48%, Health Care (XLV) +4.84%, Consumer Discretionary (XLY) +3.16%, Utilities (XLU) +1.38%.",
+   "why": [
+    { "point": "Prices show what investors expect, not what shoppers did.", "explain": "A rising discretionary fund means investors are paying more for those companies' future profits. It is not a measurement of spending. Prices can rise on hopes about next year while this month's sales are flat." },
+    { "point": "The sector fund is dominated by two companies.", "explain": "XLY is weighted by company size, and Amazon and Tesla are by far its largest holdings, together a large share of the fund. Its return can reflect cloud and AI hopes for Amazon or Tesla's story more than people buying things they want." },
+    { "point": "The rest of the board points the other way.", "explain": "Over the same three months the sectors that held up are mostly defensive ones: staples, health care, utilities and real estate are positive, while tech, financials, energy, industrials and materials are negative. That pattern usually signals caution, not confidence. Discretionary is the outlier, which is a reason to look inside it, not to build a conclusion on it." }
+   ],
+   "betterChecks": [
+    "Compare discretionary against staples directly (XLY divided by XLP). A rising ratio means investors favor 'wants' over 'needs'.",
+    "Look at an equal-weight discretionary fund (RSPD) to strip out the Amazon and Tesla effect.",
+    "Check real spending data: the Census retail sales report and the BEA's monthly personal consumption figures."
+   ],
+   "rule": "Treat sector returns as a clue about investor sentiment, then confirm with data that measures the thing you actually care about.",
+   "terms": ["sector", "defensive", "market-cap", "equal-weight", "sector-rotation"]
+  }
+ ]
+}

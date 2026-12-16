@@ -19,7 +19,7 @@ let fails = 0;
 const ok = (cond, msg) => { console.log(`${cond ? '✓' : '✗'} ${msg}`); if (!cond) fails++; };
 
 const SIZES = [['iphone-se', 375, 667], ['iphone-15', 393, 852], ['pixel-7', 412, 915], ['desktop', 1280, 900]];
-const ROUTES = ['#/', '#/learn/review', '#/learn/predictions', '#/markets', '#/sector/energy', '#/earnings', '#/learn', '#/learn/lesson/yields', '#/learn/glossary', '#/learn/saved', '#/learn/journal', '#/about'];
+const ROUTES = ['#/', '#/learn/review', '#/learn/predictions', '#/markets', '#/sector/energy', '#/earnings', '#/learn', '#/learn/lesson/yields', '#/learn/glossary', '#/learn/reading', '#/learn/saved', '#/learn/journal', '#/about'];
 
 for (const [name, w, hgt] of SIZES) {
   for (const scheme of ['light', 'dark']) {
@@ -55,6 +55,8 @@ ok(await p.isVisible('.def'), 'tapping a jargon term expands an inline definitio
 ok((await p.locator('.term').first().getAttribute('aria-expanded')) === 'true', 'term button reports aria-expanded');
 const layers = await p.locator('.take').first().locator('.layer-label').allTextContents();
 ok(layers.length === 4, 'takeaway separates reported / market / link / uncertain');
+ok(await p.isVisible('.reading .rl-claim'), "today's reading-the-market lesson shows on Today");
+ok((await p.locator('.reading .rl-why li').count()) >= 2, 'reading lesson explains why the tempting read goes too far');
 await p.locator('.quiz .choice').first().click();
 ok(await p.isVisible('.q-fb p'), 'quiz shows an explanation after answering');
 await p.reload(); await p.waitForSelector('.quiz .choice');
@@ -71,6 +73,10 @@ ok(p.url().includes('#/sector/'), 'tapping a sector opens its detail page');
 await p.click('.page-head .save');
 await p.goto(BASE + '#/learn/saved'); await p.waitForSelector('.view h1');
 ok((await p.locator('.wlist li').count()) >= 1, 'saved sector appears in the watchlist');
+
+await p.goto(BASE + '#/learn'); await p.waitForSelector('.view h1');
+await p.click('a.navcard[href="#/learn/reading"]'); await p.waitForSelector('.reading');
+ok((await p.locator('.reading').count()) >= 1, 'Learn links to the archive of reading lessons');
 
 await p.goto(BASE + '#/learn/journal'); await p.waitForSelector('textarea');
 await p.fill('textarea', 'Yields and bond prices move in opposite directions.');

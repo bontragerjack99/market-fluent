@@ -2,7 +2,7 @@ import { h, icon } from '../lib/dom.js';
 import { loadData, fileHealth } from '../lib/data.js';
 import { dateTime, dateOnly, pct, bp, num } from '../lib/format.js';
 import { marketStatus } from '../lib/market-hours.js';
-import { rich } from '../lib/terms.js';
+import { rich, getTerm } from '../lib/terms.js';
 import { badge, change, sourceLine, state, demoBanner, saveBtn, loading } from '../lib/ui.js';
 import { quizBlock } from './quiz.js';
 import { reviewCard } from './review.js';
@@ -67,9 +67,26 @@ async function callCard() {
   return d;
 }
 
+// Occasional "Reading the market" lesson: a tempting conclusion from the data, why it goes
+// too far, and how to test it properly. Written by the daily task on days with a good example.
+const nyDay = (iso) => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date(iso));
+export function readingCard(l, { full } = {}) {
+  return h('section', { class: 'card reading', 'aria-labelledby': `rl-${l.id}` },
+    h('p', { class: 'mini-h' }, icon('learn', { size: 16 }), 'Reading the market'),
+    h('h2', { id: `rl-${l.id}` }, l.title),
+    l.prompt ? h('p', { class: 'small muted' }, l.prompt) : null,
+    h('blockquote', { class: 'rl-claim' }, h('p', { class: 'layer-label' }, 'The tempting read'), h('p', null, l.claim)),
+    h('div', null, h('p', { class: 'mini-h' }, 'Why it goes too far'),
+      h('ol', { class: 'rl-why' }, (l.why || []).map((w) => h('li', null, h('b', null, w.point), ' ', w.explain)))),
+    l.betterChecks?.length ? h('div', null, h('p', { class: 'mini-h' }, 'How to test it properly'), h('ul', { class: 'bul' }, l.betterChecks.map((c) => h('li', null, c)))) : null,
+    l.rule ? h('div', { class: 'why' }, h('p', { class: 'mini-h' }, 'Rule of thumb'), h('p', null, l.rule)) : null,
+    l.terms?.length ? h('ul', { class: 'chips' }, l.terms.map(getTerm).filter(Boolean).map((t) => h('li', null, h('a', { href: `#/learn/glossary/${t.id}` }, t.term)))) : null,
+    full ? null : h('a', { class: 'more', href: '#/learn/reading' }, 'All reading lessons', icon('chevron', { size: 16 })));
+}
+
 export async function render(root) {
   root.append(loading('Loading briefing'));
-  const [b, m] = await Promise.all([loadData('briefing'), loadData('market')]);
+  const [b, m, rl] = await Promise.all([loadData('briefing'), loadData('market'), loadData('reading-lessons')]);
   root.replaceChildren();
   const now = new Date();
   root.append(h('p', { class: 'kicker-date' }, dateOnly(now.toISOString())));
@@ -113,6 +130,9 @@ export async function render(root) {
     h('h2', { id: 'tk-h', class: 'sec-h' }, 'Key takeaways'),
     h('p', { class: 'sec-sub' }, 'Each claim separates what was reported, what markets did, how they might connect, and what is still unknown.'),
     (B.takeaways || []).length ? B.takeaways.map((t) => takeaway(t, srcMap)) : state('empty', 'No major takeaways today', 'Quiet sessions happen. Check the dashboard for the numbers.')));
+
+  const lessonToday = B.meta?.generatedAt && (rl.data?.lessons || []).find((l) => l.date === nyDay(B.meta.generatedAt));
+  if (lessonToday) root.append(readingCard(lessonToday));
 
   if (B.watchNext?.length) root.append(h('section', { class: 'card watchnext', 'aria-labelledby': 'wn-h' },
     h('h2', { id: 'wn-h' }, 'What to watch next'),

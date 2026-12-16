@@ -62,6 +62,24 @@ const allTerms = new Set([...core, ...seen]);
 for (const [i, x] of (q?.questions || []).entries()) if (x.term && !allTerms.has(x.term)) bad('quiz.json', `question ${i} uses unknown term ${x.term}`);
 for (const [i, x] of (q?.questions || []).entries()) if (!(x.answer >= 0 && x.answer < x.choices.length)) bad('quiz.json', `question ${i} answer index out of range`);
 
+// Occasional "Reading the market" lessons written by the daily task
+const rl = await readJSON('reading-lessons.json');
+if (!rl) bad('reading-lessons.json', 'missing or invalid JSON');
+const rlIds = new Set();
+for (const l of rl?.lessons || []) {
+  const id = l.id || '(no id)';
+  if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(l.id || '')) bad('reading-lessons.json', `bad id "${l.id}"`);
+  if (rlIds.has(l.id)) bad('reading-lessons.json', `duplicate lesson id ${l.id}`);
+  rlIds.add(l.id);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(l.date || '')) bad('reading-lessons.json', `${id} needs date as YYYY-MM-DD`);
+  for (const k of ['title', 'claim', 'rule']) if (!l[k]) bad('reading-lessons.json', `${id} missing ${k}`);
+  if (!(l.why?.length >= 2) || l.why.some((w) => !w.point || !w.explain)) bad('reading-lessons.json', `${id} needs 2+ why items with point and explain`);
+  if (!l.betterChecks?.length) bad('reading-lessons.json', `${id} needs at least one betterChecks item`);
+  for (const t of l.terms || []) if (!allTerms.has(t)) bad('reading-lessons.json', `${id} uses unknown term ${t}`);
+}
+const rlDates = (rl?.lessons || []).map((l) => l.date);
+if (new Set(rlDates).size !== rlDates.length) bad('reading-lessons.json', 'more than one lesson on the same date');
+
 const e = await readJSON('earnings.json');
 for (const r of e?.reported || []) for (const s of r.statements || []) if (!['company', 'analyst'].includes(s.kind)) bad('earnings.json', `${r.ticker} statement kind must be company or analyst`);
 
