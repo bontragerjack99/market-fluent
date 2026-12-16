@@ -1,5 +1,8 @@
 {
-  "meta": { "generatedAt": "2026-12-15T12:55:00Z", "generator": "claude-daily-task" },
+  "meta": {
+    "generatedAt": "2026-12-16T12:55:00Z",
+    "generator": "claude-daily-task"
+  },
   "terms": [
     {
       "id": "ppi",
@@ -7,7 +10,11 @@
       "short": "A monthly government measure of the prices businesses receive for their goods and services.",
       "long": "The Bureau of Labor Statistics publishes the PPI each month. It tracks wholesale prices, before goods reach consumers, so it can hint at where consumer inflation is heading. Markets watch it because it shapes expectations for Fed rate decisions.",
       "example": "If the PPI for final demand rises 0.5% in a month, businesses on average received 0.5% more for what they sold than the month before. Some of that cost may later show up in consumer prices.",
-      "related": ["inflation", "fed", "fed-funds"],
+      "related": [
+        "inflation",
+        "fed",
+        "fed-funds"
+      ],
       "addedOn": "2026-12-15"
     },
     {
@@ -16,7 +23,11 @@
       "short": "Revenue a company has under signed contracts but has not yet recognized.",
       "long": "RPO is a contracted backlog. It is common for software and cloud companies that sign multi-year deals. A large RPO suggests future revenue, but it arrives over years, and the company may need to spend heavily to deliver it.",
       "example": "Oracle reported RPO of $638 billion for its fiscal Q2 2027, against quarterly revenue of $22.1 billion, so the backlog is roughly 29 quarters of current revenue.",
-      "related": ["revenue", "guidance", "capex"],
+      "related": [
+        "revenue",
+        "guidance",
+        "capex"
+      ],
       "addedOn": "2026-12-15"
     },
     {
@@ -25,8 +36,37 @@
       "short": "The Federal Reserve's two goals set by Congress: maximum employment and stable prices.",
       "long": "The Fed sets interest rates to balance jobs and inflation. When inflation runs well above its 2% target, the Fed may raise rates even if that risks slowing hiring. Its statements explain decisions in terms of these two goals.",
       "example": "On Dec. 9, 2026 the Fed raised its target range to 4% to 4.25% in support of its dual mandate, saying inflation remains elevated while the unemployment rate has changed little.",
-      "related": ["fed", "fed-funds", "inflation"],
+      "related": [
+        "fed",
+        "fed-funds",
+        "inflation"
+      ],
       "addedOn": "2026-12-15"
+    },
+    {
+      "id": "core-inflation",
+      "term": "Core inflation",
+      "short": "An inflation measure that leaves out the most volatile prices, usually food and energy.",
+      "long": "Food and energy prices swing a lot month to month, which can hide the underlying trend. Core measures strip them out so you can see whether price increases are spreading through the rest of the economy. The Fed pays close attention to core readings when it sets rates.",
+      "example": "In November 2026 the headline Producer Price Index fell 0.1% because energy prices dropped 6.8%, but the core measure excluding food, energy and trade services rose 0.4%. The headline looked calm; the core said price pressure was still building.",
+      "related": [
+        "inflation",
+        "ppi",
+        "fed"
+      ],
+      "addedOn": "2026-12-16"
+    },
+    {
+      "id": "organic-growth",
+      "term": "Organic growth",
+      "short": "Sales growth from a company's existing businesses, excluding the effect of acquisitions.",
+      "long": "A company can grow revenue by selling more or by buying other companies. Organic growth isolates the first kind, so it shows how healthy the underlying business is. Serial acquirers report it so investors can see past the boost from deals.",
+      "example": "HEICO's electronics group grew net sales 35% in its fiscal Q4 2026, but organic growth was 25%. The other 10 points or so came mostly from businesses it bought.",
+      "related": [
+        "revenue",
+        "guidance"
+      ],
+      "addedOn": "2026-12-16"
     }
   ]
 }

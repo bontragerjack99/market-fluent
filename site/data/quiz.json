@@ -1,27 +1,44 @@
 {
-  "meta": { "mode": "live", "generatedAt": "2026-12-15T12:55:00Z", "generator": "claude-daily-task", "status": "ok" },
-  "date": "2026-12-15",
+  "meta": {
+    "mode": "live",
+    "generatedAt": "2026-12-16T12:55:00Z",
+    "generator": "claude-daily-task",
+    "status": "ok"
+  },
+  "date": "2026-12-16",
   "questions": [
     {
-      "q": "Oracle grew revenue 38% but reported free cash flow of negative $24.4 billion. What is the most likely reason?",
-      "choices": ["Revenue was overstated", "Capital spending ($30.8 billion) exceeded the cash its operations brought in", "It paid a large dividend"],
+      "q": "November's Producer Price Index fell 0.1%, but the core measure rose 0.4%. Why did markets treat the report as bad news?",
+      "choices": [
+        "Because any monthly decline in prices signals a recession",
+        "Because the drop came from energy, while prices outside food and energy kept rising faster than expected",
+        "Because the Fed only looks at producer prices"
+      ],
       "answer": 1,
-      "why": "Free cash flow is operating cash flow minus capital spending. Oracle's operating cash flow was $6.4 billion, but it spent $30.8 billion building data centers, so free cash flow turned deeply negative even as sales grew.",
-      "term": "fcf"
+      "why": "Energy fell 6.8%, which pulled the headline down. Core strips out volatile food and energy, and its 0.4% gain (twice the forecast, per UPI) suggests underlying price pressure is still building, which is what the Fed watches.",
+      "term": "core-inflation"
     },
     {
-      "q": "Over three months, SPY fell 7.92% while the equal-weight RSP fell 1.74%. What does that tell you?",
-      "choices": ["The largest companies drove most of the decline", "Small companies fell more than big ones", "Both funds hold different stocks"],
+      "q": "On Tuesday Oracle jumped 9.9%, yet more than 80% of S&P 500 stocks fell and all 11 sectors closed lower. What does that describe?",
+      "choices": [
+        "Weak market breadth: the decline was broad even though one big stock rose",
+        "A sector rotation into technology",
+        "A short squeeze in Oracle"
+      ],
       "answer": 0,
-      "why": "Both track the same S&P 500 companies. SPY weights by size and RSP weights each equally, so when RSP does much better, the biggest names are doing the damage.",
-      "term": "equal-weight"
+      "why": "Breadth measures how many stocks join a move. One strong winner does not offset a broad decline; SPY (−1.27%) and equal-weight RSP (−1.33%) fell about the same, confirming the weakness was widespread.",
+      "term": "breadth"
     },
     {
-      "q": "Oracle reported $638 billion in remaining performance obligations. What is that?",
-      "choices": ["Cash Oracle has in the bank", "Debt Oracle must repay", "Revenue under signed contracts that Oracle has not yet recognized"],
-      "answer": 2,
-      "why": "RPO is a contracted backlog. It points to future revenue, but it arrives over years and is not cash on hand.",
-      "term": "rpo"
+      "q": "HEICO's electronics group grew sales 35%, but organic growth was 25%. What explains the gap?",
+      "choices": [
+        "Price cuts",
+        "Sales added by businesses HEICO acquired",
+        "Currency losses"
+      ],
+      "answer": 1,
+      "why": "Organic growth excludes acquisitions. The roughly 10-point gap came mainly from companies HEICO bought, so the existing business grew 25% on its own.",
+      "term": "organic-growth"
     }
   ]
 }
