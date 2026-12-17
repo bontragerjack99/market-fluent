@@ -1,7 +1,7 @@
 {
  "meta": {
   "mode": "live",
-  "generatedAt": "2026-12-16T22:23:19.446Z",
+  "generatedAt": "2026-12-17T11:26:54.477Z",
   "generator": "scripts/fetch-earnings.mjs",
   "status": "ok"
  },
@@ -10,33 +10,6 @@
   "note": "Consensus estimates aggregated by Finnhub. Other providers may differ."
  },
  "upcoming": [
-  {
-   "ticker": "LEN",
-   "company": "Lennar Corporation",
-   "date": "2026-12-16",
-   "hour": "amc",
-   "epsEstimate": 1.4935,
-   "revenueEstimate": 8905113126,
-   "dataType": "eod"
-  },
-  {
-   "ticker": "MLKN",
-   "company": "MillerKnoll, Inc.",
-   "date": "2026-12-16",
-   "hour": "amc",
-   "epsEstimate": 0.4641,
-   "revenueEstimate": 1006403400,
-   "dataType": "eod"
-  },
-  {
-   "ticker": "NKE",
-   "company": "NIKE, Inc.",
-   "date": "2026-12-16",
-   "hour": "amc",
-   "epsEstimate": 0.3852,
-   "revenueEstimate": 11210844601,
-   "dataType": "eod"
-  },
   {
    "ticker": "ACN",
    "company": "Accenture PLC",
@@ -167,6 +140,52 @@
    }
   },
   {
+   "ticker": "LEN",
+   "company": "Lennar Corporation",
+   "period": "Q4 2026",
+   "reportedAt": "2026-12-16T12:00:00Z",
+   "reportedDateOnly": true,
+   "hour": "amc",
+   "dataType": "eod",
+   "figures": {
+    "revenue": {
+     "actual": 7646150000,
+     "estimate": 8905113126
+    },
+    "eps": {
+     "actual": 0.79,
+     "estimate": 1.4935,
+     "basis": "as reported by Finnhub, usually adjusted"
+    }
+   },
+   "links": {
+    "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=LEN&type=8-K&dateb=&owner=include&count=10"
+   }
+  },
+  {
+   "ticker": "MLKN",
+   "company": "MillerKnoll, Inc.",
+   "period": "Q2 2027",
+   "reportedAt": "2026-12-16T12:00:00Z",
+   "reportedDateOnly": true,
+   "hour": "amc",
+   "dataType": "eod",
+   "figures": {
+    "revenue": {
+     "actual": 940100000,
+     "estimate": 1006403400
+    },
+    "eps": {
+     "actual": 0.43,
+     "estimate": 0.4641,
+     "basis": "as reported by Finnhub, usually adjusted"
+    }
+   },
+   "links": {
+    "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MLKN&type=8-K&dateb=&owner=include&count=10"
+   }
+  },
+  {
    "ticker": "HEI",
    "company": "HEICO Corporation",
    "period": "Q4 2026",
@@ -187,29 +206,6 @@
    },
    "links": {
     "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=HEI&type=8-K&dateb=&owner=include&count=10"
-   }
-  },
-  {
-   "ticker": "ORCL",
-   "company": "Oracle Corporation",
-   "period": "Q2 2027",
-   "reportedAt": "2026-12-14T12:00:00Z",
-   "reportedDateOnly": true,
-   "hour": "amc",
-   "dataType": "eod",
-   "figures": {
-    "revenue": {
-     "actual": 22089000000,
-     "estimate": 21741804991
-    },
-    "eps": {
-     "actual": 2.04,
-     "estimate": 1.9322,
-     "basis": "as reported by Finnhub, usually adjusted"
-    }
-   },
-   "links": {
-    "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ORCL&type=8-K&dateb=&owner=include&count=10"
    }
   }
  ]
