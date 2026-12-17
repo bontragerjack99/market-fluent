@@ -1,7 +1,7 @@
 {
   "meta": {
     "mode": "live",
-    "generatedAt": "2026-12-16T12:55:00Z",
+    "generatedAt": "2026-12-17T12:50:00Z",
     "generator": "claude-daily-task"
   },
   "notes": {
@@ -131,6 +131,227 @@
       "links": {
         "release": "https://www.stocktitan.net/news/HEI/heico-corporation-reports-record-net-income-up-33-on-record-g1zbjuxybqor.html",
         "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=HEI&type=8-K&dateb=&owner=include&count=10"
+      }
+    },
+    "ABM:Q4 2026": {
+      "figures": {
+        "revenue": {
+          "actual": 2427800000,
+          "estimate": 2394401071,
+          "yoyPct": 5.8,
+          "note": "Record revenue of $2,427.8 million, up 5.8%: 4.1% organic growth plus 1.7% from acquisitions, per the release."
+        },
+        "eps": {
+          "actual": 1.34,
+          "estimate": 1.2575,
+          "basis": "as reported by Finnhub, usually adjusted",
+          "gaap": 1.11,
+          "gaapNote": "GAAP diluted EPS was $1.11 vs. $0.56 a year earlier; adjusted EPS $1.34 vs. $0.88, per the release."
+        },
+        "fcf": {
+          "actual": 23000000,
+          "prior": 112700000,
+          "note": "Quarterly free cash flow fell to $23.0 million, but full-year free cash flow rose 44% to $222.6 million, per the release."
+        }
+      },
+      "guidance": {
+        "change": "initiated",
+        "text": "Fiscal 2027: adjusted EPS of $4.15 to $4.45, total revenue growth of 4% to 5%, organic growth of 3.5% to 4.5%, and segment operating margin of 7.7% to 7.9%.",
+        "attribution": "ABM Dec. 16 release."
+      },
+      "statements": [
+        {
+          "kind": "company",
+          "speaker": "Scott Salmirs, President and CEO (release)",
+          "isQuote": true,
+          "text": "We enter fiscal 2027 with confidence."
+        },
+        {
+          "kind": "company",
+          "speaker": "ABM earnings release",
+          "isQuote": false,
+          "text": "The quarterly dividend rises 11% to $0.3225 per share, the 59th straight annual increase. Adjusted EBITDA rose 34% to $166.9 million."
+        }
+      ],
+      "meaning": "A steady facilities-services business grew mostly on its own, and profit per share rose much faster than sales. The new outlook implies only modest growth, which fits a mature company that returns cash through dividends.",
+      "risks": [
+        "Quarterly free cash flow dropped sharply even as earnings jumped, so watch whether cash keeps up with profits.",
+        "Labor is ABM’s biggest cost, so wage pressure can squeeze its thin margins."
+      ],
+      "questions": [
+        "What drove the drop in fourth-quarter free cash flow?",
+        "How much do the AI and robotics investments the CEO mentioned cost in 2027?"
+      ],
+      "links": {
+        "release": "https://www.stocktitan.net/news/ABM/abm-reports-fourth-quarter-and-full-fiscal-2026-results-and-provides-l1ncrvbn89uz.html",
+        "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ABM&type=8-K&dateb=&owner=include&count=10"
+      }
+    },
+    "JBL:Q1 2027": {
+      "figures": {
+        "revenue": {
+          "actual": 12546000000,
+          "estimate": 11029594910,
+          "note": "Net revenue of $12,546 million, per the release. The Motley Fool reported this as 51% higher than a year earlier."
+        },
+        "eps": {
+          "actual": 4.96,
+          "estimate": 4.0907,
+          "basis": "as reported by Finnhub, usually adjusted",
+          "gaap": 3.88,
+          "gaapNote": "GAAP diluted EPS was $3.88; core (non-GAAP) EPS $4.96, per the release."
+        },
+        "fcf": {
+          "actual": 428000000,
+          "note": "Adjusted free cash flow (a non-GAAP measure) of $428 million, per the release."
+        }
+      },
+      "guidance": {
+        "change": "raised",
+        "text": "Fiscal 2027 outlook raised to net revenue of $50.4 billion, core operating margin of 6.5%, core EPS of $22.25 and adjusted free cash flow of $1.8 billion or more, with AI-related revenue of about $27.6 billion (up 92%). Q2 guidance: revenue $11.5 to $12.5 billion, core EPS $4.79 to $5.39.",
+        "attribution": "Jabil Dec. 16 release. The release does not state the prior figures; The Motley Fool said core EPS guidance was $17.55 three months earlier."
+      },
+      "reaction": {
+        "pct": 18.83,
+        "window": "Intraday Dec. 16, as of 2:45 p.m. ET, per The Motley Fool. Closing move not confirmed."
+      },
+      "statements": [
+        {
+          "kind": "company",
+          "speaker": "Mike Dastoor, CEO (release)",
+          "isQuote": true,
+          "text": "Fiscal 2027 is off to an exceptional start"
+        },
+        {
+          "kind": "analyst",
+          "speaker": "The Motley Fool (Billy Duberstein)",
+          "isQuote": false,
+          "text": "Revenue beat consensus by $1.54 billion and adjusted EPS beat by $0.91; the author tied the jump to the raised outlook and a rebound in AI infrastructure stocks."
+        }
+      ],
+      "meaning": "Jabil builds hardware for other companies, and AI data center demand is now its main growth engine. Raising the full-year profit outlook this early is a strong signal, but it also ties the company more tightly to AI spending.",
+      "risks": [
+        "AI-related revenue is now more than half of the full-year revenue outlook, so a slowdown in data center building would hit hard.",
+        "Contract manufacturing margins are thin (6.5% core operating margin), so small cost changes matter."
+      ],
+      "questions": [
+        "How concentrated is AI revenue among a few customers?",
+        "How much of the raised outlook is already in signed orders?"
+      ],
+      "links": {
+        "release": "https://www.sec.gov/Archives/edgar/data/0000898293/000162828026079456/jbl-20261216ex991.htm",
+        "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=JBL&type=8-K&dateb=&owner=include&count=10"
+      }
+    },
+    "LEN:Q4 2026": {
+      "figures": {
+        "revenue": {
+          "actual": 7646150000,
+          "estimate": 8905113126,
+          "note": "Total revenue of $7,646.1 million, per the release. Deliveries fell 16% to 19,448 homes at an average price of $378,000 (vs. $386,000)."
+        },
+        "eps": {
+          "actual": 0.79,
+          "estimate": 1.4935,
+          "basis": "as reported by Finnhub, usually adjusted",
+          "gaap": 0.06,
+          "gaapNote": "GAAP diluted EPS was $0.06; $0.79 excluding $66 million of mark-to-market losses on technology investments and $163 million of inventory impairments, per the release."
+        },
+        "grossMargin": {
+          "actual": 12.2,
+          "note": "Gross margin on home sales; 14.4% excluding inventory impairments, per the release."
+        }
+      },
+      "guidance": {
+        "change": "initiated",
+        "text": "Q1 fiscal 2027: about 16,000 new orders, 15,500 deliveries, an 11% gross margin on home sales and a $350,000 average price. Full-year fiscal 2027 deliveries of about 70,000, vs. 77,670 in fiscal 2026.",
+        "attribution": "Lennar Dec. 16 release. GuruFocus said consensus expected 81,927 deliveries for 2027."
+      },
+      "reaction": {
+        "pct": -9.1,
+        "window": "After-hours Dec. 16, per GuruFocus. Thin after-hours trading; today’s regular session is a better read."
+      },
+      "statements": [
+        {
+          "kind": "company",
+          "speaker": "Stuart Miller (release)",
+          "isQuote": true,
+          "text": "Our fourth quarter results reflect a market that continued to materially deteriorate."
+        },
+        {
+          "kind": "company",
+          "speaker": "Stuart Miller (release)",
+          "isQuote": true,
+          "text": "Average mortgage rates rose meaningfully through the quarter, while homebuyer confidence eroded"
+        },
+        {
+          "kind": "analyst",
+          "speaker": "GuruFocus, citing consensus",
+          "isQuote": false,
+          "text": "The 70,000-delivery outlook was well below the 81,927 analysts expected."
+        }
+      ],
+      "meaning": "Lennar is cutting prices to keep homes selling, and its margins are shrinking as a result. It expects to sell fewer homes in 2027 at lower prices, which points to a housing market under real pressure from high rates.",
+      "risks": [
+        "Further price cuts could push margins below the guided 11%.",
+        "More inventory write-downs if home prices keep falling.",
+        "Mortgage rates track long-term Treasury yields, which rose again Wednesday."
+      ],
+      "questions": [
+        "How much of the margin drop comes from incentives such as mortgage rate buydowns?",
+        "At what mortgage rate does management expect demand to stabilize?"
+      ],
+      "links": {
+        "release": "https://www.sec.gov/Archives/edgar/data/0000920760/000162828026079770/ex991-20261130x8kq4.htm",
+        "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=LEN&type=8-K&dateb=&owner=include&count=10"
+      }
+    },
+    "MLKN:Q2 2027": {
+      "figures": {
+        "revenue": {
+          "actual": 940100000,
+          "estimate": 1006403400,
+          "yoyPct": -1.6,
+          "note": "Net sales of $940.1 million, down 1.6% (1.2% organically). Orders rose 0.4% to $976.5 million, per the release."
+        },
+        "eps": {
+          "actual": 0.43,
+          "estimate": 0.4641,
+          "basis": "as reported by Finnhub, usually adjusted",
+          "gaap": 0.3,
+          "gaapNote": "GAAP diluted EPS was $0.30 vs. $0.35; adjusted EPS $0.43, flat, per the release."
+        },
+        "grossMargin": {
+          "actual": 38.1,
+          "prior": 39,
+          "note": "Down 90 basis points; adjusted gross margin 38.2%, per the release."
+        }
+      },
+      "guidance": {
+        "change": "lowered",
+        "text": "Fiscal 2027 net sales of $3.76 to $3.86 billion (previously $3.88 to $4.03 billion) and adjusted EPS of $1.65 to $1.85 (previously $1.85 to $2.15). Q3: sales of $928 to $968 million, adjusted EPS of $0.28 to $0.34.",
+        "attribution": "MillerKnoll Dec. 16 release."
+      },
+      "statements": [
+        {
+          "kind": "company",
+          "speaker": "Jeff Stutz, CEO (release)",
+          "isQuote": true,
+          "text": "Second quarter sales were below our expectations as macroeconomic uncertainty weighed on demand across many of our markets."
+        }
+      ],
+      "meaning": "Office and home furniture is a discretionary purchase that companies and households delay when the outlook is uncertain. A full-year guidance cut this size says management sees that caution lasting.",
+      "risks": [
+        "Further weakness in office spending if hiring slows.",
+        "The release lists tariffs and possible clawback of tariff refunds as risk factors."
+      ],
+      "questions": [
+        "Why did orders edge up while sales fell, and does that point to a pickup next quarter?",
+        "Which markets weakened most?"
+      ],
+      "links": {
+        "release": "https://www.sec.gov/Archives/edgar/data/0000066382/000006638226000180/mlkn8k_11282026ex991.htm",
+        "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MLKN&type=8-K&dateb=&owner=include&count=10"
       }
     }
   }

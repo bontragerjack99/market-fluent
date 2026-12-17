@@ -67,6 +67,29 @@
         "guidance"
       ],
       "addedOn": "2026-12-16"
+    },
+    {
+      "id": "nominal-vs-real",
+      "term": "Nominal vs. real",
+      "short": "Nominal figures are in today’s dollars; real figures remove the effect of inflation.",
+      "long": "A nominal number counts dollars, so it rises when prices rise even if nothing else changes. A real number adjusts for inflation to show the change in actual quantity, such as goods bought. Retail sales and GDP headlines are often nominal, so check which one you are reading.",
+      "example": "November 2026 retail sales were up 6.2% from a year earlier in dollars. If prices of those goods rose 4% over the same year, real sales grew only about 2%.",
+      "related": [
+        "inflation"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
+      "id": "retail-control-group",
+      "term": "Retail sales control group",
+      "short": "A core slice of retail sales that leaves out autos, gasoline, building materials and restaurants.",
+      "long": "Car and gas sales swing with prices and one-off events, so economists strip them out to see underlying consumer demand. The control group feeds directly into the government’s estimate of consumer spending in GDP, which is why markets often react to it more than to the headline.",
+      "example": "In November 2026 total retail sales were flat because gas prices fell about 11%, but the control group rose 0.7%, beating a 0.4% forecast, per Reuters.",
+      "related": [
+        "inflation",
+        "consensus"
+      ],
+      "addedOn": "2026-12-17"
     }
   ]
 }

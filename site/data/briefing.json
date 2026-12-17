@@ -1,102 +1,347 @@
 {
   "meta": {
     "mode": "live",
-    "generatedAt": "2026-12-16T12:55:00Z",
+    "generatedAt": "2026-12-17T12:50:00Z",
     "generator": "claude-daily-task",
-    "coversFrom": "2026-12-15T12:40:00Z",
-    "coversTo": "2026-12-16T12:45:00Z",
+    "coversFrom": "2026-12-16T12:45:00Z",
+    "coversTo": "2026-12-17T12:45:00Z",
     "status": "ok",
-    "message": "Covers Tuesday's U.S. session (Dec. 15) and overnight trading in Asia. November retail sales come out at 8:30 a.m. ET today, after this was written. The official dollar series is as of Dec. 11 and WTI as of Dec. 8, so oil and dollar moves below lean on news reports."
+    "message": "Covers Wednesday's U.S. session (Dec. 16), Wednesday's after-hours earnings and Thursday trading in Asia. Our equal-weight (RSP) reading is still from Tuesday, the official broad dollar series is as of Dec. 11 and WTI as of Dec. 15, so breadth, dollar and oil lines below lean on sector data and news reports."
   },
-  "headline": "Stocks fell for a second day as a firm core wholesale-price reading revived rate-hike worries; energy led the drop as oil slid",
+  "headline": "Chip stocks led a narrow rebound as Micron landed an Apple deal; flat retail sales hid stronger core spending, and yields rose",
   "summary": [
-    "U.S. stocks reversed an early gain and closed lower Tuesday. SPY, the ETF that tracks the S&P 500, fell 1.27%, the Dow fell 1.62% and the Nasdaq Composite fell 0.87%. The AP said more than 80% of S&P 500 stocks fell, and UPI reported all 11 sectors closed lower. The Dow is now down for 2026 and the Nasdaq is negative for the year, per the AP.",
-    "The day's main data point was the November [[ppi|Producer Price Index]]. The Bureau of Labor Statistics said wholesale prices fell 0.1% for the month because energy prices dropped 6.8%. But a [[core-inflation|core]] measure that strips out food, energy and trade services rose 0.4%, which UPI said was twice what economists expected. Over 12 months the headline index is up 5.7%. Coming a week after the Fed's [[fed-funds|rate]] hike, that kept investors focused on more hikes in 2027.",
-    "Energy stocks fell the most. The AP said Brent crude dropped 1.9% to $83.17, and Saxo called it a four-month low. Oracle jumped 9.9% in the regular session after its earnings beat, but the AP said Nvidia fell 3.6% and has lost half its market value since its October high, so the tech rebound did not hold. Gold (GLD) rose 1.12% and the [[vix|VIX]] climbed to 25.4.",
-    "After the close, HEICO reported record quarterly sales of $1.46 billion, up 21%, with [[organic-growth|organic growth]] of 9% in its aircraft parts group and 25% in its electronics group. U.S. futures were higher early Wednesday, led by chip stocks, per Reuters."
+    "U.S. stocks snapped back Wednesday. SPY, the ETF that tracks the S&P 500, rose 1.10% and the index closed at 6,974.08; the Nasdaq Composite rose 1.48% and the Dow 0.43%. The AP called it the S&P 500's biggest gain since the day after Thanksgiving and its first gain in three days. Chipmakers did the heavy lifting: Micron jumped 7.9% after announcing about $8.5 billion in Apple commitments for U.S.-made memory chips, AMD rose 9.2% and Nvidia 3.4%, per the AP.",
+    "The rally was narrow. The tech [[sector|sector]] fund (XLK) rose 2.99%, but the middle of the 11 sector funds gained only 0.40%, and three (consumer discretionary, staples and materials) fell. [[small-cap|Small caps]] (IWM) rose 0.77%. That pattern is weak [[breadth|breadth]]: a big move in one large sector can lift the index while most stocks do much less.",
+    "November retail sales were flat, as economists expected, and up 6.2% from a year earlier, per the Census Bureau. Those figures are [[nominal-vs-real|nominal]], so falling gasoline prices pulled the total down. Reuters reported that the [[retail-control-group|control group]], which strips out autos, gasoline, building materials and restaurants, rose 0.7%, beating a 0.4% forecast. The AP also cited an S&P Global survey showing business activity growth at a nine-month low. The 10-year [[treasury-yield|Treasury yield]] rose 6 [[basis-point|basis points]] to 4.90%.",
+    "After the close, Lennar said new orders fell 20% and guided to about 70,000 home deliveries in 2027, and its shares fell about 9% after hours, per GuruFocus. Jabil had already soared on a raised AI outlook. Early Thursday, Japan's Nikkei rose 2.7% and Taiwan's Taiex 3.8% on chip gains, per the AP, and Brent crude climbed above $88. Today brings rate decisions from the Bank of England and the European Central Bank, and Micron's earnings after the close."
   ],
   "byAsset": [
-    { "asset": "U.S. stocks", "text": "Lower Tuesday: SPY −1.27%, Dow −1.62%, Nasdaq −0.87%, small caps (IWM) −1.67%. Every sector ETF fell; Energy (XLE −2.26%) and Materials (XLB −2.24%) were worst, Real Estate (XLRE −0.07%) held up best. SPY is down 4.94% over the past week and the Dow 5.96%." },
-    { "asset": "International", "text": "Per Saxo, Europe fell for a fourth straight session Tuesday, with the Stoxx 600 −1.2% and banks leading declines. Per AP, Asia was mixed Wednesday: Japan's Nikkei 225 −1.3%, Hong Kong's Hang Seng −0.9%, Australia's ASX 200 −1.7%, while South Korea's Kospi rose 0.6% and Taiwan's Taiex 1.5%." },
-    { "asset": "Bonds and yields", "text": "Yields eased despite the firm core PPI: the 10-year Treasury closed at 4.84% (−2 bp) and the 2-year at 4.67% (−5 bp), per Treasury's daily curve. Both are down about 16 to 17 bp over the past week. Saxo reported high-yield credit spreads at a new cycle high of 382 bp." },
-    { "asset": "Currencies", "text": "The latest official broad dollar reading (Dec. 11) was little changed. Saxo said the dollar stayed near cycle highs Tuesday, with the yen at a cycle low near 162 per dollar. AP reported the euro at $1.0747 early Wednesday." },
-    { "asset": "Commodities", "text": "Gold, tracked through GLD, rose 1.12% Tuesday, though Saxo reported spot gold down about 0.5% early Wednesday. The official WTI series last printed $84.21 on Dec. 8; AP reported Brent settled at $83.17 Tuesday and U.S. crude at $76.39 early Wednesday." },
-    { "asset": "Volatility", "text": "VIX closed at 25.40 Tuesday, up 0.79 points on the day and 3.57 points on the week. Readings above 20 signal more expected turbulence than usual." },
-    { "asset": "Crypto", "text": "Saxo reported bitcoin near $44,273 early Wednesday European time, with bitcoin funds seeing outflows for four straight sessions." }
+    {
+      "asset": "U.S. stocks",
+      "text": "Higher Wednesday: SPY +1.10%, Nasdaq +1.48%, Dow +0.43%, small caps (IWM) +0.77%. Tech (XLK +2.99%) led by far; Communication Services (XLC +0.73%) was next. Consumer Discretionary (XLY −0.29%), Staples (XLP −0.20%) and Materials (XLB −0.13%) fell. Over the past week SPY is still down 3.95% and the Dow 5.56%."
+    },
+    {
+      "asset": "International",
+      "text": "Per the AP, most of Europe and Asia fell Wednesday, with France’s CAC 40 −1.4% and Hong Kong’s Hang Seng −0.8%, while Korea’s Kospi rose 0.6%. Thursday, chip stocks lifted Asia: Nikkei 225 +2.7% to 59,622.85, Taiwan’s Taiex +3.8%, Kospi +1.4%, while the Hang Seng (−0.2%) and Shanghai (−0.1%) slipped."
+    },
+    {
+      "asset": "Bonds and yields",
+      "text": "Yields rose Wednesday: the 10-year Treasury closed at 4.90% (+6 bp) and the 2-year at 4.71% (+4 bp), per Treasury’s daily curve. The 2s10s spread is 0.19 percentage points. The AP noted the 10-year is still below the 5.08% it reached earlier this month; over the past week it is down 2 bp."
+    },
+    {
+      "asset": "Currencies",
+      "text": "The latest official broad dollar reading (Dec. 11) was 125.16. Forex.com reported the dollar index near 106.6 Wednesday, up about 0.7% to 0.8%. Early Thursday the AP had the yen at 162.12 per dollar and the euro at $1.0679."
+    },
+    {
+      "asset": "Commodities",
+      "text": "Gold, tracked through GLD, fell 1.19% Wednesday. Oil rebounded: the AP said Brent rose 3.6% to $86.18 Wednesday, a day after touching a four-month low, then gained another 2.1% to $88.02 early Thursday, with U.S. crude at $79.91. The official WTI series last printed $77.73 on Dec. 15."
+    },
+    {
+      "asset": "Volatility",
+      "text": "VIX closed at 23.77 Wednesday, down 1.63 points on the day but up 3.04 points on the week. Readings above 20 signal more expected turbulence than usual."
+    },
+    {
+      "asset": "Crypto",
+      "text": "Per the AP, bitcoin briefly fell below $43,000 Wednesday, down from more than $50,000 a week earlier. Coinbase fell 4.1% and Strategy, a large bitcoin holder, 5.5%."
+    }
   ],
   "takeaways": [
     {
       "id": "t1",
-      "title": "Wholesale prices fell, but the core reading ran hot, keeping rate-hike worries alive",
-      "confidence": "uncertain",
-      "reported": "BLS said final-demand producer prices fell 0.1% in November, with energy down 6.8% and gasoline down 15.6%, while prices excluding food, energy and trade services rose 0.4% (4.9% over 12 months). UPI said the core gain was twice economists' forecast and reported that New York Fed President John Williams said more increases might be needed in 2027. The AP said Wall Street expects several more hikes in 2027, including one in January.",
-      "marketDid": "Tuesday, Dec. 15: SPY −1.27%, Dow −1.62%. Yet the 10-year yield fell 2 bp to 4.84% and the 2-year fell 5 bp to 4.67%.",
-      "relationship": "The PPI came out at 8:30 a.m. ET and stocks gave up an early gain afterward, so the timing fits. Multiple outlets (UPI, Proactive via Yahoo) tied the selling to the core reading and to rate-hike fears. A strong core number matters because it suggests price pressure is spreading beyond energy, which the Fed cannot ignore.",
-      "uncertain": "If investors were truly pricing more hikes, short-term yields would usually rise. Instead the 2-year fell 5 bp. That suggests some buyers moved into bonds for safety, or that growth worries weighed as much as inflation. We could not read Williams's remarks directly, only UPI's and Reuters's accounts.",
-      "counterpoints": ["The headline PPI fell, and BLS shows energy prices dropping sharply, which should ease some consumer inflation later.", "Proactive quoted one strategist saying the report was unlikely to materially change the Fed's path."],
-      "wouldChange": "Today's retail sales report: the AP said economists expect flat November sales. A weak number would shift attention from inflation to growth. The next PPI is Jan. 14, 2027.",
-      "whyMatters": "Core inflation drives Fed decisions more than headline swings in energy. Higher policy rates raise borrowing costs and lower the value investors place on future earnings.",
-      "sources": ["s3", "s4", "s5", "s1", "s9", "s11"],
-      "learn": "yields"
+      "title": "Chipmakers powered the rebound after Micron’s Apple deal",
+      "confidence": "well-supported",
+      "reported": "Micron and Apple announced agreements worth about $8.5 billion in direct financial commitments for memory chips made in Manassas, Virginia, with output expected from 2028, per GuruFocus via Yahoo Finance. The AP said Micron rose 7.9%, AMD 9.2%, Broadcom 3.1% and Nvidia 3.4%, and that several AI chip stocks rose after China’s leader said President Trump told him the U.S. is willing to export more chips to China.",
+      "marketDid": "Wednesday, Dec. 16: Tech (XLK) +2.99%, Nasdaq +1.48%, SPY +1.10%, Dow +0.43%.",
+      "relationship": "The timing fits for Micron: GuruFocus reported the stock up 6.31% before the open, right after the announcement, and it closed up 7.9%. The Nasdaq, which is heavy in chip and tech stocks, beat the Dow by about a full point, which is what you would expect if chips were driving the day.",
+      "uncertain": "At least three things moved chips at once: the Apple deal, the China export comments and a bounce after a steep slide (the AP said Nvidia had lost half its value since October). We cannot say how much each contributed. Invezz reported that Treasury Secretary Bessent said China would not be allowed chips more advanced than Nvidia’s H200, which limits the China story.",
+      "counterpoints": [
+        "The Apple deal’s production does not start until 2028, so it says little about Micron’s profits in the next year.",
+        "The AP noted Nvidia briefly turned negative intraday before closing higher, a sign the rebound was not one-way."
+      ],
+      "wouldChange": "Micron’s earnings tonight. Invezz said options imply a move of about 8% either way. A weak outlook would undercut the idea that AI memory demand is holding up.",
+      "whyMatters": "A handful of very large chip and tech companies now make up a big share of the S&P 500, so their swings can move the whole index. That concentration is a risk for clients who think an index fund is fully diversified.",
+      "sources": [
+        "s5",
+        "s1",
+        "s12",
+        "s14"
+      ],
+      "learn": "catalysts"
     },
     {
       "id": "t2",
-      "title": "Energy stocks led the decline as oil fell to a four-month low",
-      "confidence": "well-supported",
-      "reported": "The AP said Brent crude fell 1.9% to settle at $83.17 Tuesday, and that prices have ranged from $72 to $114 since the U.S. war with Iran began in February. Saxo described it as a four-month low. BLS reported that energy prices at the wholesale level fell 6.8% in November.",
-      "marketDid": "Energy (XLE) fell 2.26% Tuesday, the worst sector, and is down 9.10% over the past week and 12.32% over the past month. SPY fell 1.27% Tuesday.",
-      "relationship": "Energy companies' profits move with oil prices, so falling crude lowers expected earnings for producers. The drop came on the same day, and the sector has fallen alongside oil for weeks, which is the kind of timing evidence that supports a link.",
-      "uncertain": "Energy also fell with the whole market, so part of the drop is the broad selloff. Our official WTI series lags (last value Dec. 8), so we rely on AP and Saxo for Tuesday's oil prices.",
-      "counterpoints": ["Materials (XLB −2.24%) fell almost as much as Energy, so commodity-linked stocks broadly were weak, not just oil.", "AP reported crude ticking up 0.4% to 0.5% in early Asian trading Wednesday."],
-      "wouldChange": "A sustained rebound in crude without a recovery in energy stocks would suggest something other than oil is weighing on the sector.",
-      "whyMatters": "Cheaper oil is a cost for energy producers but a relief for consumers and companies that buy fuel. It is also why the headline PPI fell even as core prices rose.",
-      "sources": ["s1", "s6", "s3", "s10"],
-      "learn": "rotation"
+      "title": "Retail sales were flat on paper, but core spending beat forecasts and yields rose",
+      "confidence": "uncertain",
+      "reported": "The Census Bureau said November retail sales were $748.7 billion, virtually unchanged from October and up 6.2% from a year earlier, and revised October to +0.3%. Reuters said lower gasoline prices weighed on the total, while sales excluding autos, gasoline, building materials and food services rose 0.7% against a 0.4% forecast. The AP reported S&P Global’s early December survey showed business activity growth slid to a nine-month low and factory activity shrank.",
+      "marketDid": "Wednesday, Dec. 16: the 10-year Treasury yield rose 6 bp to 4.90% and the 2-year rose 4 bp to 4.71%, per Treasury. Consumer Discretionary (XLY) fell 0.29%.",
+      "relationship": "Strong underlying spending gives the Fed more room to keep raising rates, and yields rose on the day the data came out. Invezz reported that markets expect another Fed hike in January.",
+      "uncertain": "Oil jumped 3.6% the same day, which can also push yields up through inflation worries, so we cannot pin the yield move on retail sales alone. The sales figures are not adjusted for inflation; with prices rising fast, part of the 6.2% annual gain reflects higher prices, not more goods. And the S&P Global survey pointed the other way on growth.",
+      "counterpoints": [
+        "Reuters said October’s core gain was revised down to 0.4%, so two months together look less strong than November alone.",
+        "PNC’s Brian LeBlanc, quoted by Reuters, said households are relying more on credit cards, which can support spending only for so long."
+      ],
+      "wouldChange": "Today’s jobless claims and housing starts (8:30 a.m. ET). A jump in layoffs would shift attention from inflation to growth.",
+      "whyMatters": "Consumer spending drives most of the U.S. economy. Whether it is strong in real terms, not just in dollars, decides whether the Fed keeps hiking, which affects bond prices, mortgage rates and stock valuations.",
+      "sources": [
+        "s3",
+        "s4",
+        "s1",
+        "s12",
+        "s15"
+      ],
+      "learn": "yields"
     },
     {
       "id": "t3",
-      "title": "The selling was broad: one big winner could not lift the market",
+      "title": "Lennar showed how higher mortgage rates are squeezing homebuilders",
       "confidence": "well-supported",
-      "reported": "The AP said more than 80% of S&P 500 stocks fell and NYSE decliners outnumbered gainers by more than 3 to 1. Oracle rose 9.9%, but Nvidia fell 3.6% and Apple, Microsoft and Alphabet each fell about 1.4% to 1.5%. UPI reported all 11 sectors closed lower.",
-      "marketDid": "Tuesday: SPY −1.27% and equal-weight RSP −1.33%, nearly the same. Small caps (IWM) fell 1.67%. VIX rose 0.79 points to 25.40.",
-      "relationship": "When the equal-weight and cap-weight versions of the index fall by about the same amount, the decline is spread across most companies rather than concentrated in a few giants. That differs from the past month, when the largest companies drove most of the losses.",
-      "uncertain": "One day of broad selling does not set a trend. Yesterday's briefing said the giants were doing worse than the typical stock; over the past week RSP (−4.75%) and SPY (−4.94%) are now close, which suggests the weakness has spread, but it may not last.",
-      "counterpoints": ["Over the past month SPY (−8.72%) has still done worse than RSP (−6.20%), so the large companies remain the bigger drag on a longer view."],
-      "wouldChange": "A day where most stocks rise while the giants lag, or the reverse, would show the market splitting again.",
-      "whyMatters": "Breadth tells you whether a move is broad or narrow. A broad decline is harder to diversify away from within U.S. stocks, which is one reason advisors also hold bonds and other assets.",
-      "sources": ["s1", "s4", "s10", "s12"],
-      "learn": "vix"
+      "reported": "Lennar’s fiscal Q4 release said new orders fell 20% to 15,954 homes, deliveries fell 16%, the average sales price slipped to $378,000 from $386,000, and gross margin on home sales was 12.2% (14.4% before impairments). It guided to an 11% margin and a $350,000 average price next quarter and about 70,000 deliveries in fiscal 2027. Stuart Miller wrote that average mortgage rates \"rose meaningfully through the quarter, while homebuyer confidence eroded.\" GuruFocus said consensus had expected 81,927 deliveries in 2027 and the shares fell 9.1% after hours.",
+      "marketDid": "Wednesday, Dec. 16: the 10-year Treasury yield, which mortgage rates loosely follow, rose 6 bp to 4.90%. Consumer Discretionary (XLY), which includes homebuilders, fell 0.29%. Lennar’s after-hours move is not in our data set.",
+      "relationship": "Lennar ties the weakness to mortgage rates and confidence in its own release. The pattern of lower prices, bigger discounts and shrinking margins is how builders keep selling when buyers can afford less.",
+      "uncertain": "After-hours trading is thin, so the regular session today is a better read of the reaction. Lennar is one builder; others with different buyers or regions may fare differently. The earnings call is at 11 a.m. ET today.",
+      "counterpoints": [
+        "Lennar still earned a profit for the full year ($3.44 per share on a GAAP basis) and kept buying back stock, about $940 million in fiscal 2026."
+      ],
+      "wouldChange": "A sustained drop in mortgage rates, or today’s housing starts data showing builders adding projects, would ease the squeeze.",
+      "whyMatters": "Housing is one of the most rate-sensitive parts of the economy. Falling margins at the largest builders are one of the clearest ways higher Fed rates reach the real economy.",
+      "sources": [
+        "s6",
+        "s11",
+        "s15"
+      ],
+      "learn": "earnings"
     }
   ],
   "sectorNews": {
-    "energy": [{ "text": "Energy was the worst sector Tuesday as Brent crude fell 1.9% to $83.17, per AP.", "sources": ["s1", "s10"] }],
     "tech": [
-      { "text": "Oracle rose 9.9% Tuesday after its earnings beat; Nvidia fell 3.6% and has lost half its market value since its October high, per AP.", "sources": ["s1"] },
-      { "text": "Cloudflare rose 10.3% on an $8.6 billion deal with an unnamed AI company, per AP.", "sources": ["s1"] }
+      {
+        "text": "Micron rose 7.9% after an $8.5 billion Apple memory deal; AMD +9.2%, Nvidia +3.4%, Broadcom +3.1%, per the AP.",
+        "sources": [
+          "s1",
+          "s5"
+        ]
+      },
+      {
+        "text": "Jabil rose about 19% intraday after raising its fiscal 2027 outlook and forecasting AI-related revenue of about $27.6 billion, up 92%, per The Motley Fool and the company’s release.",
+        "sources": [
+          "s10",
+          "s7"
+        ]
+      }
     ],
-    "indust": [{ "text": "HEICO reported record fiscal Q4 sales of $1.46 billion (+21%) and raised its dividend 8% after the close; shares fell about 3.5% after hours, per Investing.com.", "sources": ["s7", "s8"] }],
-    "fin": [{ "text": "JPMorgan fell 1.3% and Citigroup 1.9% as banks stayed under pressure from high interest rates, per AP. Saxo said banks led Europe's decline too.", "sources": ["s1", "s6"] }],
-    "discr": [{ "text": "Home Depot fell 2.7%, Target 2.6% and Expedia 4.9%, per AP, ahead of today's retail sales report.", "sources": ["s1"] }]
+    "discr": [
+      {
+        "text": "Lennar fell about 9% after hours after orders dropped 20% and it guided to about 70,000 deliveries in 2027, per GuruFocus and the release.",
+        "sources": [
+          "s11",
+          "s6"
+        ]
+      }
+    ],
+    "indust": [
+      {
+        "text": "American Airlines fell 3.8% and United 3% as oil prices rose, per the AP.",
+        "sources": [
+          "s1"
+        ]
+      },
+      {
+        "text": "MillerKnoll cut its fiscal 2027 sales and earnings outlook after second-quarter sales fell 1.6%; ABM raised its dividend 11% after record quarterly revenue.",
+        "sources": [
+          "s9",
+          "s8"
+        ]
+      }
+    ],
+    "energy": [
+      {
+        "text": "Brent crude rose 3.6% to $86.18 Wednesday, a day after a four-month low, per the AP. Energy (XLE) rose 0.40%.",
+        "sources": [
+          "s1",
+          "s14"
+        ]
+      }
+    ],
+    "fin": [
+      {
+        "text": "Coinbase fell 4.1% as bitcoin briefly dropped below $43,000, per the AP.",
+        "sources": [
+          "s1"
+        ]
+      }
+    ]
   },
   "watchNext": [
-    { "when": "2026-12-16T13:30:00Z", "event": "November retail sales (Census Bureau)", "why": "The AP said economists expect flat sales. Weak spending would add growth worries to inflation worries; strong spending could firm up hike expectations.", "source": "s1" },
-    { "when": "2026-12-16T21:00:00Z", "event": "Lennar and Nike earnings after the close (per Finnhub's calendar; exact times not confirmed)", "why": "Lennar shows how high mortgage rates are hitting homebuilders; Nike is a read on consumer spending and tariffs.", "source": null },
-    { "when": "2026-12-17T12:00:00Z", "event": "Bank of England and European Central Bank rate decisions (exact times not confirmed)", "why": "Central banks abroad affect the dollar and global bond yields. Saxo lists both for Thursday.", "source": "s6" },
-    { "when": "2026-12-17T21:00:00Z", "event": "Micron earnings, after the close (exact time not confirmed)", "why": "A major AI memory-chip supplier. Its outlook tests whether AI hardware demand is holding up after Nvidia's 50% slide from its peak.", "source": "s6" }
+    {
+      "when": "2026-12-17T12:00:00Z",
+      "event": "Bank of England rate decision (7 a.m. ET)",
+      "why": "Invezz said a quarter-point hike to 4.25% is expected, though the vote may be close. Higher rates abroad affect the dollar and global bond yields.",
+      "source": "s12"
+    },
+    {
+      "when": "2026-12-17T13:15:00Z",
+      "event": "European Central Bank rate decision (8:15 a.m. ET)",
+      "why": "A quarter-point hike to 2.75% is expected, per Invezz. A surprise either way would move the euro and the dollar.",
+      "source": "s12"
+    },
+    {
+      "when": "2026-12-17T13:30:00Z",
+      "event": "Weekly jobless claims and November housing starts",
+      "why": "Invezz cited forecasts of 195,000 claims and 1.25 million annualized starts. Starts tie directly to the Lennar story; rising claims would add a growth worry.",
+      "source": "s12"
+    },
+    {
+      "when": "2026-12-17T16:00:00Z",
+      "event": "Lennar earnings call (11 a.m. ET)",
+      "why": "Listen for how much more the company expects to discount homes, and what it sees in mortgage rates.",
+      "source": "s6"
+    },
+    {
+      "when": "2026-12-17T21:00:00Z",
+      "event": "Micron and Nike earnings after the close (exact times not confirmed)",
+      "why": "Micron tests whether AI memory demand is holding up after Wednesday’s chip rally; Nike is a read on consumer demand.",
+      "source": "s12"
+    },
+    {
+      "when": "2026-12-18",
+      "event": "Bank of Japan rate decision (time not confirmed)",
+      "why": "Forex.com said a rise to 1.50% from 1.25% is widely expected. Japanese rates matter for the yen, which is near 162 per dollar.",
+      "source": "s13"
+    }
   ],
   "sources": [
-    { "id": "s1", "title": "Stocks Fall Again on Wall Street as Big Tech Remains Unsteady", "publisher": "Associated Press (via DTN Progressive Farmer)", "type": "reporting", "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/15/stocks-fall-wall-street-big-tech", "publishedAt": "2026-12-15T21:50:00Z" },
-    { "id": "s2", "title": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St", "publisher": "Associated Press (via WHIO)", "type": "reporting", "url": "https://www.whio.com/news/business/asian-stocks-are/CBQT7GGTDU35REIKNTOL57EHXM/", "publishedAt": "2026-12-16T04:28:00Z" },
-    { "id": "s3", "title": "Producer Price Indexes – November 2026", "publisher": "U.S. Bureau of Labor Statistics", "type": "primary", "url": "https://www.bls.gov/news.release/ppi.nr0.htm", "publishedAt": "2026-12-15T13:30:00Z" },
-    { "id": "s4", "title": "Dow plunges nearly 800 points, erasing gains for 2026", "publisher": "United Press International (via Yahoo Finance)", "type": "reporting", "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-nearly-800-points-230538887.html", "publishedAt": "2026-12-15T23:05:00Z" },
-    { "id": "s5", "title": "US stock futures rise as AI trade recovers; data on tap", "publisher": "Reuters (via Yahoo Finance)", "type": "reporting", "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html", "publishedAt": "2026-12-16T12:31:00Z" },
-    { "id": "s6", "title": "Market Quick Take – Asian tech stocks try to lift the mood – 16 December 2026", "publisher": "Saxo Bank", "type": "commentary", "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026", "publishedAt": null },
-    { "id": "s7", "title": "HEICO Corporation Reports Record Net Income (Up 33%) on Record Operating Income (Up 35%) and Record Net Sales (Up 21%) for the Fourth Quarter of Fiscal 2026", "publisher": "HEICO (press release, StockTitan copy)", "type": "primary", "url": "https://www.stocktitan.net/news/HEI/heico-corporation-reports-record-net-income-up-33-on-record-g1zbjuxybqor.html", "publishedAt": "2026-12-15T21:15:00Z" },
-    { "id": "s8", "title": "HEICO stock drops despite fourth-quarter earnings beat", "publisher": "Investing.com (via Yahoo Finance)", "type": "reporting", "url": "https://finance.yahoo.com/markets/stocks/articles/heico-stock-drops-despite-fourth-223626133.html", "publishedAt": "2026-12-15T22:36:00Z" },
-    { "id": "s9", "title": "Producer price data adds to Wall Street's rate worries", "publisher": "Proactive (via Yahoo Finance)", "type": "commentary", "url": "https://finance.yahoo.com/economy/policy/articles/producer-price-data-adds-wall-180400306.html", "publishedAt": "2026-12-15T18:04:00Z" },
-    { "id": "s10", "title": "Sector and index ETF end-of-day returns (SPY, RSP, IWM, XLE, XLB and others)", "publisher": "Alpha Vantage", "type": "data", "url": "https://www.alphavantage.co/", "publishedAt": null },
-    { "id": "s11", "title": "Daily Treasury par yield curve rates", "publisher": "U.S. Department of the Treasury", "type": "data", "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve", "publishedAt": null },
-    { "id": "s12", "title": "VIX daily history", "publisher": "Cboe", "type": "data", "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/", "publishedAt": null }
+    {
+      "id": "s1",
+      "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
+      "publisher": "Associated Press (via Northern Virginia Daily)",
+      "type": "reporting",
+      "url": "https://www.nvdaily.com/associated_press_national/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the/article_191081d3-a8da-587d-8152-fe49cae92229.html",
+      "publishedAt": null
+    },
+    {
+      "id": "s2",
+      "title": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+      "publisher": "Associated Press (via Yahoo Finance)",
+      "type": "reporting",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-led-tech-050624415.html",
+      "publishedAt": "2026-12-17T05:06:00Z"
+    },
+    {
+      "id": "s3",
+      "title": "Advance Monthly Sales for Retail and Food Services, November 2026",
+      "publisher": "U.S. Census Bureau",
+      "type": "primary",
+      "url": "https://www.census.gov/retail/sales.html",
+      "publishedAt": null
+    },
+    {
+      "id": "s4",
+      "title": "US retail sales unchanged in November as expected",
+      "publisher": "Reuters (via WHBL)",
+      "type": "reporting",
+      "url": "https://whbl.com/2026/12/16/us-retail-sales-unchanged-in-november-as-expected/",
+      "publishedAt": null
+    },
+    {
+      "id": "s5",
+      "title": "Micron Stock Rises as Apple Commits $8.5 Billion to US Memory",
+      "publisher": "GuruFocus (via Yahoo Finance)",
+      "type": "reporting",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-rises-apple-commits-172127875.html",
+      "publishedAt": "2026-12-16T17:21:00Z"
+    },
+    {
+      "id": "s6",
+      "title": "Lennar fourth quarter fiscal 2026 results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Lennar Corp. via SEC EDGAR",
+      "type": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000920760/000162828026079770/ex991-20261130x8kq4.htm",
+      "publishedAt": null
+    },
+    {
+      "id": "s7",
+      "title": "Jabil first quarter fiscal 2027 results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Jabil Inc. via SEC EDGAR",
+      "type": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000898293/000162828026079456/jbl-20261216ex991.htm",
+      "publishedAt": null
+    },
+    {
+      "id": "s8",
+      "title": "ABM Reports Fourth Quarter and Full Fiscal 2026 Results and Provides Fiscal 2027 Outlook",
+      "publisher": "ABM (press release, StockTitan copy)",
+      "type": "primary",
+      "url": "https://www.stocktitan.net/news/ABM/abm-reports-fourth-quarter-and-full-fiscal-2026-results-and-provides-l1ncrvbn89uz.html",
+      "publishedAt": "2026-12-16T11:58:00Z"
+    },
+    {
+      "id": "s9",
+      "title": "MillerKnoll second quarter fiscal 2027 results (Form 8-K, Exhibit 99.1)",
+      "publisher": "MillerKnoll, Inc. via SEC EDGAR",
+      "type": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000066382/000006638226000180/mlkn8k_11282026ex991.htm",
+      "publishedAt": null
+    },
+    {
+      "id": "s10",
+      "title": "Why Jabil Rocketed Over 20% Today",
+      "publisher": "The Motley Fool",
+      "type": "commentary",
+      "url": "https://www.fool.com/investing/2026/12/16/why-jabil-rocketed-over-20-today/",
+      "publishedAt": "2026-12-16T19:56:00Z"
+    },
+    {
+      "id": "s11",
+      "title": "Lennar (LEN) Shares Slide After Q4 Miss and Weak 2027 Delivery Outlook",
+      "publisher": "GuruFocus",
+      "type": "reporting",
+      "url": "https://www.gurufocus.com/news/9260440/lennar-len-shares-slide-after-q4-miss-and-weak-2027-delivery-outlook",
+      "publishedAt": "2026-12-16T22:55:56Z"
+    },
+    {
+      "id": "s12",
+      "title": "Nasdaq 100 futures jump 460 points: 5 things to know before Wall Street opens",
+      "publisher": "Invezz",
+      "type": "commentary",
+      "url": "https://invezz.com/news/2026/12/17/nasdaq-100-futures-jump-460-points-5-things-to-know-before-wall-street-opens/",
+      "publishedAt": null
+    },
+    {
+      "id": "s13",
+      "title": "Stock Market Today, 17 December 2026: Chips Rebound, Rate Day",
+      "publisher": "FOREX.com",
+      "type": "commentary",
+      "url": "https://www.forex.com/ie/news-and-analysis/stock-market-today-17-december-2026-chips-rebound-rate-day/",
+      "publishedAt": null
+    },
+    {
+      "id": "s14",
+      "title": "Sector and index ETF end-of-day returns (SPY, IWM, XLK, XLY and others)",
+      "publisher": "Alpha Vantage",
+      "type": "data",
+      "url": "https://www.alphavantage.co/",
+      "publishedAt": null
+    },
+    {
+      "id": "s15",
+      "title": "Daily Treasury par yield curve rates",
+      "publisher": "U.S. Department of the Treasury",
+      "type": "data",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "publishedAt": null
+    },
+    {
+      "id": "s16",
+      "title": "VIX daily history",
+      "publisher": "Cboe",
+      "type": "data",
+      "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
+      "publishedAt": null
+    }
   ],
-  "teach": ["yields", "rotation", "vix"]
+  "teach": [
+    "catalysts",
+    "yields",
+    "earnings"
+  ]
 }

@@ -1,44 +1,44 @@
 {
   "meta": {
     "mode": "live",
-    "generatedAt": "2026-12-16T12:55:00Z",
+    "generatedAt": "2026-12-17T12:50:00Z",
     "generator": "claude-daily-task",
     "status": "ok"
   },
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "questions": [
     {
-      "q": "November's Producer Price Index fell 0.1%, but the core measure rose 0.4%. Why did markets treat the report as bad news?",
+      "q": "November retail sales were flat overall, but the control group rose 0.7%. Why do economists watch the control group?",
       "choices": [
-        "Because any monthly decline in prices signals a recession",
-        "Because the drop came from energy, while prices outside food and energy kept rising faster than expected",
-        "Because the Fed only looks at producer prices"
+        "It includes only online sales",
+        "It strips out volatile pieces like autos and gasoline, so it shows underlying consumer demand",
+        "It is adjusted for inflation while the headline is not"
       ],
       "answer": 1,
-      "why": "Energy fell 6.8%, which pulled the headline down. Core strips out volatile food and energy, and its 0.4% gain (twice the forecast, per UPI) suggests underlying price pressure is still building, which is what the Fed watches.",
-      "term": "core-inflation"
+      "why": "Falling gasoline prices dragged the headline down. Removing autos, gas, building materials and restaurants shows that core spending actually rose faster than the 0.4% forecast.",
+      "term": "retail-control-group"
     },
     {
-      "q": "On Tuesday Oracle jumped 9.9%, yet more than 80% of S&P 500 stocks fell and all 11 sectors closed lower. What does that describe?",
+      "q": "Retail sales were up 6.2% from a year earlier. What should you check before calling that strong growth?",
       "choices": [
-        "Weak market breadth: the decline was broad even though one big stock rose",
-        "A sector rotation into technology",
-        "A short squeeze in Oracle"
+        "How much prices rose over the same year, because the figure is not adjusted for inflation",
+        "Whether the stock market rose that day",
+        "Whether the number was released before or after the open"
       ],
       "answer": 0,
-      "why": "Breadth measures how many stocks join a move. One strong winner does not offset a broad decline; SPY (−1.27%) and equal-weight RSP (−1.33%) fell about the same, confirming the weakness was widespread.",
-      "term": "breadth"
+      "why": "Census retail sales are nominal. With inflation high, part of a 6.2% dollar gain is simply higher prices; the real gain in goods bought is smaller.",
+      "term": "nominal-vs-real"
     },
     {
-      "q": "HEICO's electronics group grew sales 35%, but organic growth was 25%. What explains the gap?",
+      "q": "Lennar’s gross margin on home sales fell to 12.2% and it expects about 11% next quarter, with a lower average price. What does that most likely mean?",
       "choices": [
-        "Price cuts",
-        "Sales added by businesses HEICO acquired",
-        "Currency losses"
+        "Lennar is raising prices faster than costs",
+        "Lennar is cutting prices or offering incentives to keep selling, so it keeps less of each sale as profit",
+        "Lennar’s revenue must be rising"
       ],
       "answer": 1,
-      "why": "Organic growth excludes acquisitions. The roughly 10-point gap came mainly from companies HEICO bought, so the existing business grew 25% on its own.",
-      "term": "organic-growth"
+      "why": "Gross margin is the share of revenue left after the direct cost of building the home. Lower prices with similar costs shrink it, which is what happens when buyers can afford less as mortgage rates rise.",
+      "term": "margin"
     }
   ]
 }

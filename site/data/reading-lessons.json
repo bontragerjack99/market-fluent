@@ -1,23 +1,72 @@
 {
- "lessons": [
-  {
-   "id": "sector-returns-vs-spending",
-   "date": "2026-12-16",
-   "title": "Do sector returns tell you what consumers are doing?",
-   "claim": "Consumer discretionary is up over three months almost as much as health care and staples, so people must not be worried about saving and are still spending on things they want.",
-   "prompt": "From the 3-month sector returns as of Dec. 15: Staples (XLP) +5.48%, Health Care (XLV) +4.84%, Consumer Discretionary (XLY) +3.16%, Utilities (XLU) +1.38%.",
-   "why": [
-    { "point": "Prices show what investors expect, not what shoppers did.", "explain": "A rising discretionary fund means investors are paying more for those companies' future profits. It is not a measurement of spending. Prices can rise on hopes about next year while this month's sales are flat." },
-    { "point": "The sector fund is dominated by two companies.", "explain": "XLY is weighted by company size, and Amazon and Tesla are by far its largest holdings, together a large share of the fund. Its return can reflect cloud and AI hopes for Amazon or Tesla's story more than people buying things they want." },
-    { "point": "The rest of the board points the other way.", "explain": "Over the same three months the sectors that held up are mostly defensive ones: staples, health care, utilities and real estate are positive, while tech, financials, energy, industrials and materials are negative. That pattern usually signals caution, not confidence. Discretionary is the outlier, which is a reason to look inside it, not to build a conclusion on it." }
-   ],
-   "betterChecks": [
-    "Compare discretionary against staples directly (XLY divided by XLP). A rising ratio means investors favor 'wants' over 'needs'.",
-    "Look at an equal-weight discretionary fund (RSPD) to strip out the Amazon and Tesla effect.",
-    "Check real spending data: the Census retail sales report and the BEA's monthly personal consumption figures."
-   ],
-   "rule": "Treat sector returns as a clue about investor sentiment, then confirm with data that measures the thing you actually care about.",
-   "terms": ["sector", "defensive", "market-cap", "equal-weight", "sector-rotation"]
-  }
- ]
+  "lessons": [
+    {
+      "id": "sector-returns-vs-spending",
+      "date": "2026-12-16",
+      "title": "Do sector returns tell you what consumers are doing?",
+      "claim": "Consumer discretionary is up over three months almost as much as health care and staples, so people must not be worried about saving and are still spending on things they want.",
+      "prompt": "From the 3-month sector returns as of Dec. 15: Staples (XLP) +5.48%, Health Care (XLV) +4.84%, Consumer Discretionary (XLY) +3.16%, Utilities (XLU) +1.38%.",
+      "why": [
+        {
+          "point": "Prices show what investors expect, not what shoppers did.",
+          "explain": "A rising discretionary fund means investors are paying more for those companies' future profits. It is not a measurement of spending. Prices can rise on hopes about next year while this month's sales are flat."
+        },
+        {
+          "point": "The sector fund is dominated by two companies.",
+          "explain": "XLY is weighted by company size, and Amazon and Tesla are by far its largest holdings, together a large share of the fund. Its return can reflect cloud and AI hopes for Amazon or Tesla's story more than people buying things they want."
+        },
+        {
+          "point": "The rest of the board points the other way.",
+          "explain": "Over the same three months the sectors that held up are mostly defensive ones: staples, health care, utilities and real estate are positive, while tech, financials, energy, industrials and materials are negative. That pattern usually signals caution, not confidence. Discretionary is the outlier, which is a reason to look inside it, not to build a conclusion on it."
+        }
+      ],
+      "betterChecks": [
+        "Compare discretionary against staples directly (XLY divided by XLP). A rising ratio means investors favor 'wants' over 'needs'.",
+        "Look at an equal-weight discretionary fund (RSPD) to strip out the Amazon and Tesla effect.",
+        "Check real spending data: the Census retail sales report and the BEA's monthly personal consumption figures."
+      ],
+      "rule": "Treat sector returns as a clue about investor sentiment, then confirm with data that measures the thing you actually care about.",
+      "terms": [
+        "sector",
+        "defensive",
+        "market-cap",
+        "equal-weight",
+        "sector-rotation"
+      ]
+    },
+    {
+      "id": "one-sector-rally-vs-healthy-market",
+      "date": "2026-12-17",
+      "title": "Does a 1.1% jump in the S&P 500 mean the market is healthy again?",
+      "prompt": "Wednesday, Dec. 16 (end of day): SPY +1.10%, Nasdaq +1.48%, Dow +0.43%, small caps (IWM) +0.77%. Tech (XLK) +2.99%; the middle of the 11 sector funds was Energy at +0.40%; Discretionary −0.29%, Staples −0.20%, Materials −0.13%. Over the past week SPY is −3.95% and VIX closed at 23.77.",
+      "claim": "The S&P 500 just had its best day since Thanksgiving, so the selling is over and the market is healthy again.",
+      "why": [
+        {
+          "point": "One sector did most of the work.",
+          "explain": "Tech rose 2.99%, but the typical sector rose only 0.40%, well under half of SPY’s 1.10% gain, and three sectors fell. Because the S&P 500 is weighted by company size, a big move in its largest sector can lift the index even when most stocks barely move."
+        },
+        {
+          "point": "Other gauges of the average stock lagged.",
+          "explain": "The Dow rose 0.43% and small caps (IWM) 0.77%, both less than SPY. When the broad market is truly recovering, smaller and more ordinary companies usually join in."
+        },
+        {
+          "point": "One day is not a trend.",
+          "explain": "Even after Wednesday, SPY is down 3.95% for the week and 5.92% for the month, and the VIX at 23.77 is still above 20, the level that signals more expected turbulence than usual."
+        }
+      ],
+      "betterChecks": [
+        "Compare SPY with the equal-weight S&P 500 fund (RSP) for the same day. If RSP rises much less, the gain is concentrated in the giants. (Our RSP figure was still from Tuesday this morning, so check it once it updates.)",
+        "Count how many sectors, or how many stocks, rose. NYSE advancers versus decliners is a quick daily breadth check.",
+        "Wait for follow-through: see whether gains spread beyond tech over the next several sessions."
+      ],
+      "rule": "A rally led by one sector tells you about that sector; a healthy market shows up as most stocks rising together, for more than a day.",
+      "terms": [
+        "breadth",
+        "equal-weight",
+        "market-cap",
+        "sector",
+        "vix"
+      ]
+    }
+  ]
 }
