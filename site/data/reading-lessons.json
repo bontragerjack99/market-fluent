@@ -67,6 +67,44 @@
         "sector",
         "vix"
       ]
+    },
+    {
+      "id": "stocks-and-yields-rose-together",
+      "date": "2026-12-18",
+      "title": "Yields jumped 9 bp but stocks soared. Do rates not matter for stocks anymore?",
+      "prompt": "Thursday, Dec. 17 (end of day): 10-year Treasury yield 4.99% (+9 bp), 2-year 4.81% (+10 bp). SPY +3.30%, Nasdaq +4.14%, Tech (XLK) +5.71%, Real Estate (XLRE) +1.03%, Utilities (XLU) +1.81%, equal-weight S&P 500 (RSP) +1.73%. Over three months XLK is still −12.72%.",
+      "claim": "Higher yields are supposed to hurt stocks, but the S&P 500 jumped 3% while the 10-year rose 9 bp. So yields don’t really matter for stocks.",
+      "why": [
+        {
+          "point": "Why yields rose matters more than that they rose.",
+          "explain": "Thursday’s rise came with jobless claims at 181,000, a 57-year low per the AP. Yields rising on strong growth can go with higher stocks, because profits look safer. Yields rising on inflation fear, with growth weak, usually go with falling stocks."
+        },
+        {
+          "point": "The biggest stock moves had their own news.",
+          "explain": "Tech rose 5.71% largely on Nvidia-specific stories (the Lutnick hearing and a reported Anthropic chip financing). Company news can swamp the rate effect for a day without cancelling it."
+        },
+        {
+          "point": "Rate-sensitive sectors still lagged.",
+          "explain": "Real Estate (+1.03%) and Utilities (+1.81%), which borrow heavily and compete with bonds for income investors, rose far less than SPY (+3.30%). That is the rate effect showing up where you would expect it."
+        },
+        {
+          "point": "The rate effect works over months, not one day.",
+          "explain": "Tech is still down 12.72% over three months, a stretch when the 10-year has been near 5%. One day of both rising tells you little about the longer pull of higher rates on valuations."
+        }
+      ],
+      "betterChecks": [
+        "On days yields jump, compare rate-sensitive funds (XLRE, XLU, small caps via IWM) with SPY. If they lag, rates are still biting.",
+        "Check which yield moved more. If the 2-year rises more than the 10-year, the move is mostly about Fed expectations; if the 10-year leads, look at inflation or supply worries.",
+        "Look at the same pair over one and three months, not just one day."
+      ],
+      "rule": "Before deciding what rising yields mean for stocks, ask why they rose, and judge the effect over months rather than a single session.",
+      "terms": [
+        "treasury-yield",
+        "basis-point",
+        "sector",
+        "initial-jobless-claims",
+        "valuation"
+      ]
     }
   ]
 }

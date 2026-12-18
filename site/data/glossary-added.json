@@ -90,6 +90,43 @@
         "consensus"
       ],
       "addedOn": "2026-12-17"
+    },
+    {
+      "id": "initial-jobless-claims",
+      "term": "Initial jobless claims",
+      "short": "The number of people filing for unemployment benefits for the first time in a given week.",
+      "long": "The Labor Department publishes this every Thursday at 8:30 a.m. ET. It is the most timely sign of layoffs: low claims mean employers are holding on to workers. Because one week is noisy, analysts often watch the four-week average and continuing claims too.",
+      "example": "For the week ended Dec. 12, 2026, initial claims fell to 181,000 against 195,000 expected, while continuing claims rose to 1.65 million.",
+      "related": [
+        "fed",
+        "consensus"
+      ],
+      "addedOn": "2026-12-18"
+    },
+    {
+      "id": "hbm",
+      "term": "High-bandwidth memory (HBM)",
+      "short": "A type of stacked memory chip placed right next to AI processors so they can move data very fast.",
+      "long": "AI chips like Nvidia’s need huge amounts of data fed to them quickly, and HBM does that by stacking memory chips vertically. It is harder to make than ordinary memory and sells at higher prices, which is why demand for it has lifted profits at makers like Micron.",
+      "example": "In December 2026 a Micron executive said its HBM was “sold out right now,” as the company reported an 87% gross margin.",
+      "related": [
+        "margin",
+        "capex"
+      ],
+      "addedOn": "2026-12-18"
+    },
+    {
+      "id": "constant-currency",
+      "term": "Constant currency",
+      "short": "A growth figure that removes the effect of exchange-rate changes.",
+      "long": "When a U.S. company sells abroad, a stronger dollar shrinks foreign sales once they are converted to dollars, even if the business sold the same amount. Constant-currency growth restates results at the prior year’s exchange rates to show the underlying change. Companies also call it local-currency growth.",
+      "example": "Accenture’s Q1 fiscal 2027 revenue rose 4% in U.S. dollars but 5% in local currency, because currency moves cut about 1 point.",
+      "related": [
+        "fx",
+        "revenue",
+        "organic-growth"
+      ],
+      "addedOn": "2026-12-18"
     }
   ]
 }

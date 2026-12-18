@@ -1,0 +1,337 @@
+{
+  "meta": {
+    "mode": "live",
+    "generatedAt": "2026-12-18T12:55:00Z",
+    "generator": "claude-daily-task",
+    "coversFrom": "2026-12-17T12:45:00Z",
+    "coversTo": "2026-12-18T12:45:00Z",
+    "status": "ok",
+    "message": "Covers Thursday's U.S. session (Dec. 17), Thursday's after-hours earnings (Micron, Nike) and Friday trading in Asia. The official broad dollar series is still as of Dec. 11 and WTI as of Dec. 15, so the dollar and oil lines lean on news reports. We could not confirm November housing starts or the Bank of England decision, so neither is covered."
+  },
+  "headline": "Nvidia jumped about 12% and lifted the S&P 500 more than 3% while yields rose too; Micron beat but fell after hours on its outlook",
+  "summary": [
+    "U.S. stocks had one of their biggest days of the year Thursday. SPY, the ETF that tracks the S&P 500, rose 3.30%; The Motley Fool put the index itself up 3.19% at about 7,197. The Nasdaq Composite rose 4.14% and the Dow 2.21%. Nvidia gained about 11.75%. Reported reasons included a Bloomberg report that Anthropic is in talks to borrow about $17 billion to buy Nvidia chips, and Commerce Secretary Lutnick telling senators it was \"unlikely\" Nvidia chips went directly to Megaspeed, a company accused of diverting U.S. chips to China.",
+    "This rally was broader than Wednesday's: all 11 sector funds rose, and the middle one gained 1.81%. But it was still led by the giants. The [[equal-weight|equal-weight]] S&P 500 fund (RSP) rose 1.73%, about half of SPY's 3.30%, and tech (XLK) rose 5.71%. That gap is a [[breadth|breadth]] check: the average stock did well, the biggest stocks did much better.",
+    "Bonds sold off at the same time. The 10-year [[treasury-yield|Treasury yield]] rose 9 [[basis-point|basis points]] to 4.99% and the 2-year 10 bp to 4.81%. Weekly [[initial-jobless-claims|jobless claims]] fell to 181,000, well under the 195,000 expected, and the European Central Bank raised its deposit rate to 2.75% and lifted its inflation forecast. Strong jobs data and another central bank hiking both point to rates staying high.",
+    "After the close, Micron reported record revenue of $63.61 billion and guided to about $68 billion next quarter. Bloomberg said some analysts expected more than $70 billion, and the stock fell about 8% after hours despite beating on the quarter. Its executives said [[hbm|HBM]] memory is \"sold out.\" Nike missed revenue estimates as Greater China sales fell 32% in [[constant-currency|constant currency]], per Reuters. Overnight the Bank of Japan raised its rate to 1.5%, the highest since 1995, and U.S. stock futures were lower early Friday."
+  ],
+  "byAsset": [
+    {
+      "asset": "U.S. stocks",
+      "text": "Sharply higher Thursday: SPY +3.30%, Nasdaq +4.14%, Dow +2.21%, small caps (IWM) +2.47%, equal-weight S&P 500 (RSP) +1.73%. Tech (XLK +5.71%) led; Energy (XLE +2.62%) and Industrials (XLI +2.20%) were next. Staples (XLP +0.34%) and Health Care (XLV +0.83%) lagged but still rose. For the week SPY is +2.22%, RSP only +0.15%, and the Dow −0.36%."
+    },
+    {
+      "asset": "International",
+      "text": "The ECB raised its deposit rate by 0.25 point to 2.75% Thursday and raised its 2026 inflation forecast to 3.1%, per Yahoo Finance. Friday the Bank of Japan hiked to 1.5%, a 31-year high, per the AP. Per the AP, the Nikkei 225 rose 1.2% to 60,482.35, Hong Kong's Hang Seng 0.61%, Shanghai 0.1%, and Korea's Kospi was marginally lower."
+    },
+    {
+      "asset": "Bonds and yields",
+      "text": "Yields jumped Thursday: the 10-year Treasury closed at 4.99% (+9 bp) and the 2-year at 4.81% (+10 bp), per Treasury's daily curve. The 2s10s spread is 0.18 percentage points. The 2-year rising a bit more than the 10-year fits a market pricing more Fed hikes. Japan's 10-year yield rose to 2.690% after the BOJ hike, per Bloomberg."
+    },
+    {
+      "asset": "Currencies",
+      "text": "The latest official broad dollar reading (Dec. 11) was 125.16. After the BOJ hike the yen firmed 0.2% to 161.19 per dollar, per Bloomberg. We did not find a reliable Thursday close for the dollar index."
+    },
+    {
+      "asset": "Commodities",
+      "text": "Gold, tracked through GLD, rose 1.22% Thursday. Yahoo Finance's live page had U.S. crude up about 3.5% near $80.65 mid-afternoon, as attacks on tankers in the Middle East revived supply worries; the AP had Brent at $89.46 early Friday. The official WTI series last printed $77.73 on Dec. 15."
+    },
+    {
+      "asset": "Volatility",
+      "text": "VIX closed at 20.38 Thursday, down 3.39 points on the day and 5.85 points on the week. It is just above 20, the level that signals more expected turbulence than usual."
+    },
+    {
+      "asset": "Crypto",
+      "text": "Bitcoin rebounded with stocks, trading near $45,800 mid-afternoon Thursday, up about 4.7%, per Yahoo Finance. By early Friday it was back near $44,200 in the AP's market data. Robinhood rose about 10% after applying for a national trust bank charter."
+    }
+  ],
+  "takeaways": [
+    {
+      "id": "t1",
+      "title": "Nvidia's 12% jump had several possible causes, and the timing doesn't fit all of them",
+      "confidence": "uncertain",
+      "reported": "Bloomberg reported that Anthropic is in early talks with lenders to raise about $17 billion to buy Nvidia chips; the companies declined to comment and the size could change, per The Next Web. At a Senate Banking hearing Thursday, Commerce Secretary Lutnick testified that it was \"unlikely\" chips flowed directly from Nvidia to Megaspeed and said of Nvidia's CEO, \"He did not put our national security at risk,\" per NBC's coverage cited by Nacionale. The AP said Nvidia also rallied on hopes of more chip sales to China after Treasury Secretary Bessent said the H200 limit could rise.",
+      "marketDid": "Thursday, Dec. 17: Nvidia +11.75% (The Motley Fool), Tech (XLK) +5.71%, Nasdaq +4.14%, SPY +3.30%. Arm rose 12.77% after announcing a collaboration with Anthropic.",
+      "relationship": "The hearing fits the timing best: Nvidia was already up almost 9% as it began Thursday morning and finished near 12%. The Anthropic report is weaker as an explanation for Thursday. It was published Wednesday at 11:53 a.m. ET, and Nvidia rose only 3.4% that day.",
+      "uncertain": "News articles name causes after the fact, and three stories overlapped with a bounce in a stock that, per Nacionale, was still about 48% below its October record. We cannot split the move among them. The Anthropic talks are unconfirmed and early-stage. (Note: Anthropic makes Claude, which writes this briefing; we report the story only as others did.)",
+      "counterpoints": [
+        "Lutnick also said \"some percentage\" of Megaspeed's chips was diverted to China and that he expects indictments \"very soon,\" so the legal story is not over.",
+        "U.S. stock futures were lower early Friday, with Nasdaq 100 futures down about 0.6% to 0.9%, so the rally did not carry straight through."
+      ],
+      "wouldChange": "Confirmation or collapse of the Anthropic financing, any indictments tied to Megaspeed, or a written change to China export rules.",
+      "whyMatters": "Nvidia is one of the largest companies in the S&P 500, so a 12% move in one stock can add a meaningful slice to the index on its own. Clients who own index funds own that single-stock risk.",
+      "sources": [
+        "s2",
+        "s3",
+        "s4",
+        "s8",
+        "s1",
+        "s14"
+      ],
+      "learn": "catalysts"
+    },
+    {
+      "id": "t2",
+      "title": "Stocks and yields rose together as jobless claims hit a 57-year low",
+      "confidence": "uncertain",
+      "reported": "Initial jobless claims fell 14,000 to 181,000 for the week ended Dec. 12, against 195,000 expected; continuing claims rose 30,000 to 1.65 million, per Yahoo Finance. The AP said claims were at their lowest level in more than 57 years. The ECB raised its deposit rate 25 bp to 2.75%, a week after the Fed hiked. Reuters reported Wednesday that futures priced more than 80% odds of another Fed hike in January.",
+      "marketDid": "Thursday, Dec. 17: 10-year Treasury yield +9 bp to 4.99%, 2-year +10 bp to 4.81%, per Treasury. SPY +3.30%. Rate-sensitive Real Estate (XLRE) +1.03% and Utilities (XLU) +1.81% trailed the index.",
+      "relationship": "Very low claims mean employers are not laying people off, which supports both corporate profits and the case for more Fed hikes. The 2-year, which tracks Fed expectations most closely, rose a bit more than the 10-year, which fits that reading. Claims came out at 8:30 a.m. ET, before the stock open, and the ECB decision at 8:15 a.m. ET.",
+      "uncertain": "Oil rose about 3.5% on tanker attacks the same day, which can lift yields through inflation worries. A big stock rally can also pull money out of bonds. We cannot say how much of the 9 bp move each caused. One week of claims data is noisy, especially around holidays.",
+      "counterpoints": [
+        "Continuing claims rose to 1.65 million, a sign that people who lose jobs are taking longer to find new ones.",
+        "Higher yields usually weigh on stock valuations over time; one day of both rising does not mean that link is broken."
+      ],
+      "wouldChange": "A string of higher claims readings, or softer inflation data, would reduce the odds of a January hike.",
+      "whyMatters": "When yields rise because the economy is strong, stocks can rise too; when they rise because of inflation fear, stocks usually fall. Knowing which is happening is the core of explaining a bond-and-stock day to a client.",
+      "sources": [
+        "s1",
+        "s8",
+        "s13",
+        "s15"
+      ],
+      "learn": "yields"
+    },
+    {
+      "id": "t3",
+      "title": "Micron beat on every line but fell after hours because the outlook wasn't big enough",
+      "confidence": "well-supported",
+      "reported": "Micron's release showed record fiscal Q1 revenue of $63.61 billion, non-GAAP EPS of $39.93 and a gross margin of 87.0%, and guided to Q2 revenue of $68.0 billion plus or minus $1.5 billion. Investing.com put consensus at $62.16 billion and $38.44. Bloomberg reported that some analysts had expected Q2 revenue above $70 billion. On the call an executive said HBM is \"sold out right now.\"",
+      "marketDid": "Thursday regular session: Micron closed up 7.24% at $859.81, then fell 8.16% after hours to $789.63, per Investing.com. Tech (XLK) +5.71% in the regular session.",
+      "relationship": "The drop came right after the 4 p.m. ET release, so the timing points to the report. Since revenue and EPS both beat, the guidance versus the highest expectations is the likely trigger. The stock had also risen about 190% in 2026, so expectations were very high going in.",
+      "uncertain": "After-hours trading is thin; Friday's regular session is a better read. \"Some analysts\" expecting over $70 billion is not the same as consensus, and we did not see a consensus figure for Q2.",
+      "counterpoints": [
+        "Management said it sees 2027 and 2028 supply tighter than 2026 for both DRAM and NAND, which supports pricing.",
+        "Adjusted free cash flow was $36.52 billion in one quarter."
+      ],
+      "wouldChange": "Micron's regular-session close today, and whether other memory makers move with it.",
+      "whyMatters": "A stock's reaction depends on results versus expectations, not on whether results are good. That is why a record quarter can still send a stock down.",
+      "sources": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "learn": "earnings"
+    }
+  ],
+  "sectorNews": {
+    "tech": [
+      {
+        "text": "Nvidia +11.75% and Arm +12.77% on Anthropic-related news and the Lutnick hearing, per The Motley Fool. Micron announced a $25 billion memory packaging plant in New York.",
+        "sources": [
+          "s2",
+          "s1"
+        ]
+      },
+      {
+        "text": "Accenture's quarterly revenue rose 4% to $19.44 billion with $21.45 billion of new bookings. It kept its local-currency revenue outlook and trimmed its EPS range only for currency effects.",
+        "sources": [
+          "s10"
+        ]
+      }
+    ],
+    "discr": [
+      {
+        "text": "CarMax rose 13.90% after comparable-store used unit sales grew 13.5% and adjusted EPS rose 46%, per The Motley Fool and the company's release.",
+        "sources": [
+          "s2",
+          "s12"
+        ]
+      },
+      {
+        "text": "Nike missed revenue estimates, with Greater China down 32% and North America down 8% in constant currency, and kept its full-year outlook. Shares fell more than 2% after hours, per Reuters.",
+        "sources": [
+          "s9"
+        ]
+      }
+    ],
+    "indust": [
+      {
+        "text": "Cintas raised its fiscal 2027 revenue and adjusted EPS outlook after 9.3% organic growth.",
+        "sources": [
+          "s11"
+        ]
+      }
+    ],
+    "fin": [
+      {
+        "text": "Robinhood rose about 10% after applying for a national trust bank charter, per Yahoo Finance.",
+        "sources": [
+          "s1"
+        ]
+      }
+    ],
+    "energy": [
+      {
+        "text": "Energy (XLE) rose 2.62% as crude climbed about 3.5% on attacks on tankers in the Middle East, per Yahoo Finance.",
+        "sources": [
+          "s1",
+          "s14"
+        ]
+      }
+    ]
+  },
+  "watchNext": [
+    {
+      "when": "2026-12-18T12:00:00Z",
+      "event": "Carnival and Darden Restaurants earnings (before the open)",
+      "why": "Consensus is about $0.22 per share for Carnival and $2.28 for Darden, per Finnhub. Both are reads on how much consumers spend on travel and eating out.",
+      "source": "s17"
+    },
+    {
+      "when": "2026-12-18T14:30:00Z",
+      "event": "Micron and Nike in the regular session",
+      "why": "Shows whether the after-hours drops hold. A deep Micron slide would test whether Thursday's chip rally has staying power.",
+      "source": "s6"
+    },
+    {
+      "when": "2026-12-18",
+      "event": "University of Michigan consumer sentiment and inflation expectations (time not confirmed)",
+      "why": "Inflation expectations feed into Fed thinking. Higher readings would add to the case for a January hike.",
+      "source": "s17"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally (live)",
+      "publisher": "Yahoo Finance",
+      "type": "reporting",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "publishedAt": null
+    },
+    {
+      "id": "s2",
+      "title": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over?",
+      "publisher": "The Motley Fool",
+      "type": "reporting",
+      "url": "https://fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over",
+      "publishedAt": "2026-12-17T22:34:00Z"
+    },
+    {
+      "id": "s3",
+      "title": "Why is the market up today? Nvidia jumps 10%+ (citing NBC's hearing coverage)",
+      "publisher": "Nacionale",
+      "type": "reporting",
+      "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-up-today-december-17-nvidia-lutnick-hearing-chip-rally",
+      "publishedAt": "2026-12-17T16:33:00Z"
+    },
+    {
+      "id": "s4",
+      "title": "Anthropic in talks to borrow $17B to buy Nvidia chips, Bloomberg says",
+      "publisher": "The Next Web",
+      "type": "reporting",
+      "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone",
+      "publishedAt": "2026-12-16T16:53:00Z"
+    },
+    {
+      "id": "s5",
+      "title": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027",
+      "publisher": "Micron Technology (press release)",
+      "type": "primary",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+      "publishedAt": null
+    },
+    {
+      "id": "s6",
+      "title": "Earnings call transcript: Micron tops Q1 2027 estimates, shares swing lower",
+      "publisher": "Investing.com",
+      "type": "reporting",
+      "url": "https://ng.investing.com/news/stock-market-news/earnings-call-transcript-micron-tops-q1-2027-estimates-shares-swing-lower-93CH-2867414",
+      "publishedAt": null
+    },
+    {
+      "id": "s7",
+      "title": "Asian Stocks Rise, Yen Holds Gains After BOJ Hike: Markets Wrap",
+      "publisher": "Bloomberg (via swissinfo.ch)",
+      "type": "reporting",
+      "url": "https://www.swissinfo.ch/eng/asian-stocks-rise,-yen-holds-gains-after-boj-hike:-markets-wrap/92564074",
+      "publishedAt": null
+    },
+    {
+      "id": "s8",
+      "title": "Asian shares follow Wall Street higher in cautious trade",
+      "publisher": "Associated Press (via Yahoo Finance)",
+      "type": "reporting",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-wall-street-higher-101841358.html",
+      "publishedAt": "2026-12-18T10:18:00Z"
+    },
+    {
+      "id": "s9",
+      "title": "Nike misses sales estimates as record China slump clouds Hill's turnaround",
+      "publisher": "Reuters (via AOL)",
+      "type": "reporting",
+      "url": "https://www.aol.com/articles/nike-misses-quarterly-revenue-estimates-211714000.html",
+      "publishedAt": null
+    },
+    {
+      "id": "s10",
+      "title": "Accenture first quarter fiscal 2027 results (Form 8-K exhibit)",
+      "publisher": "Accenture plc via SEC EDGAR",
+      "type": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+      "publishedAt": null
+    },
+    {
+      "id": "s11",
+      "title": "Cintas fiscal 2027 second quarter results (Form 8-K, Exhibit 99)",
+      "publisher": "Cintas Corporation via SEC EDGAR",
+      "type": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000723254/000072325426000052/ex992026-11x30.htm",
+      "publishedAt": null
+    },
+    {
+      "id": "s12",
+      "title": "CarMax Reports Third Quarter Fiscal 2027 Results",
+      "publisher": "CarMax (press release)",
+      "type": "primary",
+      "url": "https://media.carmax.com/press-releases/news-release/2026/CarMax-Reports-Third-Quarter-Fiscal-2027-Results/default.aspx",
+      "publishedAt": null
+    },
+    {
+      "id": "s13",
+      "title": "US stocks jump with tech; US yields, dollar also rise",
+      "publisher": "Reuters (via Euronext)",
+      "type": "reporting",
+      "url": "https://live.euronext.com/en/financial-news/us-stocks-jump-tech-us-yields-dollar-also-rise",
+      "publishedAt": null
+    },
+    {
+      "id": "s14",
+      "title": "Sector and index ETF end-of-day returns (SPY, RSP, IWM, XLK and others)",
+      "publisher": "Alpha Vantage",
+      "type": "data",
+      "url": "https://www.alphavantage.co/",
+      "publishedAt": null
+    },
+    {
+      "id": "s15",
+      "title": "Daily Treasury par yield curve rates",
+      "publisher": "U.S. Department of the Treasury",
+      "type": "data",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "publishedAt": null
+    },
+    {
+      "id": "s16",
+      "title": "VIX daily history",
+      "publisher": "Cboe",
+      "type": "data",
+      "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
+      "publishedAt": null
+    },
+    {
+      "id": "s17",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings (live)",
+      "publisher": "Yahoo Finance",
+      "type": "reporting",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html",
+      "publishedAt": null
+    }
+  ],
+  "teach": [
+    "catalysts",
+    "yields",
+    "earnings"
+  ]
+}

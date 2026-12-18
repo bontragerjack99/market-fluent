@@ -1,44 +1,44 @@
 {
   "meta": {
     "mode": "live",
-    "generatedAt": "2026-12-17T12:50:00Z",
+    "generatedAt": "2026-12-18T12:55:00Z",
     "generator": "claude-daily-task",
     "status": "ok"
   },
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "questions": [
     {
-      "q": "November retail sales were flat overall, but the control group rose 0.7%. Why do economists watch the control group?",
+      "q": "Micron beat revenue and EPS estimates, then fell about 8% after hours. What is the most likely reason?",
       "choices": [
-        "It includes only online sales",
-        "It strips out volatile pieces like autos and gasoline, so it shows underlying consumer demand",
-        "It is adjusted for inflation while the headline is not"
+        "The company reported a loss",
+        "Its outlook for next quarter ($68 billion) fell short of what some analysts hoped for (above $70 billion)",
+        "After-hours trading always goes down"
       ],
       "answer": 1,
-      "why": "Falling gasoline prices dragged the headline down. Removing autos, gas, building materials and restaurants shows that core spending actually rose faster than the 0.4% forecast.",
-      "term": "retail-control-group"
+      "why": "Stocks react to results versus expectations. When the quarter is already expected to be strong, the forecast for the next quarter often matters more. Micron had also risen about 190% in 2026, so the bar was high.",
+      "term": "guidance"
     },
     {
-      "q": "Retail sales were up 6.2% from a year earlier. What should you check before calling that strong growth?",
+      "q": "Jobless claims fell to 181,000, well under the 195,000 expected, and the 2-year Treasury yield rose 10 bp. Why might strong jobs data push yields up?",
       "choices": [
-        "How much prices rose over the same year, because the figure is not adjusted for inflation",
-        "Whether the stock market rose that day",
-        "Whether the number was released before or after the open"
+        "Few layoffs make it more likely the Fed keeps raising rates, so investors demand higher yields",
+        "Low claims mean the government must borrow less",
+        "Claims data is adjusted for inflation"
       ],
       "answer": 0,
-      "why": "Census retail sales are nominal. With inflation high, part of a 6.2% dollar gain is simply higher prices; the real gain in goods bought is smaller.",
-      "term": "nominal-vs-real"
+      "why": "A tight job market supports spending and inflation pressure, which raises the odds of Fed hikes. The 2-year yield tracks expected Fed policy most closely, and it rose a bit more than the 10-year.",
+      "term": "initial-jobless-claims"
     },
     {
-      "q": "Lennar’s gross margin on home sales fell to 12.2% and it expects about 11% next quarter, with a lower average price. What does that most likely mean?",
+      "q": "Nike said Greater China sales fell 32% “in constant currency.” What does that phrase mean?",
       "choices": [
-        "Lennar is raising prices faster than costs",
-        "Lennar is cutting prices or offering incentives to keep selling, so it keeps less of each sale as profit",
-        "Lennar’s revenue must be rising"
+        "The figure is adjusted for inflation",
+        "The figure removes the effect of exchange-rate changes, so it shows the underlying business change",
+        "The figure only counts sales paid in U.S. dollars"
       ],
       "answer": 1,
-      "why": "Gross margin is the share of revenue left after the direct cost of building the home. Lower prices with similar costs shrink it, which is what happens when buyers can afford less as mortgage rates rise.",
-      "term": "margin"
+      "why": "Currency moves can make foreign sales look bigger or smaller once converted to dollars. Constant-currency figures strip that out, so a 32% drop reflects the business itself, not the exchange rate.",
+      "term": "constant-currency"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
     "mode": "live",
-    "generatedAt": "2026-12-17T12:50:00Z",
+    "generatedAt": "2026-12-18T12:55:00Z",
     "generator": "claude-daily-task"
   },
   "notes": {
@@ -352,6 +352,233 @@
       "links": {
         "release": "https://www.sec.gov/Archives/edgar/data/0000066382/000006638226000180/mlkn8k_11282026ex991.htm",
         "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MLKN&type=8-K&dateb=&owner=include&count=10"
+      }
+    },
+    "MU:Q1 2027": {
+      "figures": {
+        "revenue": {
+          "actual": 63613000000,
+          "estimate": 63849053984,
+          "note": "Record revenue, up from $54.23 billion last quarter and $13.64 billion a year earlier, per the release. Investing.com put consensus at $62.16 billion; Finnhub’s consensus was $63.85 billion, so whether this was a beat depends on the estimate source."
+        },
+        "eps": {
+          "actual": 39.93,
+          "estimate": 39.3884,
+          "basis": "as reported by Finnhub, usually adjusted",
+          "gaap": 41.19,
+          "gaapNote": "GAAP diluted EPS $41.19; non-GAAP $39.93, per the release."
+        },
+        "grossMargin": {
+          "actual": 87,
+          "note": "Non-GAAP gross margin 87.0% (GAAP 86.7%), per the release."
+        },
+        "fcf": {
+          "actual": 36520000000,
+          "note": "Adjusted free cash flow (non-GAAP) of $36.52 billion, per the release. Operating cash flow was $48.25 billion."
+        }
+      },
+      "guidance": {
+        "change": "initiated",
+        "text": "Q2 fiscal 2027: revenue of $68.0 billion ± $1.5 billion, gross margin of about 87%, non-GAAP EPS of $43.50 ± $1.00 (GAAP $43.15 ± $1.00).",
+        "attribution": "Micron Dec. 17 release. Bloomberg (via swissinfo.ch) reported some analysts expected Q2 revenue above $70 billion; we did not see a consensus figure."
+      },
+      "reaction": {
+        "pct": -8.16,
+        "window": "After hours Dec. 17, from the $859.81 regular-session close to $789.63, per Investing.com. The stock had risen 7.24% in the regular session before the report."
+      },
+      "statements": [
+        {
+          "kind": "company",
+          "speaker": "Sanjay Mehrotra, CEO (release)",
+          "isQuote": true,
+          "text": "Micron delivered record revenue and EPS in fiscal Q1, both exceeding the high end of our guidance ranges."
+        },
+        {
+          "kind": "company",
+          "speaker": "Manish Bhatia, executive (earnings call, per Investing.com)",
+          "isQuote": true,
+          "text": "we're sold out right now, but if we're able to squeeze more output out, that will be at premium pricing."
+        },
+        {
+          "kind": "company",
+          "speaker": "Manish Bhatia, executive (earnings call, per Investing.com)",
+          "isQuote": true,
+          "text": "We saw 2027 and 2028 tighter than 2026 for both DRAM and NAND."
+        },
+        {
+          "kind": "analyst",
+          "speaker": "Bloomberg, citing analyst estimates",
+          "isQuote": false,
+          "text": "Some analysts had expected fiscal Q2 revenue above $70 billion, above Micron’s $68 billion midpoint."
+        }
+      ],
+      "meaning": "Memory demand from AI is so strong that Micron is sold out of its most advanced chips and earning margins near 87%, extraordinary for a memory maker. The stock fell anyway because after a roughly 190% run in 2026, investors wanted an even bigger forecast. This is a pure expectations story.",
+      "risks": [
+        "Memory is historically a boom-and-bust business: when new factories come online, prices can fall fast.",
+        "Results depend heavily on AI data center spending by a few large buyers.",
+        "The stock’s huge 2026 gain leaves little room for any disappointment."
+      ],
+      "questions": [
+        "How long are customers committing for HBM, and at fixed or floating prices?",
+        "When does new industry capacity arrive, and could it end the shortage?",
+        "How much of the $68 billion guide is volume growth versus higher prices?"
+      ],
+      "links": {
+        "release": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+        "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MU&type=8-K&dateb=&owner=include&count=10",
+        "transcript": "https://ng.investing.com/news/stock-market-news/earnings-call-transcript-micron-tops-q1-2027-estimates-shares-swing-lower-93CH-2867414"
+      }
+    },
+    "ACN:Q1 2027": {
+      "figures": {
+        "revenue": {
+          "actual": 19436390000,
+          "estimate": 19552155336,
+          "yoyPct": 4,
+          "note": "$19.44 billion, up 4% in U.S. dollars and 5% in local currency, per the release. New bookings were $21.45 billion (book-to-bill 1.1)."
+        },
+        "eps": {
+          "actual": 4.06,
+          "estimate": 3.9838,
+          "basis": "as reported by Finnhub, usually adjusted",
+          "gaap": 4.06,
+          "gaapNote": "GAAP diluted EPS $4.06, up 15% from $3.54, or up 3% versus the prior year’s adjusted $3.94, per the release."
+        },
+        "grossMargin": {
+          "actual": 33.1,
+          "prior": 33.1,
+          "note": "Gross margin 33.1%, flat from a year earlier. Operating margin 17.2%."
+        },
+        "fcf": {
+          "actual": 780000000,
+          "note": "Free cash flow of $0.78 billion in the quarter, per the release."
+        }
+      },
+      "guidance": {
+        "change": "lowered",
+        "text": "Fiscal 2027: revenue growth of 3% to 6% in local currency (unchanged), GAAP EPS of $14.11 to $14.53 (was $14.39 to $14.81), free cash flow of $11.0 to $11.8 billion (unchanged), operating margin 15.9% to 16.1% (unchanged). Q2 revenue of $17.85 to $18.50 billion.",
+        "attribution": "Accenture Dec. 17 release, which says the EPS cut reflects about a 2% currency impact and is unchanged excluding currency."
+      },
+      "statements": [
+        {
+          "kind": "company",
+          "speaker": "Julie Sweet, CEO (release)",
+          "isQuote": true,
+          "text": "We continue to see strong demand for reinvention, with $21.5 billion in bookings"
+        }
+      ],
+      "meaning": "Accenture is growing slowly but steadily, with bookings ahead of revenue, which points to future work. The lower EPS range is a currency effect, not a business change, which is why constant-currency figures matter. Revenue came in slightly below Finnhub’s consensus.",
+      "risks": [
+        "Revenue growth of 4% is modest for a company investors also see as an AI beneficiary.",
+        "A stronger dollar keeps cutting reported results.",
+        "Consulting demand can drop quickly when clients cut budgets."
+      ],
+      "questions": [
+        "How much of the bookings are AI-related work, and at what margins?",
+        "Is AI automation reducing the size of traditional consulting projects?"
+      ],
+      "links": {
+        "release": "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+        "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ACN&type=8-K&dateb=&owner=include&count=10"
+      }
+    },
+    "CTAS:Q2 2027": {
+      "figures": {
+        "revenue": {
+          "actual": 3066070000,
+          "estimate": 3088940460,
+          "yoyPct": 9.5,
+          "note": "$3.07 billion, up 9.5%, with organic growth of 9.3%, per the release."
+        },
+        "eps": {
+          "actual": 1.41,
+          "estimate": 1.3942,
+          "basis": "as reported by Finnhub, usually adjusted",
+          "gaap": 1.36,
+          "gaapNote": "GAAP diluted EPS $1.36, up 12.4%; adjusted $1.41 excludes UniFirst transaction expenses."
+        },
+        "grossMargin": {
+          "actual": 51.2,
+          "prior": 50.4,
+          "note": "Gross margin 51.2%, up from 50.4% a year earlier."
+        },
+        "fcf": {
+          "actual": 883800000,
+          "note": "Free cash flow of $883.8 million for the six months ended Nov. 30, 2026; the release does not give a Q2-only figure."
+        }
+      },
+      "guidance": {
+        "change": "raised",
+        "text": "Fiscal 2027 revenue raised to $12.24 to $12.30 billion (from $12.15 to $12.27 billion) and adjusted EPS to $5.55 to $5.61 (from $5.45 to $5.54), excluding UniFirst transaction costs.",
+        "attribution": "Cintas Dec. 17 release (Form 8-K exhibit), which states both old and new ranges."
+      },
+      "statements": [
+        {
+          "kind": "company",
+          "speaker": "Todd Schneider, CEO (release)",
+          "isQuote": true,
+          "text": "Organic revenue growth of 9.3% reflects how strongly our value proposition is resonating with our customers."
+        }
+      ],
+      "meaning": "Cintas rents uniforms and supplies to businesses, so its organic growth is a read on how many U.S. companies are adding workers and locations. Near-10% organic growth and a raised outlook point to a steady business economy.",
+      "risks": [
+        "Revenue was slightly below Finnhub’s consensus despite the raised outlook.",
+        "Costs and integration risk tied to the pending UniFirst deal."
+      ],
+      "questions": [
+        "How much of the growth came from new customers versus price increases?",
+        "What is the timeline for closing the UniFirst deal?"
+      ],
+      "links": {
+        "release": "https://www.sec.gov/Archives/edgar/data/0000723254/000072325426000052/ex992026-11x30.htm",
+        "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CTAS&type=8-K&dateb=&owner=include&count=10"
+      }
+    },
+    "KMX:Q3 2027": {
+      "figures": {
+        "revenue": {
+          "actual": 6680300000,
+          "estimate": 6701101105,
+          "yoyPct": 15.3,
+          "note": "$6.68 billion, up 15.3%. Retail used units rose 14.4% and comparable-store used units 13.5%, per the release."
+        },
+        "eps": {
+          "actual": 0.76,
+          "estimate": 0.4592,
+          "basis": "as reported by Finnhub, usually adjusted",
+          "gaap": 0.58,
+          "gaapNote": "GAAP diluted EPS $0.58 (up 34.9%); adjusted $0.76 (up 46.2%), per the release."
+        }
+      },
+      "guidance": {
+        "change": "raised",
+        "text": "Full-year fiscal 2027 retail unit margins now expected down by less than $150 per unit (was less than $200), and extended protection plan margins up about $60 per unit (was $35). On track for $200 million of exit-rate SG&A savings.",
+        "attribution": "CarMax Dec. 17 release, which states the prior figures."
+      },
+      "reaction": {
+        "pct": 13.9,
+        "window": "Regular session Dec. 17 (reported before the open), per The Motley Fool."
+      },
+      "statements": [
+        {
+          "kind": "company",
+          "speaker": "Keith Barr, CEO (release)",
+          "isQuote": true,
+          "text": "Our strong third quarter results are a direct reflection of the continued momentum"
+        }
+      ],
+      "meaning": "CarMax cut its profit per car slightly (retail gross profit per used unit fell $74 to $2,161) and sold far more cars, a classic price-for-volume trade that worked this quarter. Its lending arm earned less as loan loss provisions rose.",
+      "risks": [
+        "CarMax Auto Finance income fell 17.7% and the loan loss provision rose to $92.7 million, a sign more borrowers may struggle to pay.",
+        "Lower profit per car only works if volume keeps growing."
+      ],
+      "questions": [
+        "Are loan losses rising because of weaker borrowers or because CarMax lent to more of them?",
+        "How much of the unit growth came from lower prices?"
+      ],
+      "links": {
+        "release": "https://media.carmax.com/press-releases/news-release/2026/CarMax-Reports-Third-Quarter-Fiscal-2027-Results/default.aspx",
+        "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=KMX&type=8-K&dateb=&owner=include&count=10"
       }
     }
   }
