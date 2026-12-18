@@ -1,7 +1,7 @@
 {
  "meta": {
   "mode": "live",
-  "generatedAt": "2026-12-17T22:19:57.986Z",
+  "generatedAt": "2026-12-18T11:27:57.779Z",
   "generator": "scripts/fetch-earnings.mjs",
   "status": "ok"
  },
@@ -10,33 +10,6 @@
   "note": "Consensus estimates aggregated by Finnhub. Other providers may differ."
  },
  "upcoming": [
-  {
-   "ticker": "CAG",
-   "company": "Conagra Brands, Inc.",
-   "date": "2026-12-17",
-   "hour": "unknown",
-   "epsEstimate": 0.3477,
-   "revenueEstimate": 2953240868,
-   "dataType": "eod"
-  },
-  {
-   "ticker": "MU",
-   "company": "Micron Technology, Inc.",
-   "date": "2026-12-17",
-   "hour": "amc",
-   "epsEstimate": 39.3884,
-   "revenueEstimate": 63849053984,
-   "dataType": "eod"
-  },
-  {
-   "ticker": "PAYX",
-   "company": "Paychex, Inc.",
-   "date": "2026-12-17",
-   "hour": "unknown",
-   "epsEstimate": 1.2992,
-   "revenueEstimate": 1659208204,
-   "dataType": "eod"
-  },
   {
    "ticker": "CCL",
    "company": "Carnival Corporation Ltd",
@@ -136,6 +109,29 @@
    }
   },
   {
+   "ticker": "MU",
+   "company": "Micron Technology, Inc.",
+   "period": "Q1 2027",
+   "reportedAt": "2026-12-17T12:00:00Z",
+   "reportedDateOnly": true,
+   "hour": "amc",
+   "dataType": "eod",
+   "figures": {
+    "revenue": {
+     "actual": 63613000000,
+     "estimate": 63849053984
+    },
+    "eps": {
+     "actual": 39.93,
+     "estimate": 39.3884,
+     "basis": "as reported by Finnhub, usually adjusted"
+    }
+   },
+   "links": {
+    "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MU&type=8-K&dateb=&owner=include&count=10"
+   }
+  },
+  {
    "ticker": "ABM",
    "company": "ABM Industries Inc",
    "period": "Q4 2026",
@@ -225,29 +221,6 @@
    },
    "links": {
     "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MLKN&type=8-K&dateb=&owner=include&count=10"
-   }
-  },
-  {
-   "ticker": "HEI",
-   "company": "HEICO Corporation",
-   "period": "Q4 2026",
-   "reportedAt": "2026-12-15T12:00:00Z",
-   "reportedDateOnly": true,
-   "hour": "amc",
-   "dataType": "eod",
-   "figures": {
-    "revenue": {
-     "actual": 1459140000,
-     "estimate": 1446453673
-    },
-    "eps": {
-     "actual": 1.77,
-     "estimate": 1.6647,
-     "basis": "as reported by Finnhub, usually adjusted"
-    }
-   },
-   "links": {
-    "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=HEI&type=8-K&dateb=&owner=include&count=10"
    }
   }
  ]
