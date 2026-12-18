@@ -1,7 +1,7 @@
 {
  "meta": {
   "mode": "live",
-  "generatedAt": "2026-12-18T11:27:57.779Z",
+  "generatedAt": "2026-12-18T22:17:52.682Z",
   "generator": "scripts/fetch-earnings.mjs",
   "status": "ok"
  },
@@ -10,24 +10,6 @@
   "note": "Consensus estimates aggregated by Finnhub. Other providers may differ."
  },
  "upcoming": [
-  {
-   "ticker": "CCL",
-   "company": "Carnival Corporation Ltd",
-   "date": "2026-12-18",
-   "hour": "bmo",
-   "epsEstimate": 0.224,
-   "revenueEstimate": 6460486563,
-   "dataType": "eod"
-  },
-  {
-   "ticker": "DRI",
-   "company": "Darden Restaurants Inc",
-   "date": "2026-12-18",
-   "hour": "bmo",
-   "epsEstimate": 2.283,
-   "revenueEstimate": 3304962672,
-   "dataType": "eod"
-  },
   {
    "ticker": "WS",
    "company": "Worthington Steel Inc",
@@ -39,6 +21,52 @@
   }
  ],
  "reported": [
+  {
+   "ticker": "CCL",
+   "company": "Carnival Corporation Ltd",
+   "period": "Q4 2026",
+   "reportedAt": "2026-12-18T12:00:00Z",
+   "reportedDateOnly": true,
+   "hour": "bmo",
+   "dataType": "eod",
+   "figures": {
+    "revenue": {
+     "actual": 6463000000,
+     "estimate": 6460486563
+    },
+    "eps": {
+     "actual": 0.24,
+     "estimate": 0.224,
+     "basis": "as reported by Finnhub, usually adjusted"
+    }
+   },
+   "links": {
+    "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CCL&type=8-K&dateb=&owner=include&count=10"
+   }
+  },
+  {
+   "ticker": "DRI",
+   "company": "Darden Restaurants Inc",
+   "period": "Q2 2027",
+   "reportedAt": "2026-12-18T12:00:00Z",
+   "reportedDateOnly": true,
+   "hour": "bmo",
+   "dataType": "eod",
+   "figures": {
+    "revenue": {
+     "actual": 3287300000,
+     "estimate": 3304962672
+    },
+    "eps": {
+     "actual": 2.21,
+     "estimate": 2.283,
+     "basis": "as reported by Finnhub, usually adjusted"
+    }
+   },
+   "links": {
+    "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=DRI&type=8-K&dateb=&owner=include&count=10"
+   }
+  },
   {
    "ticker": "ACN",
    "company": "Accenture PLC",
