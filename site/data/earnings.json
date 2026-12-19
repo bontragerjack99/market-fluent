@@ -1,7 +1,7 @@
 {
  "meta": {
   "mode": "live",
-  "generatedAt": "2026-12-18T22:17:52.682Z",
+  "generatedAt": "2026-12-19T11:21:46.063Z",
   "generator": "scripts/fetch-earnings.mjs",
   "status": "ok"
  },
@@ -157,98 +157,6 @@
    },
    "links": {
     "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MU&type=8-K&dateb=&owner=include&count=10"
-   }
-  },
-  {
-   "ticker": "ABM",
-   "company": "ABM Industries Inc",
-   "period": "Q4 2026",
-   "reportedAt": "2026-12-16T12:00:00Z",
-   "reportedDateOnly": true,
-   "hour": "bmo",
-   "dataType": "eod",
-   "figures": {
-    "revenue": {
-     "actual": 2427800000,
-     "estimate": 2394401071
-    },
-    "eps": {
-     "actual": 1.34,
-     "estimate": 1.2575,
-     "basis": "as reported by Finnhub, usually adjusted"
-    }
-   },
-   "links": {
-    "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ABM&type=8-K&dateb=&owner=include&count=10"
-   }
-  },
-  {
-   "ticker": "JBL",
-   "company": "Jabil Inc.",
-   "period": "Q1 2027",
-   "reportedAt": "2026-12-16T12:00:00Z",
-   "reportedDateOnly": true,
-   "hour": "bmo",
-   "dataType": "eod",
-   "figures": {
-    "revenue": {
-     "actual": 12546000000,
-     "estimate": 11029594910
-    },
-    "eps": {
-     "actual": 4.96,
-     "estimate": 4.0907,
-     "basis": "as reported by Finnhub, usually adjusted"
-    }
-   },
-   "links": {
-    "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=JBL&type=8-K&dateb=&owner=include&count=10"
-   }
-  },
-  {
-   "ticker": "LEN",
-   "company": "Lennar Corporation",
-   "period": "Q4 2026",
-   "reportedAt": "2026-12-16T12:00:00Z",
-   "reportedDateOnly": true,
-   "hour": "amc",
-   "dataType": "eod",
-   "figures": {
-    "revenue": {
-     "actual": 7646150000,
-     "estimate": 8905113126
-    },
-    "eps": {
-     "actual": 0.79,
-     "estimate": 1.4935,
-     "basis": "as reported by Finnhub, usually adjusted"
-    }
-   },
-   "links": {
-    "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=LEN&type=8-K&dateb=&owner=include&count=10"
-   }
-  },
-  {
-   "ticker": "MLKN",
-   "company": "MillerKnoll, Inc.",
-   "period": "Q2 2027",
-   "reportedAt": "2026-12-16T12:00:00Z",
-   "reportedDateOnly": true,
-   "hour": "amc",
-   "dataType": "eod",
-   "figures": {
-    "revenue": {
-     "actual": 940100000,
-     "estimate": 1006403400
-    },
-    "eps": {
-     "actual": 0.43,
-     "estimate": 0.4641,
-     "basis": "as reported by Finnhub, usually adjusted"
-    }
-   },
-   "links": {
-    "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MLKN&type=8-K&dateb=&owner=include&count=10"
    }
   }
  ]
