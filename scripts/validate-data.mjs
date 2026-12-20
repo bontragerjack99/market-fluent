@@ -23,6 +23,11 @@ if (!b) bad('briefing.json', 'missing or invalid JSON');
 else {
   const demo = b.meta?.mode === 'demo';
   for (const k of ['generatedAt', 'coversFrom', 'coversTo']) if (!isoOk(b.meta?.[k])) bad('briefing.json', `meta.${k} missing or invalid`);
+  if (b.meta?.kind != null && !['daily', 'week-ahead'].includes(b.meta.kind)) bad('briefing.json', `meta.kind must be "daily" or "week-ahead"`);
+  if (b.meta?.kind === 'week-ahead') {
+    if ((b.watchNext || []).length < 3) bad('briefing.json', 'week-ahead preview needs at least 3 watchNext events');
+    for (const w of b.watchNext || []) if (!isoOk(w.when)) bad('briefing.json', `watchNext "${w.event}" has invalid when`);
+  }
   const ids = new Set();
   for (const s of b.sources || []) {
     ids.add(s.id);
