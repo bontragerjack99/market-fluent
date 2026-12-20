@@ -1,44 +1,44 @@
 {
   "meta": {
     "mode": "live",
-    "generatedAt": "2026-12-18T12:55:00Z",
+    "generatedAt": "2026-12-20T00:30:47Z",
     "generator": "claude-daily-task",
     "status": "ok"
   },
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "questions": [
     {
-      "q": "Micron beat revenue and EPS estimates, then fell about 8% after hours. What is the most likely reason?",
+      "q": "The S&P 500 rose 1.46% Friday, but SPY, the ETF that tracks it, showed only +1.15%. What explains most of the gap?",
       "choices": [
-        "The company reported a loss",
-        "Its outlook for next quarter ($68 billion) fell short of what some analysts hoped for (above $70 billion)",
-        "After-hours trading always goes down"
+        "SPY charges a large fee each day",
+        "Friday was SPY's ex-dividend date, so its $2.34 dividend came out of the share price",
+        "SPY holds different stocks than the S&P 500"
       ],
       "answer": 1,
-      "why": "Stocks react to results versus expectations. When the quarter is already expected to be strong, the forecast for the next quarter often matters more. Micron had also risen about 190% in 2026, so the bar was high.",
-      "term": "guidance"
+      "why": "On the ex-dividend date a fund's price drops by about the dividend. Adding the $2.34 back, SPY's total return was about 1.48%, in line with the index. Price-only returns understate what holders actually earned that day.",
+      "term": "ex-dividend"
     },
     {
-      "q": "Jobless claims fell to 181,000, well under the 195,000 expected, and the 2-year Treasury yield rose 10 bp. Why might strong jobs data push yields up?",
+      "q": "November housing starts fell 7.1%, and the Census margin of error was ±12.6%. What is the most accurate way to describe the change?",
       "choices": [
-        "Few layoffs make it more likely the Fed keeps raising rates, so investors demand higher yields",
-        "Low claims mean the government must borrow less",
-        "Claims data is adjusted for inflation"
-      ],
-      "answer": 0,
-      "why": "A tight job market supports spending and inflation pressure, which raises the odds of Fed hikes. The 2-year yield tracks expected Fed policy most closely, and it rose a bit more than the 10-year.",
-      "term": "initial-jobless-claims"
-    },
-    {
-      "q": "Nike said Greater China sales fell 32% “in constant currency.” What does that phrase mean?",
-      "choices": [
-        "The figure is adjusted for inflation",
-        "The figure removes the effect of exchange-rate changes, so it shows the underlying business change",
-        "The figure only counts sales paid in U.S. dollars"
+        "Housing construction collapsed in November",
+        "Starts probably fell, but the drop is not statistically significant on its own",
+        "The data is wrong and should be ignored"
       ],
       "answer": 1,
-      "why": "Currency moves can make foreign sales look bigger or smaller once converted to dollars. Constant-currency figures strip that out, so a 32% drop reflects the business itself, not the exchange rate.",
-      "term": "constant-currency"
+      "why": "When a change is smaller than the margin of error, the agency can't say with confidence that it happened. Look at permits, the trend over several months and later revisions before drawing a conclusion.",
+      "term": "housing-starts"
+    },
+    {
+      "q": "Friday, Dec. 18 was quadruple witching. Why do analysts warn against reading too much into big moves on such days?",
+      "choices": [
+        "Markets close early on those days",
+        "Expiring options and futures, plus index rebalances, create heavy trading that can reflect positioning rather than news",
+        "Companies are not allowed to release news that day"
+      ],
+      "answer": 1,
+      "why": "Large expirations and index changes force trades that have nothing to do with a company's prospects. The next normal session is a better test of whether a move sticks.",
+      "term": "quadruple-witching"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
     "mode": "live",
-    "generatedAt": "2026-12-18T12:55:00Z",
+    "generatedAt": "2026-12-20T00:30:47Z",
     "generator": "claude-daily-task"
   },
   "notes": {
@@ -579,6 +579,99 @@
       "links": {
         "release": "https://media.carmax.com/press-releases/news-release/2026/CarMax-Reports-Third-Quarter-Fiscal-2027-Results/default.aspx",
         "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=KMX&type=8-K&dateb=&owner=include&count=10"
+      }
+    },
+    "CCL:Q4 2026": {
+      "figures": {
+        "revenue": {
+          "actual": 6463000000,
+          "estimate": 6460486563,
+          "note": "Record Q4 revenue of $6.46 billion; full-year 2026 revenue a record $27.7 billion, per the release."
+        },
+        "eps": {
+          "actual": 0.24,
+          "estimate": 0.224,
+          "basis": "as reported by Finnhub, usually adjusted",
+          "gaap": 0.19,
+          "gaapNote": "GAAP diluted EPS $0.19 (net income $257 million); adjusted EPS $0.24, which the company said beat its September guidance by 20%. Closing Look cited a $0.25 consensus, so estimates differ by provider."
+        }
+      },
+      "guidance": {
+        "change": "initiated",
+        "text": "2027: adjusted EPS about $2.50, adjusted net income about $3.37 billion, adjusted EBITDA about $7.43 billion, net yields up about 2.8% in constant currency. Q1 2027: adjusted EPS about $0.07, net yields about −0.9%.",
+        "attribution": "Carnival Dec. 18 release (first full-year 2027 outlook)."
+      },
+      "reaction": {
+        "pct": 6.51,
+        "window": "Regular session Dec. 18 (reported before the open), per StockTitan."
+      },
+      "statements": [
+        {
+          "kind": "company",
+          "speaker": "Carnival CEO (release)",
+          "isQuote": true,
+          "text": "We delivered another outstanding quarter to cap off a record year."
+        }
+      ],
+      "meaning": "Demand is strong and largely locked in: nearly two-thirds of 2027 is booked at record prices and customer deposits hit a Q4 record of $7.7 billion. Carnival is using cash to pay down debt (down $3.6 billion to $23 billion) and raised its dividend 33% to $0.20 a quarter.",
+      "risks": [
+        "Debt is still large at $23 billion, so higher interest rates matter.",
+        "Q1 2027 net yields are guided about 0.9% lower, so the year starts soft.",
+        "Fuel costs: oil has swung on Middle East tanker attacks."
+      ],
+      "questions": [
+        "Will capacity growth of only 0.5% keep pricing strong, or limit revenue growth?",
+        "How much of the 2027 EPS gain comes from lower interest costs versus higher yields?"
+      ],
+      "links": {
+        "release": "https://www.sec.gov/Archives/edgar/data/0000815097/000081509726000121/a20264qearningsrelease8-k.htm",
+        "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CCL&type=8-K&dateb=&owner=include&count=10"
+      }
+    },
+    "DRI:Q2 2027": {
+      "figures": {
+        "revenue": {
+          "actual": 3287300000,
+          "estimate": 3304962672,
+          "note": "Sales $3.29 billion, up 6.0%. Same-restaurant sales +3.0% (Olive Garden +3.7%, LongHorn +1.9%), per the release."
+        },
+        "eps": {
+          "actual": 2.21,
+          "estimate": 2.283,
+          "basis": "as reported by Finnhub, usually adjusted",
+          "gaap": 2.21,
+          "gaapNote": "Diluted EPS from continuing operations $2.21 with no adjustments this quarter, up 6.3% from adjusted $2.08 a year earlier."
+        }
+      },
+      "guidance": {
+        "change": "raised",
+        "text": "Fiscal 2027 diluted EPS from continuing operations $11.20 to $11.35 (low end raised from $11.10, per StockTitan), total sales about $13.75 billion, same-restaurant sales growth about 3.5%, 75 to 80 new restaurants.",
+        "attribution": "Darden Dec. 18 release; prior range per StockTitan, as the release excerpt we read did not restate it."
+      },
+      "reaction": {
+        "pct": 5.99,
+        "window": "Regular session Dec. 18 (reported before the open), per StockTitan."
+      },
+      "statements": [
+        {
+          "kind": "company",
+          "speaker": "Rick Cardenas, CEO (release)",
+          "isQuote": true,
+          "text": "We delivered a strong sales quarter, with total sales up 6.0% to $3.3 billion"
+        }
+      ],
+      "meaning": "The quarter was slightly under consensus on both sales and EPS, yet the stock rose about 6%. Investors appear to have focused on steady traffic at Olive Garden, the narrower outlook range and a new exclusive U.S. delivery deal with Uber Eats starting with Olive Garden.",
+      "risks": [
+        "Food and labor inflation: Darden expects total inflation of 3.0% to 3.5% this year.",
+        "Fine Dining same-restaurant sales were negative on a comparable-calendar basis (−0.6%)."
+      ],
+      "questions": [
+        "Does the Uber Eats deal add sales or just move existing orders to delivery?",
+        "Can same-restaurant sales reach the 3.5% full-year target after 3.0% this quarter?"
+      ],
+      "links": {
+        "release": "https://www.sec.gov/Archives/edgar/data/0000940944/000094094426000079/exhibit991-q2fy27.htm",
+        "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=DRI&type=8-K&dateb=&owner=include&count=10"
       }
     }
   }

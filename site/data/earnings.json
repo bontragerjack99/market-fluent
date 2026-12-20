@@ -1,7 +1,7 @@
 {
  "meta": {
   "mode": "live",
-  "generatedAt": "2026-12-19T11:21:46.063Z",
+  "generatedAt": "2026-12-20T00:24:28.702Z",
   "generator": "scripts/fetch-earnings.mjs",
   "status": "ok"
  },
@@ -65,98 +65,6 @@
    },
    "links": {
     "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=DRI&type=8-K&dateb=&owner=include&count=10"
-   }
-  },
-  {
-   "ticker": "ACN",
-   "company": "Accenture PLC",
-   "period": "Q1 2027",
-   "reportedAt": "2026-12-17T12:00:00Z",
-   "reportedDateOnly": true,
-   "hour": "bmo",
-   "dataType": "eod",
-   "figures": {
-    "revenue": {
-     "actual": 19436390000,
-     "estimate": 19552155336
-    },
-    "eps": {
-     "actual": 4.06,
-     "estimate": 3.9838,
-     "basis": "as reported by Finnhub, usually adjusted"
-    }
-   },
-   "links": {
-    "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ACN&type=8-K&dateb=&owner=include&count=10"
-   }
-  },
-  {
-   "ticker": "CTAS",
-   "company": "Cintas Corporation",
-   "period": "Q2 2027",
-   "reportedAt": "2026-12-17T12:00:00Z",
-   "reportedDateOnly": true,
-   "hour": "bmo",
-   "dataType": "eod",
-   "figures": {
-    "revenue": {
-     "actual": 3066070000,
-     "estimate": 3088940460
-    },
-    "eps": {
-     "actual": 1.41,
-     "estimate": 1.3942,
-     "basis": "as reported by Finnhub, usually adjusted"
-    }
-   },
-   "links": {
-    "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CTAS&type=8-K&dateb=&owner=include&count=10"
-   }
-  },
-  {
-   "ticker": "KMX",
-   "company": "Carmax Inc",
-   "period": "Q3 2027",
-   "reportedAt": "2026-12-17T12:00:00Z",
-   "reportedDateOnly": true,
-   "hour": "bmo",
-   "dataType": "eod",
-   "figures": {
-    "revenue": {
-     "actual": 6680300000,
-     "estimate": 6701101105
-    },
-    "eps": {
-     "actual": 0.76,
-     "estimate": 0.4592,
-     "basis": "as reported by Finnhub, usually adjusted"
-    }
-   },
-   "links": {
-    "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=KMX&type=8-K&dateb=&owner=include&count=10"
-   }
-  },
-  {
-   "ticker": "MU",
-   "company": "Micron Technology, Inc.",
-   "period": "Q1 2027",
-   "reportedAt": "2026-12-17T12:00:00Z",
-   "reportedDateOnly": true,
-   "hour": "amc",
-   "dataType": "eod",
-   "figures": {
-    "revenue": {
-     "actual": 63613000000,
-     "estimate": 63849053984
-    },
-    "eps": {
-     "actual": 39.93,
-     "estimate": 39.3884,
-     "basis": "as reported by Finnhub, usually adjusted"
-    }
-   },
-   "links": {
-    "filing": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MU&type=8-K&dateb=&owner=include&count=10"
    }
   }
  ]
