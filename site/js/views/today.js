@@ -99,9 +99,11 @@ export async function render(root) {
   if (dues.length) root.append(h('div', { class: 'navcards' }, dues));
   root.append(await callCard());
   const B = b.data, meta = B.meta || {};
+  const ahead = meta.kind === 'week-ahead';
   const health = fileHealth(meta, now);
   root.append(
     h('header', { class: 'brief-head' },
+      ahead ? h('p', { class: 'brief-kind' }, 'Week ahead') : null,
       h('h1', null, B.headline),
       h('p', { class: 'brief-meta' }, icon('clock', { size: 15 }),
         `Briefing generated ${dateTime(meta.generatedAt)}. Covers ${dateTime(meta.coversFrom)} to ${dateTime(meta.coversTo)}.`)),
@@ -126,7 +128,7 @@ export async function render(root) {
     h('dl', null, B.byAsset.map((a) => [h('dt', null, a.asset), h('dd', null, a.text)]))));
 
   const srcMap = new Map((B.sources || []).map((s) => [s.id, s]));
-  root.append(h('section', { 'aria-labelledby': 'tk-h', class: 'takes' },
+  if (!ahead || B.takeaways?.length) root.append(h('section', { 'aria-labelledby': 'tk-h', class: 'takes' },
     h('h2', { id: 'tk-h', class: 'sec-h' }, 'Key takeaways'),
     h('p', { class: 'sec-sub' }, 'Each claim separates what was reported, what markets did, how they might connect, and what is still unknown.'),
     (B.takeaways || []).length ? B.takeaways.map((t) => takeaway(t, srcMap)) : state('empty', 'No major takeaways today', 'Quiet sessions happen. Check the dashboard for the numbers.')));
@@ -135,7 +137,7 @@ export async function render(root) {
   if (lessonToday) root.append(readingCard(lessonToday));
 
   if (B.watchNext?.length) root.append(h('section', { class: 'card watchnext', 'aria-labelledby': 'wn-h' },
-    h('h2', { id: 'wn-h' }, 'What to watch next'),
+    h('h2', { id: 'wn-h' }, ahead ? 'This week’s calendar' : 'What to watch next'),
     h('ul', null, B.watchNext.map((w) => h('li', null,
       h('p', { class: 'wn-when' }, dateTime(w.when)),
       h('p', { class: 'wn-event' }, w.event),

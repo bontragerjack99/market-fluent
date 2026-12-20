@@ -41,7 +41,7 @@ Free API keys (add as GitHub repository secrets; see `.env.example`): `FRED_API_
 
 1. Settings > Pages > Source: **GitHub Actions**. `.github/workflows/pages.yml` publishes `site/`.
 2. Add the three API keys as repository secrets.
-3. `.github/workflows/daily-data.yml` refreshes data twice on weekdays and redeploys.
+3. `.github/workflows/daily-data.yml` refreshes data twice on weekdays (plus Saturday morning) and redeploys. The Claude briefing task runs Tue–Sat at 7:40 a.m. ET recapping the prior close, and Monday with a week-ahead preview.
 4. On your phone, open the Pages URL and use Share > Add to Home Screen (iPhone) or Install app (Android).
 
 ## Limitations
