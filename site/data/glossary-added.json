@@ -127,6 +127,43 @@
         "organic-growth"
       ],
       "addedOn": "2026-12-18"
+    },
+    {
+      "id": "ex-dividend",
+      "term": "Ex-dividend date",
+      "short": "The first day a stock or fund trades without its next dividend attached.",
+      "long": "If you buy on or after the ex-dividend date, the seller, not you, gets the upcoming dividend. Because that cash is leaving the company or fund, the share price typically drops by about the dividend amount that morning. Price-only returns on that day look worse than total returns, which add the dividend back.",
+      "example": "SPY went ex-dividend on Dec. 18, 2026 with a $2.3365 dividend. Its price rose 1.15%, but adding back the dividend its total return was about 1.48%, close to the S&P 500's 1.46%.",
+      "related": [
+        "etf",
+        "index"
+      ],
+      "addedOn": "2026-12-19"
+    },
+    {
+      "id": "quadruple-witching",
+      "term": "Quadruple witching",
+      "short": "The quarterly day when stock options, index options, index futures and single-stock futures all expire together.",
+      "long": "It happens on the third Friday of March, June, September and December. Traders close or roll large positions, and index providers often time rebalances for the same day, so trading volume spikes, especially near the close. Big moves that day can reflect positioning rather than news.",
+      "example": "Dec. 18, 2026 was quadruple witching, and S&P 500 and Nasdaq-100 index changes took effect before the open on Monday, Dec. 21.",
+      "related": [
+        "options",
+        "volatility",
+        "index"
+      ],
+      "addedOn": "2026-12-19"
+    },
+    {
+      "id": "housing-starts",
+      "term": "Housing starts",
+      "short": "The number of new homes on which construction began in a month, reported by the Census Bureau at an annual rate.",
+      "long": "Starts show how much homebuilders are investing and react strongly to mortgage rates. Building permits, released alongside, tend to lead starts. The monthly numbers are noisy: Census publishes a margin of error, and a change smaller than that margin is not statistically significant.",
+      "example": "November 2026 starts fell 7.1% to a 1.191 million annual rate, but the margin of error was ±12.6%, so Census could not say with 90% confidence that starts actually fell.",
+      "related": [
+        "treasury-yield",
+        "primary-source"
+      ],
+      "addedOn": "2026-12-19"
     }
   ]
 }
