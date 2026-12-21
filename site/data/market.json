@@ -1,7 +1,7 @@
 {
  "meta": {
   "mode": "live",
-  "generatedAt": "2026-12-21T11:37:19.780Z",
+  "generatedAt": "2026-12-21T22:27:20.149Z",
   "generator": "scripts/fetch-market.mjs",
   "status": "ok"
  },
@@ -12,11 +12,11 @@
    "group": "equities",
    "unit": "USD per share",
    "term": "index",
-   "value": 727.39,
-   "change": 1.15,
+   "value": 731.48,
+   "change": 0.56,
    "changeKind": "pct",
-   "week": 3.13,
-   "asOf": "2026-12-18T21:00:00.000Z",
+   "week": 4.88,
+   "asOf": "2026-12-21T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
@@ -25,8 +25,8 @@
    "decimals": 2,
    "proxy": "SPY ETF used because FRED publishes the S&P 500 index level a day late.",
    "index": {
-    "value": 7196.6,
-    "asOf": "2026-12-17T21:00:00.000Z",
+    "value": 7301.33,
+    "asOf": "2026-12-18T21:00:00.000Z",
     "source": {
      "name": "FRED (St. Louis Fed)",
      "url": "https://fred.stlouisfed.org/series/SP500"
@@ -76,11 +76,11 @@
    "unit": "USD per share",
    "term": "small-cap",
    "proxy": "IWM ETF price used as a proxy for the Russell 2000 index.",
-   "value": 266.81,
-   "change": 0.71,
+   "value": 267.59,
+   "change": 0.29,
    "changeKind": "pct",
-   "week": 1.35,
-   "asOf": "2026-12-18T21:00:00.000Z",
+   "week": 2.56,
+   "asOf": "2026-12-21T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
@@ -94,11 +94,11 @@
    "group": "rates",
    "unit": "percent",
    "term": "treasury-yield",
-   "value": 4.98,
-   "change": -1,
+   "value": 5.02,
+   "change": 4,
    "changeKind": "bp",
-   "week": 10,
-   "asOf": "2026-12-18T21:00:00.000Z",
+   "week": 16,
+   "asOf": "2026-12-21T21:00:00.000Z",
    "dataType": "official",
    "source": {
     "name": "U.S. Treasury (daily par yield curve)",
@@ -112,11 +112,11 @@
    "group": "rates",
    "unit": "percent",
    "term": "treasury-yield",
-   "value": 4.81,
-   "change": 0,
+   "value": 4.86,
+   "change": 5,
    "changeKind": "bp",
-   "week": 7,
-   "asOf": "2026-12-18T21:00:00.000Z",
+   "week": 14,
+   "asOf": "2026-12-21T21:00:00.000Z",
    "dataType": "official",
    "source": {
     "name": "U.S. Treasury (daily par yield curve)",
@@ -130,11 +130,11 @@
    "group": "rates",
    "unit": "percentage points",
    "term": "yield-curve",
-   "value": 0.17,
+   "value": 0.16,
    "change": -1,
    "changeKind": "bp",
-   "week": 3,
-   "asOf": "2026-12-18T21:00:00.000Z",
+   "week": 2,
+   "asOf": "2026-12-21T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "FRED (St. Louis Fed)",
@@ -148,11 +148,11 @@
    "group": "fx",
    "unit": "index (Jan 2006 = 100)",
    "term": "dollar-index",
-   "value": 125.1602,
-   "change": -0.034,
+   "value": 125.8799,
+   "change": 0.078,
    "changeKind": "pct",
-   "week": 0.458,
-   "asOf": "2026-12-11T21:00:00.000Z",
+   "week": 0.575,
+   "asOf": "2026-12-18T21:00:00.000Z",
    "dataType": "official",
    "source": {
     "name": "FRED (St. Louis Fed)",
@@ -185,11 +185,11 @@
    "unit": "USD per share",
    "term": "commodity",
    "proxy": "GLD ETF price used as a proxy for gold. Free sources do not offer a spot gold price.",
-   "value": 333.99,
-   "change": -1.53,
+   "value": 331.29,
+   "change": -0.81,
    "changeKind": "pct",
-   "week": -2,
-   "asOf": "2026-12-18T21:00:00.000Z",
+   "week": -1.21,
+   "asOf": "2026-12-21T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
@@ -210,8 +210,8 @@
    "asOf": "2026-12-18T21:00:00.000Z",
    "dataType": "eod",
    "source": {
-    "name": "Cboe (VIX daily history)",
-    "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/"
+    "name": "FRED (St. Louis Fed)",
+    "url": "https://fred.stlouisfed.org/series/VIXCLS"
    },
    "decimals": 2
   }
@@ -220,12 +220,12 @@
   "etf": "SPY",
   "label": "S&P 500 (SPY)",
   "returns": {
-   "1D": 1.15,
-   "1W": 3.13,
-   "1M": -0.38,
-   "3M": -5.96
+   "1D": 0.56,
+   "1W": 4.88,
+   "1M": 2.18,
+   "3M": -5.42
   },
-  "asOf": "2026-12-18T21:00:00.000Z",
+  "asOf": "2026-12-21T21:00:00.000Z",
   "dataType": "eod",
   "source": {
    "name": "Alpha Vantage (end-of-day)",
@@ -236,12 +236,12 @@
   "etf": "RSP",
   "label": "S&P 500 Equal Weight (RSP)",
   "returns": {
-   "1D": 1.16,
-   "1W": 1.48,
-   "1M": -0.18,
-   "3M": 1.11
+   "1D": -0.12,
+   "1W": 2.17,
+   "1M": 1.49,
+   "3M": 0.94
   },
-  "asOf": "2026-12-18T21:00:00.000Z",
+  "asOf": "2026-12-21T21:00:00.000Z",
   "dataType": "eod",
   "source": {
    "name": "Alpha Vantage (end-of-day)",
@@ -253,12 +253,12 @@
    "id": "tech",
    "etf": "XLK",
    "returns": {
-    "1D": 1.69,
-    "1W": 7.82,
-    "1M": 2.72,
-    "3M": -13.64
+    "1D": 0.19,
+    "1W": 10.05,
+    "1M": 4.92,
+    "3M": -14.1
    },
-   "asOf": "2026-12-18T21:00:00.000Z",
+   "asOf": "2026-12-21T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
@@ -269,12 +269,12 @@
    "id": "fin",
    "etf": "XLF",
    "returns": {
-    "1D": 1.22,
-    "1W": 1.1,
-    "1M": -2.68,
-    "3M": -1.77
+    "1D": 0.07,
+    "1W": 2.4,
+    "1M": -1.13,
+    "3M": 0.27
    },
-   "asOf": "2026-12-18T21:00:00.000Z",
+   "asOf": "2026-12-21T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
@@ -285,12 +285,12 @@
    "id": "health",
    "etf": "XLV",
    "returns": {
-    "1D": 0.13,
-    "1W": -0.79,
-    "1M": -1.73,
-    "3M": 5.34
+    "1D": 0.01,
+    "1W": -0.19,
+    "1M": 0.34,
+    "3M": 4.81
    },
-   "asOf": "2026-12-18T21:00:00.000Z",
+   "asOf": "2026-12-21T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
@@ -301,12 +301,12 @@
    "id": "discr",
    "etf": "XLY",
    "returns": {
-    "1D": 2,
-    "1W": 2.08,
-    "1M": -1.28,
-    "3M": 4.85
+    "1D": -0.11,
+    "1W": 1.83,
+    "1M": 1.43,
+    "3M": 4.64
    },
-   "asOf": "2026-12-18T21:00:00.000Z",
+   "asOf": "2026-12-21T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
@@ -317,12 +317,12 @@
    "id": "staples",
    "etf": "XLP",
    "returns": {
-    "1D": 1.27,
-    "1W": -0.16,
-    "1M": -2.24,
-    "3M": 8.81
+    "1D": -2.11,
+    "1W": -2.01,
+    "1M": -2.89,
+    "3M": 5.48
    },
-   "asOf": "2026-12-18T21:00:00.000Z",
+   "asOf": "2026-12-21T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
@@ -333,12 +333,12 @@
    "id": "energy",
    "etf": "XLE",
    "returns": {
-    "1D": 2.32,
-    "1W": 2.09,
-    "1M": -2.02,
-    "3M": -3.86
+    "1D": 0.83,
+    "1W": 3.89,
+    "1M": -0.56,
+    "3M": -1.99
    },
-   "asOf": "2026-12-18T21:00:00.000Z",
+   "asOf": "2026-12-21T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
@@ -349,12 +349,12 @@
    "id": "indust",
    "etf": "XLI",
    "returns": {
-    "1D": 1.43,
-    "1W": 1.5,
-    "1M": 0.8,
-    "3M": -2.35
+    "1D": 0.46,
+    "1W": 2.84,
+    "1M": 3.34,
+    "3M": -2.07
    },
-   "asOf": "2026-12-18T21:00:00.000Z",
+   "asOf": "2026-12-21T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
@@ -365,12 +365,12 @@
    "id": "mat",
    "etf": "XLB",
    "returns": {
-    "1D": 1.01,
-    "1W": -1.81,
-    "1M": -2.97,
-    "3M": -1.51
+    "1D": -0.22,
+    "1W": -0.51,
+    "1M": -1.15,
+    "3M": -3.32
    },
-   "asOf": "2026-12-18T21:00:00.000Z",
+   "asOf": "2026-12-21T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
@@ -381,12 +381,12 @@
    "id": "util",
    "etf": "XLU",
    "returns": {
-    "1D": 0.59,
-    "1W": 2.77,
-    "1M": -1.33,
-    "3M": 5.68
+    "1D": -0.3,
+    "1W": 1.64,
+    "1M": -0.4,
+    "3M": 5.7
    },
-   "asOf": "2026-12-18T21:00:00.000Z",
+   "asOf": "2026-12-21T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
@@ -397,12 +397,12 @@
    "id": "re",
    "etf": "XLRE",
    "returns": {
-    "1D": 0.2,
-    "1W": 1.68,
-    "1M": 1.56,
-    "3M": 4.02
+    "1D": -0.81,
+    "1W": 0.92,
+    "1M": 2.47,
+    "3M": 3.39
    },
-   "asOf": "2026-12-18T21:00:00.000Z",
+   "asOf": "2026-12-21T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
@@ -413,12 +413,12 @@
    "id": "comm",
    "etf": "XLC",
    "returns": {
-    "1D": 2.58,
-    "1W": 2.71,
-    "1M": 7.97,
-    "3M": -0.66
+    "1D": 1.09,
+    "1W": 5.86,
+    "1M": 12.14,
+    "3M": 1.5
    },
-   "asOf": "2026-12-18T21:00:00.000Z",
+   "asOf": "2026-12-21T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
