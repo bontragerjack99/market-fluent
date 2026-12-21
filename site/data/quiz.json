@@ -1,44 +1,44 @@
 {
   "meta": {
     "mode": "live",
-    "generatedAt": "2026-12-20T00:30:47Z",
+    "generatedAt": "2026-12-21T12:44:09Z",
     "generator": "claude-daily-task",
     "status": "ok"
   },
-  "date": "2026-12-19",
+  "date": "2026-12-21",
   "questions": [
     {
-      "q": "The S&P 500 rose 1.46% Friday, but SPY, the ETF that tracks it, showed only +1.15%. What explains most of the gap?",
+      "q": "Wednesday's PCE report includes headline and core inflation. Why do Fed watchers focus on core PCE?",
       "choices": [
-        "SPY charges a large fee each day",
-        "Friday was SPY's ex-dividend date, so its $2.34 dividend came out of the share price",
-        "SPY holds different stocks than the S&P 500"
+        "Core includes only the most important items, like housing and gasoline",
+        "Core leaves out volatile food and energy prices, so it shows the underlying trend better",
+        "Core is published a month earlier than headline"
       ],
       "answer": 1,
-      "why": "On the ex-dividend date a fund's price drops by about the dividend. Adding the $2.34 back, SPY's total return was about 1.48%, in line with the index. Price-only returns understate what holders actually earned that day.",
-      "term": "ex-dividend"
+      "why": "Food and energy prices swing with weather, wars and supply shocks. Removing them gives a steadier read on underlying inflation, which is what the Fed tries to steer with interest rates.",
+      "term": "pce"
     },
     {
-      "q": "November housing starts fell 7.1%, and the Census margin of error was ±12.6%. What is the most accurate way to describe the change?",
+      "q": "The consensus for November core PCE is +0.2% for the month. If it comes in at +0.4%, how would markets typically read that?",
       "choices": [
-        "Housing construction collapsed in November",
-        "Starts probably fell, but the drop is not statistically significant on its own",
-        "The data is wrong and should be ignored"
+        "As a hot surprise that raises the odds of more Fed hikes, which tends to push Treasury yields up",
+        "As good news, because rising prices mean companies earn more",
+        "As irrelevant, because PCE is not used by the Fed"
       ],
-      "answer": 1,
-      "why": "When a change is smaller than the margin of error, the agency can't say with confidence that it happened. Look at permits, the trend over several months and later revisions before drawing a conclusion.",
-      "term": "housing-starts"
+      "answer": 0,
+      "why": "Markets react to the gap between the number and expectations. Inflation above forecast makes further rate hikes more likely, so short-term yields usually rise and rate-sensitive stocks often fall.",
+      "term": "core-inflation"
     },
     {
-      "q": "Friday, Dec. 18 was quadruple witching. Why do analysts warn against reading too much into big moves on such days?",
+      "q": "Wednesday also brings the third estimate of Q3 GDP, expected to confirm 4.3% growth. Why does it usually move markets less than PCE?",
       "choices": [
-        "Markets close early on those days",
-        "Expiring options and futures, plus index rebalances, create heavy trading that can reflect positioning rather than news",
-        "Companies are not allowed to release news that day"
+        "GDP only measures the stock market",
+        "It revises a quarter that ended in September, so unless the revision is large it adds little new information",
+        "GDP is released by a private company"
       ],
       "answer": 1,
-      "why": "Large expirations and index changes force trades that have nothing to do with a company's prospects. The next normal session is a better test of whether a move sticks.",
-      "term": "quadruple-witching"
+      "why": "The third estimate refines numbers markets have already seen twice. Big revisions can matter, but forward-looking or newer data like the November PCE report usually carries more weight.",
+      "term": "gdp"
     }
   ]
 }

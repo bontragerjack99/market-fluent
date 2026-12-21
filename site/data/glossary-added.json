@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T12:55:00Z",
+    "generatedAt": "2026-12-21T12:44:09Z",
     "generator": "claude-daily-task"
   },
   "terms": [
@@ -164,6 +164,45 @@
         "primary-source"
       ],
       "addedOn": "2026-12-19"
+    },
+    {
+      "id": "pce",
+      "term": "PCE price index",
+      "short": "The Commerce Department's measure of how prices change for what U.S. households buy, and the Fed's preferred inflation gauge.",
+      "long": "The Bureau of Economic Analysis publishes the Personal Consumption Expenditures price index monthly with personal income and spending. It covers a broader basket than the CPI and adjusts as people switch products when prices change. The Fed's 2% inflation target is defined using PCE.",
+      "example": "If core PCE is up 3.3% from a year earlier, prices of the things households buy, excluding food and energy, are 3.3% higher than 12 months ago, well above the Fed's 2% target.",
+      "related": [
+        "inflation",
+        "fed",
+        "core-inflation"
+      ],
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "gdp",
+      "term": "Gross domestic product (GDP)",
+      "short": "The total value of goods and services an economy produces, the broadest measure of economic growth.",
+      "long": "In the U.S., the BEA reports quarterly GDP as an annualized growth rate, in three estimates (advance, second, third) as more data arrives. Growth is usually stated in real terms, meaning after inflation. Later estimates can revise the first figure noticeably.",
+      "example": "Q3 GDP growth of 4.3% annualized means that if the economy kept growing at the July to September pace for a full year, real output would rise about 4.3%.",
+      "related": [
+        "inflation",
+        "fed",
+        "nominal-vs-real"
+      ],
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "export-controls",
+      "term": "Export controls",
+      "short": "Government rules that limit which products or technologies can be sold to certain countries or companies.",
+      "long": "The U.S. uses export controls to keep sensitive technology, such as advanced AI chips and chipmaking equipment, away from rivals. For investors they are a policy risk: they can cut a company off from a large market overnight, or require licences that slow sales.",
+      "example": "If a chipmaker gets 15% of its revenue from China and new controls bar its top chips there, analysts would ask how much of that 15% is at risk and whether it can sell a permitted, less powerful chip instead.",
+      "related": [
+        "revenue",
+        "guidance",
+        "sector"
+      ],
+      "addedOn": "2026-12-21"
     }
   ]
 }
