@@ -105,6 +105,44 @@
         "initial-jobless-claims",
         "valuation"
       ]
+    },
+    {
+      "id": "ex-dividend-day-sector-losses",
+      "date": "2026-12-22",
+      "title": "Did five sectors really fall on Monday?",
+      "prompt": "Monday, Dec. 21 (end of day, price only): Staples (XLP) −2.11%, Real Estate (XLRE) −0.81%, Utilities (XLU) −0.30%, Materials (XLB) −0.22%, Discretionary (XLY) −0.11%, equal-weight S&P 500 (RSP) −0.12%. SPY rose 0.56%.",
+      "claim": "Five of 11 sectors fell and so did the average stock, so Monday's rally was only a few big companies while most of the market sold off.",
+      "why": [
+        {
+          "point": "The red numbers include dividends that had just been paid out.",
+          "explain": "These funds went ex-dividend Monday, so their prices dropped by roughly the payout. The cash went to holders, but a price-only return counts it as a loss."
+        },
+        {
+          "point": "Add the payouts back and four of the five turn positive.",
+          "explain": "Using Friday's closes: Real Estate paid $0.427 on $44.30 (about 0.96%), so −0.81% becomes about +0.15%. Utilities becomes about +0.5%, Materials about +0.6% and Discretionary about +0.1%. Only Staples really fell, by about 1.1% rather than 2.11%."
+        },
+        {
+          "point": "SPY was not affected, so the comparison was uneven.",
+          "explain": "SPY went ex-dividend on Friday, a trading day earlier. Comparing it with RSP on Monday sets a clean number against a reduced one. With its $0.81 payout added back, RSP rose about 0.26%."
+        },
+        {
+          "point": "Part of the claim still holds.",
+          "explain": "About +0.26% for RSP is less than half of SPY's +0.56%, so the biggest companies did lead. The rally was narrow, but the typical stock did not sell off."
+        }
+      ],
+      "betterChecks": [
+        "When several dividend-paying funds drop together in late March, June, September or December, check whether it was their ex-dividend date.",
+        "Compare funds on total return, which most fund company sites and chart tools offer, instead of price alone.",
+        "Count how many individual stocks rose and fell. That count is barely affected by fund payouts."
+      ],
+      "rule": "Before you explain a fund's drop, check whether it just paid a dividend.",
+      "terms": [
+        "ex-dividend",
+        "total-return",
+        "equal-weight",
+        "breadth",
+        "sector"
+      ]
     }
   ]
 }

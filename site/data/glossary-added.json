@@ -203,6 +203,31 @@
         "sector"
       ],
       "addedOn": "2026-12-21"
+    },
+    {
+      "id": "total-return",
+      "term": "Total return",
+      "short": "What an investment earned including both its price change and any dividends or interest paid.",
+      "long": "Price return counts only the change in price. Total return adds the cash paid out along the way, so it is the fairer way to compare investments. The gap is biggest on ex-dividend days and over long periods, especially for high-dividend sectors like staples and utilities.",
+      "example": "On Dec. 21, 2026, XLP's price fell 2.11%. It also paid $0.89 a share, about 1.0% of Friday's $89.14 close, so its total return was about -1.1%.",
+      "related": [
+        "ex-dividend",
+        "etf"
+      ],
+      "addedOn": "2026-12-22"
+    },
+    {
+      "id": "index-inclusion",
+      "term": "Index inclusion",
+      "short": "When a stock is added to an index, so funds that track the index have to buy it.",
+      "long": "Index funds must hold what their index holds, so an addition creates automatic buying. The change is announced in advance, and much of the buying is usually done around the close before it takes effect. That means a move on the first day as a member may have a different cause.",
+      "example": "GM and Anthropic both began trading as Nasdaq-100 members on Dec. 21, 2026. GM rose 7.4% and Anthropic fell 4.2%, so joining the index could not by itself explain either move.",
+      "related": [
+        "index",
+        "etf",
+        "market-cap"
+      ],
+      "addedOn": "2026-12-22"
     }
   ]
 }

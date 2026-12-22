@@ -1,68 +1,118 @@
 {
   "meta": {
     "mode": "live",
-    "kind": "week-ahead",
-    "generatedAt": "2026-12-21T12:44:09Z",
+    "kind": "daily",
+    "generatedAt": "2026-12-22T12:45:03Z",
     "generator": "claude-daily-task",
     "coversFrom": "2026-12-18T21:00:00Z",
-    "coversTo": "2026-12-25T21:00:00Z",
+    "coversTo": "2026-12-22T12:45:03Z",
     "status": "ok",
-    "message": "Monday week-ahead preview for the holiday-shortened week of Dec. 21 to 25. Market numbers are Friday, Dec. 18 closes from our data feed. The official broad dollar series is still as of Dec. 11 and WTI as of Dec. 15. The Conference Board's December consumer confidence date is listed differently by two calendars (Dec. 22 vs. Dec. 29), so it is left out until confirmed."
+    "message": "Recap of Monday, Dec. 21. Most sector funds and the equal-weight fund (RSP) went ex-dividend Monday, so their one-day returns here look worse than what holders earned. The official broad dollar series is as of Dec. 18 and WTI as of Dec. 15. The XLU, XLB and XLY payout amounts come from notice headlines only; those pages would not open. Premarket figures for Tuesday are early snapshots and will change."
   },
-  "headline": "Short week, packed Wednesday: PCE inflation, final Q3 GDP and jobless claims all land Dec. 23",
+  "headline": "Stocks rise a fourth day as the 10-year tops 5%, but chip stocks drop early Tuesday after the House passes export limits",
   "summary": [
-    "Going in: last week SPY rose 3.13% (price only) and the Nasdaq Composite 5.51%, but the [[equal-weight|equal-weight]] S&P 500 fund (RSP) rose only 1.48%, so big tech did most of the lifting (Tech, XLK, +7.82%). The 10-year [[treasury-yield|Treasury yield]] rose 10 [[basis-point|bp]] to 4.98% and the [[vix|VIX]] fell to 17.39, all as of Friday's Dec. 18 close. Over the weekend the Senate unanimously passed a bill tightening [[export-controls|export controls]] on advanced AI chips to China; it now goes to the House, which TechCrunch said could take it up Monday. Yahoo Finance reported Iran stepped up attacks in the Middle East and Houthi rebels targeted a Saudi port, which keeps oil in focus.",
-    "This week has only three and a half trading days: stocks close at 1 p.m. ET Thursday and markets are shut Friday for Christmas. Almost all the scheduled data comes at 8:30 a.m. ET Wednesday: the November [[pce|PCE price index]], the Fed's preferred inflation gauge, alongside the third estimate of third-quarter [[gdp|GDP]], durable goods orders and weekly [[initial-jobless-claims|jobless claims]], moved up a day for the holiday. New home sales follow at 10 a.m.",
-    "Why Wednesday matters: with the 10-year yield near 5% and the Fed having raised rates this month, the [[core-inflation|core]] PCE number is the one most likely to move bond yields. Plus500 cites a Bloomberg survey expecting core PCE up 0.2% for the month and 3.3% from a year earlier. A clearly hotter number would support the case for more hikes; a cooler one would ease it. GDP is a third look at July to September, so it is backward-looking unless it is revised a lot. Holiday weeks have thin trading, so treat big moves on light volume with some caution."
+    "U.S. stocks rose for a fourth straight session Monday. The S&P 500 gained 0.7% to 7,349.16, per the AP; in our data SPY rose 0.56%, the Nasdaq Composite 0.52% and the Dow 0.45%. Communication Services (XLC +1.09%) led, helped by Alphabet and Meta. Tech (XLK) managed only +0.19% because chip stocks were weak.",
+    "The bigger story came around the closing bell. The House voted 331-0 for the bill tightening [[export-controls|export controls]] on advanced AI chips and chipmaking tools, and it now goes to President Trump. Monday's closing prices mostly do not reflect that vote. Early Tuesday they started to: at 4:43 a.m. ET Reuters had Nvidia down 4.3%, AMD down 4.7% and Nasdaq-100 futures down 1%, while Dow futures were up 0.2%. China's commerce ministry said it would take countermeasures. These are thin [[premarket|premarket]] prices, not a verdict.",
+    "The 10-year [[treasury-yield|Treasury yield]] rose 4 [[basis-point|bp]] to 5.02% and the 2-year rose 5 bp to 4.86%, two days before Wednesday's [[pce|PCE]] inflation report. Gold, which pays no interest, fell (GLD −0.81%). The [[vix|VIX]] slipped to 17.00.",
+    "Read Monday's sector board with care. Consumer Staples (XLP) shows −2.11%, but it went [[ex-dividend|ex-dividend]] that day and $0.89 a share left the price. Add it back and the [[total-return|total return]] was about −1.1%: still the worst sector, but about half as bad as it looks. Real Estate, Utilities, Materials and Discretionary also show small losses that turn into small gains once their payouts are added back."
   ],
   "byAsset": [
     {
       "asset": "U.S. stocks",
-      "text": "Last week: SPY +3.13%, RSP +1.48%, Nasdaq +5.51%, Dow +1.19%, small caps (IWM) +1.35% (week to Dec. 18). This week: Wednesday's PCE and GDP data, the House vote on chip export limits (relevant to Nvidia and other chipmakers), and a 1 p.m. ET close Thursday. Yahoo Finance and TipRanks reported futures modestly higher early Monday, led by the Nasdaq-100."
+      "text": "Monday: SPY +0.56%, Nasdaq +0.52%, Dow +0.45%, small caps (IWM) +0.29%. The equal-weight S&P 500 fund (RSP) shows −0.12%, or about +0.26% after adding back its $0.81 dividend, still well behind SPY, so large companies led. The AP puts the S&P 500 up 7.4% for 2026 and within 6% of its record."
     },
     {
       "asset": "International",
-      "text": "No major central bank decision this week. TipRanks reported European and Asian markets higher Monday, with Japan's Nikkei 225 up 1.58% after the Bank of Japan's hike to 1.5% last week. Trading Economics lists China's loan prime rates (expected unchanged) and final Q3 GDP for the U.K."
+      "text": "Monday, per the AP: South Korea's Kospi +2.7%, Japan's Nikkei 225 +1.6%, Germany's DAX +1.3%. Tuesday the chip bill hit Asia: SquawkNews had the Kospi down 2.2% and the Nikkei down 0.69%. U.K. third-quarter growth was revised down to 0.6% from 0.7%, per XTB."
     },
     {
       "asset": "Bonds and yields",
-      "text": "10-year 4.98% and 2-year 4.81% as of Dec. 18; both rose last week (+10 bp and +7 bp). This week: core PCE Wednesday is the main test. Treasury also auctions a 20-year bond reopening Tuesday and a 5-year TIPS reopening Wednesday; weak demand at auctions can push yields up. Bond markets close early at 2 p.m. ET Thursday, per SIFMA."
+      "text": "10-year 5.02% (+4 bp), 2-year 4.86% (+5 bp), gap between them 0.16 points. Over the past week the 10-year is up 16 bp and the 2-year 14 bp. Kitco reported markets put the odds of a January Fed hike above 80%."
     },
     {
       "asset": "Currencies",
-      "text": "The latest official broad dollar reading is 125.16 (Dec. 11), up 0.46% that week. A hot PCE reading, which would raise the odds of more Fed hikes, would tend to support the dollar; a soft one the opposite."
+      "text": "The official broad dollar index was 125.88 on Dec. 18, up 0.58% on the week. For Monday, Babypips had the narrower DXY dollar index down 0.22% to 106.21 and the euro up 0.25% to $1.0699."
     },
     {
       "asset": "Commodities",
-      "text": "Gold (GLD) fell 2.0% last week to Dec. 18. The official WTI series last printed $77.73 on Dec. 15, so it misses last week's rally. Reports early Monday differed: Yahoo Finance said oil rose on Middle East attacks, while TipRanks had WTI roughly flat near $81.24 and Brent down 0.57% at $89.5. Watch shipping and supply news from the Gulf."
+      "text": "Gold (GLD) fell 0.81% Monday. The official WTI series is still at Dec. 15 ($77.73). More recent reports: the AP had Brent up 0.7% to $90.61 Monday, and TipRanks had it up again to $91.83 early Tuesday on worries about shipping through the Strait of Hormuz."
     },
     {
       "asset": "Volatility",
-      "text": "VIX 17.39 at the Dec. 18 close, down 5.86 points on the week and back below 20. Holiday weeks are often quiet, but light volume can exaggerate moves if Wednesday's data surprises."
+      "text": "VIX 17.00, down 0.39 points Monday and 7.61 points over the past week. It was set before the overnight drop in chip stocks; a Yahoo Finance snapshot early Tuesday showed 17.63."
     },
     {
       "asset": "Crypto",
-      "text": "No scheduled crypto-specific events this week that we could confirm. Last Friday's recap noted continued outflows from spot bitcoin ETFs."
+      "text": "Babypips had bitcoin down 2.47% to about $44,810 Monday. A small $12.6 million net inflow Friday ended a six-session run of outflows from U.S. spot bitcoin ETFs, per FinScans, though last week still saw about $902 million leave."
     }
   ],
   "takeaways": [
     {
       "id": "t1",
-      "title": "Senate passes tighter AI chip export limits; House next",
-      "confidence": "uncertain",
-      "reported": "The Senate unanimously passed a bill on Dec. 20 combining the AI Overwatch Act, the Chip Security Act and the Match Act. Per TechCrunch, it would block the most powerful AI chips from going to adversaries like China and Iran, block sales of chipmaking equipment to companies there, and require companies to track where their advanced chips are. The House could take it up Monday. TechCrunch tied it to a controversy around Nvidia CEO Jensen Huang.",
-      "marketDid": "No U.S. session yet since the vote. Last week to Dec. 18, Tech (XLK) rose 7.82%, the best sector. TipRanks reported Nvidia and Micron higher before Monday's open, without giving figures.",
-      "relationship": "Export limits cut off a market, which would usually hurt chipmakers that sell to China. Early premarket gains suggest investors had expected the bill or see it as manageable, but premarket trading is thin and reflects many stories at once.",
-      "uncertain": "The House has not voted, the final text could change, and we could not read the bill's details or any Nvidia statement. We cannot tell how much of Nvidia's China sales would be affected.",
+      "title": "The chip export bill passes 331-0, and the early calm did not last",
+      "confidence": "well-supported",
+      "reported": "The House passed the Export Controls Modernization Act 331-0 Monday after unanimous Senate passage Sunday. The AP says it bans sales of Nvidia's Blackwell chips to China and requires ways to verify where exported chips end up. StockAnalysis, citing the bill text, says licenses for key chipmaking tools to China would normally be denied, with some exemptions. It also cites Nvidia's 10-Q: $11.05 billion, or 9.5% of last quarter's revenue, came from customers based in China and Hong Kong. Yahoo Finance says Trump has not commented directly but is expected to sign.",
+      "marketDid": "Monday, Dec. 21: Tech (XLK) +0.19%, against SPY +0.56%. Nvidia rose 0.2% and AMD fell 1.5% (AP), while toolmakers KLA, Applied Materials and Lam Research each fell more than 3% (StockAnalysis). Tuesday premarket, 4:43 a.m. ET: Nvidia −4.3%, AMD −4.7%, a semiconductor ETF −3.9% (Reuters).",
+      "relationship": "The timing fits. The vote was scheduled for 4 p.m. ET, the closing bell, and chip stocks in Asia, Europe and U.S. premarket trading all fell afterward. This also corrects yesterday's briefing, which read early premarket gains as a sign that investors saw the bill as expected or manageable. Tuesday's drop suggests it was not fully priced in.",
+      "uncertain": "Premarket trading is thin. Some of the drop may be profit-taking: XLK is up 10.05% over the past week. The 9.5% figure shows customers' location, not how much revenue the bill would remove. We did not read the bill text or the 10-Q ourselves.",
       "counterpoints": [
-        "Unanimous Senate passage suggests the policy was widely expected, so some of it may already be in prices.",
-        "Tighter rules on chipmaking equipment could also hit equipment makers, not just chip designers."
+        "Nvidia has already paused shipments of several AI chips to China, per StockAnalysis, so part of the lost business may already be in its numbers.",
+        "Dow futures, Apple and Microsoft were higher in the same early trading, so this looked like a chip story, not a market-wide one."
       ],
-      "wouldChange": "The House vote and final text, and any company statement on how much revenue is at risk.",
-      "whyMatters": "Policy risk is a real driver for single stocks. An advisor should check whether a client's tech exposure is concentrated in a few chipmakers that sell heavily to China.",
+      "wouldChange": "Tuesday's regular-session close, the president's decision, the form any Chinese countermeasures take, and company statements on revenue at risk.",
+      "whyMatters": "A vote can look like a formality and still move prices. If a client holds a tech fund, check how much of it is chipmakers before saying how exposed they are.",
       "sources": [
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s1",
+        "s8"
+      ],
+      "learn": "catalysts"
+    },
+    {
+      "id": "t2",
+      "title": "Yields topped 5% even though the day's economic data was soft",
+      "confidence": "uncertain",
+      "reported": "The Chicago Fed National Activity Index fell to −0.15 in November from 0.00, below the 0.2 forecast listed by Babypips. Below zero means growth under its long-run trend. Kitco reported the odds of a January rate hike above 80%. The AP said many Fed officials expect at least two hikes next year.",
+      "marketDid": "Monday, Dec. 21: 10-year yield +4 bp to 5.02%, 2-year +5 bp to 4.86%. Over the past week: +16 bp and +14 bp. Gold (GLD) −0.81%.",
+      "relationship": "Weak growth data usually pulls yields down, so the data does not explain the rise. Babypips noted yields kept climbing after the release and pointed to expected Fed hikes and positioning before Wednesday's PCE report. The 2-year, which follows Fed expectations most closely, rose slightly more than the 10-year, which fits that.",
+      "uncertain": "No single event clearly caused the move, and a 1 bp difference between the two yields is small. Higher oil prices may also have played a part.",
+      "counterpoints": [
+        "The Chicago Fed index is assembled mostly from data already published, so it rarely moves markets.",
+        "Holiday-week trading is light, which can exaggerate small moves."
+      ],
+      "wouldChange": "Tuesday's 20-year Treasury auction and Wednesday's core PCE reading.",
+      "whyMatters": "A 10-year near 5% affects mortgage rates, bond fund prices and how appealing dividend stocks look next to Treasuries. Those are regular client questions.",
+      "sources": [
+        "s9",
         "s10",
-        "s12"
+        "s1",
+        "s11",
+        "s17"
+      ],
+      "learn": "yields"
+    },
+    {
+      "id": "t3",
+      "title": "GM jumped and Anthropic fell on the same day both joined the Nasdaq-100",
+      "confidence": "uncertain",
+      "reported": "Both companies traded as Nasdaq-100 members for the first time Monday. Benzinga also cited a Goldman Sachs forecast that global auto profits will rise 20% in 2027, and a bill passed by Congress that would keep China-linked vehicles out of the U.S. (Anthropic makes Claude, which writes this briefing; we report the move only as others did.)",
+      "marketDid": "Monday, Dec. 21, per the AP: GM +7.4%, the best performer in the S&P 500; Anthropic −4.2%. Consumer Discretionary (XLY), which includes GM, showed −0.11%, or about +0.12% with its dividend added back.",
+      "relationship": "Joining an index makes index funds buy the stock, which is often given as the reason for a jump. But both stocks joined and moved in opposite directions, so joining alone cannot explain either move. GM had industry news of its own, and Anthropic had risen 12.8% on Friday, before it joined.",
+      "uncertain": "We cannot split GM's gain between the Goldman forecast, the vehicle bill and index buying. Funds often buy before the change takes effect, so much of that demand may have come on Friday.",
+      "counterpoints": [
+        "Ford also rose strongly, per Reuters, and it did not join the index Monday. That points to auto news rather than index buying."
+      ],
+      "wouldChange": "Whether GM holds its gain once index-related trading is over.",
+      "whyMatters": "When a headline gives one reason for a stock move, look for a similar stock without that reason. It is a quick test of the story.",
+      "sources": [
+        "s1",
+        "s12",
+        "s13",
+        "s14"
       ],
       "learn": "catalysts"
     }
@@ -70,235 +120,253 @@
   "sectorNews": {
     "tech": [
       {
-        "text": "Senate-passed AI chip export bill heads to the House, possibly Monday. Affects Nvidia and other advanced chipmakers and chip-equipment suppliers.",
+        "text": "The chip export bill passed the House 331-0 and awaits the president. In early Tuesday trading Nvidia was down 4.3%, AMD 4.7% and Broadcom 3.5%, while Microsoft and Apple were each up 0.7%, per Reuters.",
         "sources": [
-          "s10",
-          "s12"
+          "s3",
+          "s5"
+        ]
+      }
+    ],
+    "comm": [
+      {
+        "text": "Alphabet and Meta lifted the sector (XLC +1.09%). Unusual Whales tied Alphabet's rise to a favorable independent test of its new Gemini model.",
+        "sources": [
+          "s13",
+          "s15"
+        ]
+      }
+    ],
+    "staples": [
+      {
+        "text": "XLP −2.11%, or about −1.1% with its $0.89 dividend added back. Target fell 4.6% and Clorox 4.3%. Benzinga cited profit-taking and a Dec. 10 Goldman Sachs downgrade for Target, not new company news.",
+        "sources": [
+          "s15",
+          "s16",
+          "s18"
+        ]
+      }
+    ],
+    "discr": [
+      {
+        "text": "GM rose 7.4% on an upbeat Goldman Sachs auto forecast and its first day in the Nasdaq-100. KB Home reports after Tuesday's close.",
+        "sources": [
+          "s1",
+          "s12",
+          "s19"
+        ]
+      }
+    ],
+    "util": [
+      {
+        "text": "Vistra rose 6.5% after saying it is studying adding nuclear power at a Pennsylvania plant whose electricity could go to Amazon, per the AP.",
+        "sources": [
+          "s1"
         ]
       }
     ],
     "energy": [
       {
-        "text": "Yahoo Finance reported Iran stepped up attacks in the Middle East and Houthi rebels targeted a Saudi port over the weekend. Early-Monday oil price reports were mixed.",
+        "text": "XLE rose 0.83% as Brent gained 0.7% to $90.61. Babypips cited attacks on shipping near Iraq and the Strait of Hormuz and on a Saudi Red Sea port.",
         "sources": [
-          "s11",
-          "s12"
-        ]
-      }
-    ],
-    "re": [
-      {
-        "text": "November new home sales Wednesday at 10 a.m. ET. Trading Economics says forecasts call for a drop of almost 6% after October's 14.2% jump. Mortgage rates track the 10-year yield, now near 5%.",
-        "sources": [
-          "s2",
+          "s1",
           "s9"
-        ]
-      }
-    ],
-    "mat": [
-      {
-        "text": "Worthington Steel reports Dec. 23 (time not confirmed). Finnhub consensus is about $1.02 per share.",
-        "sources": [
-          "s14"
         ]
       }
     ]
   },
   "watchNext": [
     {
-      "when": "2026-12-21T13:30:00Z",
-      "event": "Chicago Fed National Activity Index, November",
-      "why": "A broad gauge built from 85 indicators; zero means growth at its long-run trend, below zero means slower. Useful context before Wednesday's GDP and PCE data.",
-      "source": "s6"
-    },
-    {
-      "when": "2026-12-21",
-      "event": "House may take up the Senate-passed AI chip export bill",
-      "why": "Timing is not confirmed. Passage would make the export limits law once signed; watch chipmakers and chip-equipment stocks.",
-      "source": "s10"
-    },
-    {
       "when": "2026-12-22",
-      "event": "Treasury auctions a 20-year bond reopening (time not confirmed)",
-      "why": "Long-term auctions test demand for U.S. debt. Weak demand can push long yields up, which matters with the 10-year near 5%.",
-      "source": "s5"
+      "event": "Paychex earnings (before the open; call at 9:30 a.m. ET)",
+      "why": "Paychex runs payroll for many small businesses, so its comments are a read on small-company hiring. XTB lists forecasts of about $1.28 to $1.29 per share.",
+      "source": "s20"
+    },
+    {
+      "when": "2026-12-22T15:00:00Z",
+      "event": "Consumer confidence, December (Conference Board)",
+      "why": "November was 103.3. Forecasts vary by source, from 101.5 (Yahoo Finance) to 103.7 (Babypips), so a reading in that range is no real surprise. This settles yesterday's open question: the Conference Board confirms Dec. 22.",
+      "source": "s21"
+    },
+    {
+      "when": "2026-12-22T18:00:00Z",
+      "event": "Treasury auctions $13 billion of 20-year bonds (bidding closes)",
+      "why": "A test of demand for long-term debt with yields near 5%. Weak demand can push long yields higher.",
+      "source": "s22"
+    },
+    {
+      "when": "2026-12-22T22:00:00Z",
+      "event": "KB Home earnings call (results after the close)",
+      "why": "Shows how a homebuilder is coping with high mortgage rates. Watch new orders and discounts to buyers as well as profit.",
+      "source": "s19"
     },
     {
       "when": "2026-12-23T13:30:00Z",
       "event": "November PCE price index, personal income and spending (BEA)",
-      "why": "The Fed's preferred inflation measure. Plus500 cites a Bloomberg survey for core PCE +0.2% on the month and 3.3% year over year, and headline 3.7% year over year, down from 3.8%. A core reading of 0.3% or more would be a hot surprise that could lift yields; 0.1% would be soft. Trading Economics expects income and spending each up 0.3%.",
-      "source": "s1"
+      "why": "The week's main event. October core PCE was +0.3% on the month and 3.3% from a year earlier. Forecasts for November are +0.2% on the month and 3.2% to 3.3% on the year. A monthly 0.3% or more would be a hot surprise and could lift yields; 0.1% would be soft.",
+      "source": "s23"
     },
     {
       "when": "2026-12-23T13:30:00Z",
-      "event": "Q3 GDP, third estimate, with corporate profits (BEA)",
-      "why": "Trading Economics expects it to confirm the 4.3% annualized growth of the second estimate. It describes July to September, so only a big revision would change the picture. The corporate profits figure is new information.",
-      "source": "s1"
+      "event": "Q3 GDP, third estimate (BEA)",
+      "why": "The second estimate was 4.3% annualized. It covers July to September, so only a large revision would be news.",
+      "source": "s23"
     },
     {
       "when": "2026-12-23T13:30:00Z",
-      "event": "Durable goods orders, November advance report (Census)",
-      "why": "Orders for long-lasting goods hint at business investment. Trading Economics expects a 0.5% drop; aircraft orders often swing the headline, so the ex-transportation figure is the better read.",
-      "source": "s2"
+      "event": "Durable goods orders, November (Census)",
+      "why": "A read on business investment. Aircraft orders swing the total, so look at the figure excluding transportation.",
+      "source": "s24"
     },
     {
       "when": "2026-12-23T13:30:00Z",
-      "event": "Weekly initial jobless claims (moved up from Thursday for the holiday)",
-      "why": "Claims were 181,000 in the week ending Dec. 12, very low. Holiday weeks are hard to seasonally adjust, so one week's number can mislead.",
-      "source": "s7"
+      "event": "Weekly jobless claims (moved up for the holiday)",
+      "why": "Last reading was 181,000, very low. Some calendars still list Thursday; FinanceCalendar has Wednesday. Claims are hard to adjust for the season around holidays.",
+      "source": "s25"
     },
     {
       "when": "2026-12-23T15:00:00Z",
       "event": "New home sales, November (Census)",
-      "why": "Trading Economics says forecasts call for a drop of almost 6% after October's 14.2% jump. Monthly home sales have wide margins of error, as with last week's housing starts.",
-      "source": "s2"
-    },
-    {
-      "when": "2026-12-23",
-      "event": "Worthington Steel earnings (time not confirmed)",
-      "why": "Finnhub consensus is about $1.02 per share. Steel demand is a read on manufacturing and construction.",
-      "source": "s14"
-    },
-    {
-      "when": "2026-12-23",
-      "event": "Treasury auctions 2-year floating-rate note and 5-year TIPS reopenings (time not confirmed)",
-      "why": "TIPS demand gives a read on how much inflation protection investors want, which is relevant on the same day as PCE.",
-      "source": "s5"
+      "why": "Another look at housing with the 10-year near 5%. Monthly figures have a wide margin of error.",
+      "source": "s24"
     },
     {
       "when": "2026-12-24T18:00:00Z",
-      "event": "U.S. stock markets close early at 1:00 p.m. ET (Christmas Eve)",
-      "why": "Thin volume can make moves look bigger than they are.",
-      "source": "s3"
-    },
-    {
-      "when": "2026-12-24T19:00:00Z",
-      "event": "U.S. bond markets close early at 2:00 p.m. ET (SIFMA recommendation)",
-      "why": "Bond trading also winds down early, so Treasury yields will reflect a short session.",
-      "source": "s4"
-    },
-    {
-      "when": "2026-12-25",
-      "event": "U.S. stock and bond markets closed for Christmas",
-      "why": "Saturday's briefing will recap Thursday's short session and the week.",
-      "source": "s3"
+      "event": "U.S. stock markets close early at 1:00 p.m. ET",
+      "why": "Light trading can make moves look bigger than they are. Markets are closed Friday for Christmas.",
+      "source": "s26"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "Release Schedule (full)",
-      "publisher": "U.S. Bureau of Economic Analysis",
-      "type": "primary",
-      "url": "https://www.bea.gov/index.php/news/schedule/full",
+      "title": "US stocks tick higher as Wall Street heads for a 4th straight gain",
+      "publisher": "Associated Press via NY1",
+      "type": "reporting",
+      "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/21/wall-street-rises-toward-a-4th-straight-gain",
       "publishedAt": null
     },
     {
       "id": "s2",
-      "title": "Economic Indicator Calendar 2026",
-      "publisher": "U.S. Census Bureau",
-      "type": "primary",
-      "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "title": "How major US stock indexes fared Monday 12/21/2026",
+      "publisher": "Associated Press via WRAL",
+      "type": "reporting",
+      "url": "https://www.wral.com/news/ap/716b4-how-major-us-stock-indexes-fared-monday-12-21-2026/",
       "publishedAt": null
     },
     {
       "id": "s3",
-      "title": "NYSE Group announces 2026, 2027 and 2028 holiday and early closings calendar",
-      "publisher": "Intercontinental Exchange (NYSE)",
-      "type": "primary",
-      "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/",
+      "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+      "publisher": "Associated Press via WSLS",
+      "type": "reporting",
+      "url": "https://www.wsls.com/business/2026/12/21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/",
       "publishedAt": null
     },
     {
       "id": "s4",
-      "title": "SIFMA fixed income market close recommendations for the Christmas Day and U.K. Boxing Day holidays 2026",
-      "publisher": "SIFMA",
-      "type": "primary",
-      "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-the-christmas-day-and-u-k-boxing-day-holidays-2026",
+      "title": "House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk",
+      "publisher": "Yahoo Finance",
+      "type": "reporting",
+      "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html",
       "publishedAt": null
     },
     {
       "id": "s5",
-      "title": "Tentative auction schedule, Q4 2026",
-      "publisher": "U.S. Department of the Treasury",
-      "type": "primary",
-      "url": "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ42026.pdf",
+      "title": "S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters",
+      "publisher": "Reuters via WKZO",
+      "type": "reporting",
+      "url": "https://wkzo.com/2026/12/22/sp-500-nasdaq-futures-slip-as-chip-export-control-bill-rekindles-ai-jitters/",
       "publishedAt": null
     },
     {
       "id": "s6",
-      "title": "Chicago Fed data release calendar",
-      "publisher": "Federal Reserve Bank of Chicago",
-      "type": "primary",
-      "url": "https://www.chicagofed.org/Home/research/data/data-release-calendar",
-      "publishedAt": null
+      "title": "Nvidia falls 4.7% premarket and AMD drops 4.8% as House sends chip export curbs to Trump",
+      "publisher": "StockAnalysis",
+      "type": "reporting",
+      "url": "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/",
+      "publishedAt": "2026-12-22T10:45:00Z"
     },
     {
       "id": "s7",
-      "title": "US initial jobless claims, Dec. 23, 2026",
-      "publisher": "FinanceCalendar (citing U.S. Department of Labor)",
+      "title": "Nvidia and ASML stock slip as Congress passes AI chip export controls",
+      "publisher": "Quartz",
       "type": "reporting",
-      "url": "https://www.financecalendar.com/event/us-initial-jobless-claims-december-24-2026/",
+      "url": "https://qz.com/nvidia-asml-stock-congress-chip-export-controls-122226",
       "publishedAt": null
     },
     {
       "id": "s8",
-      "title": "21 Dec Week Ahead: PCE Inflation, US GDP & a Near-5% Treasury Yield",
-      "publisher": "Plus500",
-      "type": "commentary",
-      "url": "https://us.plus500.com/en/newsandmarketinsights/21-dec-week-ahead-pce-inflation-gdp-yields",
+      "title": "Stock Market Today, Dec. 22: Futures Waver as House Advances Bill to Curb China's AI Chip Access",
+      "publisher": "TipRanks",
+      "type": "reporting",
+      "url": "https://www.tipranks.com/news/stock-market-today-dec-22-futures-waver-as-house-advances-bill-to-curb-chinas-ai-chip-access",
       "publishedAt": null
     },
     {
       "id": "s9",
-      "title": "Week Ahead - Dec 21st",
-      "publisher": "Trading Economics",
+      "title": "Financial & Forex Market Recap: Dec. 21, 2026",
+      "publisher": "Babypips",
       "type": "commentary",
-      "url": "https://tradingeconomics.com/articles/12182026183700.htm",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21",
       "publishedAt": null
     },
     {
       "id": "s10",
-      "title": "US Senate passes new chip export controls",
-      "publisher": "TechCrunch",
+      "title": "Gold falls toward $3,600, silver loses nearly 2% as Treasury yields breach 5%, Wall Street extends rally",
+      "publisher": "Kitco",
       "type": "reporting",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "publishedAt": "2026-12-20T21:05:00Z"
+      "url": "https://www.kitco.com/news/article/2026-12-21/gold-falls-toward-3600-silver-loses-nearly-2-treasury-yields-breach-5-wall",
+      "publishedAt": "2026-12-21T22:12:00Z"
     },
     {
       "id": "s11",
-      "title": "Stock market today: Dow, S&P 500, Nasdaq edge higher to kick off shortened Christmas trading week",
-      "publisher": "Yahoo Finance",
+      "title": "Chicago Fed national activity index falls from 0.00 to -0.15 in November, back below zero",
+      "publisher": "StockAnalysis",
       "type": "reporting",
-      "url": "https://finance.yahoo.com/markets/article/stock-market-today-dow-sp-500-nasdaq-edge-higher-to-kick-off-shortened-christmas-trading-week-090000428.html",
-      "publishedAt": "2026-12-21T09:00:00Z"
-    },
-    {
-      "id": "s12",
-      "title": "Stock Market Today, Dec. 21: Holiday-Shortened Week Kicks Off With PCE Data Ahead",
-      "publisher": "TipRanks",
-      "type": "reporting",
-      "url": "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead",
+      "url": "https://stockanalysis.com/news/chicago-fed-national-activity-index-november-2026/",
       "publishedAt": null
     },
     {
+      "id": "s12",
+      "title": "GM Stock Jumps On Goldman's Auto Profit Call And Nasdaq-100 Debut",
+      "publisher": "Benzinga",
+      "type": "reporting",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64357589/gm-stock-jumps-on-goldmans-auto-profit-call-and-nasdaq-100-debut-whats-going-on",
+      "publishedAt": "2026-12-21T20:00:00Z"
+    },
+    {
       "id": "s13",
-      "title": "Unemployment Insurance Weekly Claims, week ending Dec. 12, 2026",
-      "publisher": "U.S. Department of Labor",
-      "type": "primary",
-      "url": "https://www.dol.gov/ui/data.pdf?os=vbkandrefapp",
-      "publishedAt": "2026-12-17T13:30:00Z"
+      "title": "Wall St posts fourth day of gains as Alphabet, Meta climb",
+      "publisher": "Reuters via MarketScreener",
+      "type": "reporting",
+      "url": "https://www.marketscreener.com/news/wall-st-eyes-fourth-day-of-gains-as-alphabet-meta-climb-ce7850d3da8ef423",
+      "publishedAt": null
     },
     {
       "id": "s14",
-      "title": "Earnings calendar and consensus estimates",
-      "publisher": "Finnhub",
-      "type": "data",
-      "url": "https://finnhub.io/",
+      "title": "Bitcoin Slips to $45,936 as US Spot ETF Outflows Hit $902 Million",
+      "publisher": "FinScans (citing Cointelegraph)",
+      "type": "reporting",
+      "url": "https://finscans.com/news/2026/12/21/bitcoin-slips-to-45936-as-us-spot-etf-outflows-hit-902",
       "publishedAt": null
     },
     {
       "id": "s15",
+      "title": "SPY rises 0.6% as communication services lead and consumer staples slide",
+      "publisher": "Unusual Whales",
+      "type": "reporting",
+      "url": "https://unusualwhales.com/news/stock-market-close-spy-rises-communication-services-lead-staples-slide-2026-12-21",
+      "publishedAt": null
+    },
+    {
+      "id": "s16",
+      "title": "Why Is Target Stock Falling Monday?",
+      "publisher": "Benzinga",
+      "type": "reporting",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64354481/why-is-target-stock-falling-monday",
+      "publishedAt": null
+    },
+    {
+      "id": "s17",
       "title": "Daily Treasury par yield curve rates",
       "publisher": "U.S. Department of the Treasury",
       "type": "data",
@@ -306,17 +374,145 @@
       "publishedAt": null
     },
     {
-      "id": "s16",
-      "title": "VIX daily history",
-      "publisher": "Cboe",
+      "id": "s18",
+      "title": "XLP dividend information",
+      "publisher": "Market Chameleon",
       "type": "data",
-      "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
+      "url": "https://marketchameleon.com/Overview/XLP/Dividends/",
+      "publishedAt": null
+    },
+    {
+      "id": "s19",
+      "title": "KB Home to release 2026 fourth quarter and full year earnings on December 22, 2026",
+      "publisher": "KB Home",
+      "type": "primary",
+      "url": "https://s21.q4cdn.com/462588783/files/doc_news/KB-HOME-TO-RELEASE-2026-FOURTH-QUARTER-AND-FULL-YEAR-EARNINGS-ON-DECEMBER-22-2026-2026.pdf",
+      "publishedAt": null
+    },
+    {
+      "id": "s20",
+      "title": "Paychex schedules second quarter fiscal 2027 earnings conference call",
+      "publisher": "Paychex via StockTitan",
+      "type": "primary",
+      "url": "https://www.stocktitan.net/news/PAYX/paychex-schedules-second-quarter-fiscal-2027-earnings-conference-aukw90spj0ia.html",
+      "publishedAt": null
+    },
+    {
+      "id": "s21",
+      "title": "US Consumer Confidence",
+      "publisher": "The Conference Board",
+      "type": "primary",
+      "url": "https://conference-board.org/topics/consumer-confidence/",
+      "publishedAt": null
+    },
+    {
+      "id": "s22",
+      "title": "Treasury auction schedule",
+      "publisher": "SavingsBondCheck (Treasury data)",
+      "type": "data",
+      "url": "https://savingsbondcheck.com/treasury-auction-schedule/",
+      "publishedAt": null
+    },
+    {
+      "id": "s23",
+      "title": "US PCE and GDP preview, 23 December 2026: bank forecasts",
+      "publisher": "Admiral Markets",
+      "type": "commentary",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/us-pce-and-gdp-preview-23-december-2026",
+      "publishedAt": null
+    },
+    {
+      "id": "s24",
+      "title": "Economic Indicator Calendar 2026",
+      "publisher": "U.S. Census Bureau",
+      "type": "primary",
+      "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "publishedAt": null
+    },
+    {
+      "id": "s25",
+      "title": "US Initial Jobless Claims: next release",
+      "publisher": "FinanceCalendar",
+      "type": "reporting",
+      "url": "https://www.financecalendar.com/weekly-jobless-claims/",
+      "publishedAt": null
+    },
+    {
+      "id": "s26",
+      "title": "NYSE Group holiday and early closings calendar 2026 to 2028",
+      "publisher": "Intercontinental Exchange (NYSE)",
+      "type": "primary",
+      "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/",
+      "publishedAt": null
+    },
+    {
+      "id": "s27",
+      "title": "RSP dividend history",
+      "publisher": "Slickcharts",
+      "type": "data",
+      "url": "https://www.slickcharts.com/symbol/RSP/dividend",
+      "publishedAt": null
+    },
+    {
+      "id": "s28",
+      "title": "XLRE dividend history",
+      "publisher": "DividendStacker",
+      "type": "data",
+      "url": "https://dividendstacker.com/etfs/xlre",
+      "publishedAt": null
+    },
+    {
+      "id": "s29",
+      "title": "Utilities Select Sector SPDR Fund To Go Ex-Dividend On December 21st, 2026 With 0.35003 USD Dividend Per Share (matching notices for XLB and XLY)",
+      "publisher": "Moomoo",
+      "type": "data",
+      "url": "https://www.moomoo.com/news/post/1008091532/utilities-select-sector-spdr-fund-to-go-ex-dividend-on",
+      "publishedAt": null
+    },
+    {
+      "id": "s30",
+      "title": "Sector fund historical closing prices (Dec. 18 closes)",
+      "publisher": "Quiver Quantitative",
+      "type": "data",
+      "url": "https://www.quiverquant.com/stock/XLP/historical-prices/",
+      "publishedAt": null
+    },
+    {
+      "id": "s31",
+      "title": "US November PCE report due Wednesday as core inflation forecasts diverge",
+      "publisher": "FXBrokerTrust",
+      "type": "commentary",
+      "url": "https://www.fxbrokertrust.com/insights/us-november-pce-report-due-wednesday-as-core-inflation-forecasts-diverge",
+      "publishedAt": null
+    },
+    {
+      "id": "s32",
+      "title": "Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses",
+      "publisher": "Yahoo Finance",
+      "type": "reporting",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
+      "publishedAt": null
+    },
+    {
+      "id": "s33",
+      "title": "Economic calendar: UK GDP revised down, US consumer confidence data",
+      "publisher": "XTB",
+      "type": "commentary",
+      "url": "https://www.xtb.com/cy/market-analysis/news-and-research/economic-calendar-uk-gdp-revised-down-us-consumer-confidence-data-22-12-2026",
+      "publishedAt": null
+    },
+    {
+      "id": "s34",
+      "title": "December 22, 2026 Market LiveCast Brief",
+      "publisher": "SquawkNews",
+      "type": "reporting",
+      "url": "https://squawknews.com/brief/livecast/2026-12-22",
       "publishedAt": null
     }
   ],
   "teach": [
-    "yields",
     "catalysts",
-    "vix"
+    "yields",
+    "rotation"
   ]
 }
