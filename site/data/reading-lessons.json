@@ -143,6 +143,44 @@
         "breadth",
         "sector"
       ]
+    },
+    {
+      "id": "confidence-drop-vs-spending",
+      "date": "2026-12-23",
+      "title": "Confidence sank 10 points. Are consumers about to stop spending?",
+      "prompt": "Tuesday, Dec. 22: the Conference Board's confidence index fell to 92.2 from 102.4. The same day (end of day), Consumer Discretionary (XLY) rose 0.46%, Staples (XLP) rose 0.80% and SPY fell 0.38%. Over the past week SPY is up 5.83%.",
+      "claim": "People are far more worried than last month, so they will cut back, and consumer stocks should fall.",
+      "why": [
+        {
+          "point": "Feelings and spending are different things.",
+          "explain": "The index asks people how they see jobs, business and income. It does not count purchases. People can say they are worried and keep buying, especially while they have jobs and steady pay. In this same survey, expected household income did not change."
+        },
+        {
+          "point": "The survey was already old when it came out.",
+          "explain": "Answers were collected Dec. 1 to 16. SPY's 5.83% gain over the past week came mostly after that, so the mood it captured may already have shifted."
+        },
+        {
+          "point": "The market may already have known.",
+          "explain": "Stock prices react to surprises about the future, not to old news. The Conference Board's economist listed stock losses and higher rates among the probable causes of the drop, and investors had already lived through both."
+        },
+        {
+          "point": "Part of the worry is worth keeping.",
+          "explain": "The drop was far bigger than forecast, and Staples did beat Discretionary, a small sign of caution. KB Home's 24% fall in orders is real behavior, not mood. The survey is a reason to look closer, not a conclusion."
+        }
+      ],
+      "betterChecks": [
+        "Compare it with data on actual purchases: personal spending in today's 8:30 a.m. BEA report covers November, and December retail sales come next.",
+        "Watch weekly jobless claims. Spending usually holds up while layoffs stay low, and the last reading was 181,000.",
+        "Track XLY divided by XLP over a month or more, not one day, to see whether investors are really moving from wants to needs."
+      ],
+      "rule": "A confidence survey tells you how people felt a few weeks ago; wait for spending data before deciding what they did.",
+      "terms": [
+        "consumer-confidence",
+        "pce",
+        "initial-jobless-claims",
+        "sector",
+        "defensive"
+      ]
     }
   ]
 }

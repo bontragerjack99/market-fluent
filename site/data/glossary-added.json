@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-21T12:44:09Z",
+    "generatedAt": "2026-12-23T12:44:18Z",
     "generator": "claude-daily-task"
   },
   "terms": [
@@ -228,6 +228,31 @@
         "market-cap"
       ],
       "addedOn": "2026-12-22"
+    },
+    {
+      "id": "consumer-confidence",
+      "term": "Consumer confidence",
+      "short": "A monthly survey score of how people feel about jobs, business conditions and their income.",
+      "long": "The Conference Board's version is set so that 1985 equals 100. It measures mood, not spending, and the answers are collected weeks before the report comes out. A big change can be an early clue about spending, but it needs checking against actual sales and spending data.",
+      "example": "The December 2026 index fell to 92.2 from 102.4. The survey ran Dec. 1 to 16, so it missed most of the stock rally that followed.",
+      "related": [
+        "pce",
+        "retail-control-group",
+        "consensus"
+      ],
+      "addedOn": "2026-12-23"
+    },
+    {
+      "id": "credit-rating",
+      "term": "Credit rating",
+      "short": "A rating agency's opinion of how likely a borrower is to repay its debt.",
+      "long": "Agencies such as S&P Global Ratings, Moody's and Fitch grade companies and governments. On S&P's scale AAA is the highest, and BBB- is the lowest that counts as investment grade. A lower rating usually means paying more to borrow, but it is not a view on whether the stock is a good buy.",
+      "example": "On Dec. 22, 2026, S&P Global Ratings cut Nvidia from AA to AA-, one notch. That is still well inside investment grade.",
+      "related": [
+        "credit-spread",
+        "spread"
+      ],
+      "addedOn": "2026-12-23"
     }
   ]
 }

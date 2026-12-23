@@ -1,44 +1,44 @@
 {
   "meta": {
     "mode": "live",
-    "generatedAt": "2026-12-22T12:45:03Z",
+    "generatedAt": "2026-12-23T12:44:18Z",
     "generator": "claude-daily-task",
     "status": "ok"
   },
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "questions": [
     {
-      "q": "XLP's price fell 2.11% Monday, the day it went ex-dividend with a payout worth about 1.0% of its price. Roughly what did holders earn that day?",
+      "q": "On Tuesday SPY fell 0.38%, the equal-weight fund RSP fell 0.13%, and nine of 11 sectors rose. What best describes the day?",
       "choices": [
-        "About −3.1%, because the dividend is an extra cost",
-        "About −1.1%, because the dividend is added back",
-        "−2.11%, because dividends do not count"
+        "A broad sell-off across the market",
+        "A narrow decline driven by a few very large companies",
+        "A data error, because an index cannot fall when most sectors rise"
       ],
       "answer": 1,
-      "why": "Total return is price change plus income: −2.11% + 1.0% is about −1.1%. The dividend left the share price but went to the holders.",
-      "term": "total-return"
+      "why": "The S&P 500 is weighted by company size, so big drops in giants like Nvidia can pull it down even when most sectors gain. Checking breadth shows how widely a move is shared.",
+      "term": "breadth"
     },
     {
-      "q": "GM and Anthropic both joined the Nasdaq-100 on Monday. GM rose 7.4% and Anthropic fell 4.2%. What is the best conclusion?",
+      "q": "Consumer confidence dropped 10.2 points in December. What does that directly tell you?",
       "choices": [
-        "Joining the index caused GM's gain",
-        "Index funds sold Anthropic and bought GM",
-        "Joining the index alone cannot explain either move, so look for company or industry news"
+        "Consumer spending fell in December",
+        "Stocks will fall in January",
+        "People surveyed felt worse about jobs and business conditions"
       ],
       "answer": 2,
-      "why": "The same event went with opposite results, so something else mattered. GM had an upbeat auto forecast, and Ford, which did not join, also rose strongly.",
-      "term": "index-inclusion"
+      "why": "It is a survey of how people feel. Spending is measured separately, in reports such as retail sales and the BEA's personal spending figures, and the two can disagree.",
+      "term": "consumer-confidence"
     },
     {
-      "q": "About 9.5% of Nvidia's latest quarterly revenue came from customers based in China and Hong Kong. What does that tell you about the new export bill?",
+      "q": "S&P Global Ratings cut Nvidia from AA to AA- but said its finances remain strong. What does the rating measure?",
       "choices": [
-        "It gives a sense of the exposure, but not how much revenue would actually be lost",
-        "Nvidia will lose exactly 9.5% of its revenue",
-        "The bill cannot matter, because 9.5% is less than half"
+        "How likely Nvidia is to repay its debts",
+        "Whether Nvidia's stock is a good buy",
+        "Nvidia's weight in the S&P 500"
       ],
       "answer": 0,
-      "why": "Some of those sales may still be allowed, some may already have stopped, and some demand could move elsewhere. A revenue share is the starting point for the question, not the answer.",
-      "term": "export-controls"
+      "why": "A credit rating is an opinion on ability to repay debt, not on the share price. AA- is still a high grade, but the cut signals somewhat more risk than before.",
+      "term": "credit-rating"
     }
   ]
 }
