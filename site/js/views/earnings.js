@@ -45,6 +45,8 @@ function reportCard(r, sectors, estSrc) {
     links.length ? h('ul', { class: 'doclinks' }, links) : h('p', { class: 'muted small' }, r.linksNote || 'Original documents not linked yet.'));
 }
 
+const dayLabel = (d) => new Intl.DateTimeFormat('en-US', { weekday: 'long', month: 'short', day: 'numeric', timeZone: 'UTC' }).format(new Date(d + 'T12:00:00Z'));
+
 export async function render(root) {
   root.append(loading('Loading earnings'));
   const [e, sc, notes] = await Promise.all([loadData('earnings'), loadContent('sectors'), loadData('earnings-notes')]);
@@ -60,16 +62,24 @@ export async function render(root) {
 
   const estSrc = E.estimateSource?.name || 'source unknown';
   root.append(h('section', { 'aria-labelledby': 'rep-h' }, h('h2', { id: 'rep-h', class: 'sec-h' }, 'Recently reported'),
-    E.reported?.length ? E.reported.map((r) => reportCard(r, sectors, estSrc)) : state('empty', 'No large-company reports in the past 2 days', 'Earnings cluster in a few busy weeks each quarter. Check the upcoming list.')));
+    E.reported?.length ? E.reported.map((r) => reportCard(r, sectors, estSrc)) : state('empty', 'No large-company reports in the past 2 days', 'Earnings cluster in a few busy weeks each quarter. The free calendar can also miss a company, so check the daily briefing.')));
 
+  const upItem = (u) => h('li', null,
+    h('div', null, h('p', { class: 'up-co' }, u.company), h('p', { class: 'muted small' }, `${u.ticker} · ${HOUR[u.hour] || HOUR.unknown}`)),
+    h('div', { class: 'up-est small' }, u.epsEstimate == null ? h('span', { class: 'muted' }, 'No estimate available') : [h('span', null, `EPS est. $${num(u.epsEstimate)}`), u.revenueEstimate ? h('span', null, `Rev. est. ${money(u.revenueEstimate)}`) : null]),
+    saveBtn('company', u.ticker, u.company));
   const byDate = new Map();
   for (const u of E.upcoming || []) { if (!byDate.has(u.date)) byDate.set(u.date, []); byDate.get(u.date).push(u); }
   root.append(h('section', { class: 'card', 'aria-labelledby': 'up-h' }, h('h2', { id: 'up-h' }, 'Upcoming'),
     h('p', { class: 'sec-sub' }, `Dates as published by the data provider, in U.S. Eastern Time. Companies can change dates. Estimates: ${estSrc}.`),
     byDate.size ? [...byDate].map(([d, list]) => h('div', { class: 'update' },
-      h('h3', null, new Intl.DateTimeFormat('en-US', { weekday: 'long', month: 'short', day: 'numeric', timeZone: 'UTC' }).format(new Date(d + 'T12:00:00Z'))),
-      h('ul', { class: 'uplist' }, list.map((u) => h('li', null,
-        h('div', null, h('p', { class: 'up-co' }, u.company), h('p', { class: 'muted small' }, `${u.ticker} · ${HOUR[u.hour] || HOUR.unknown}`)),
-        h('div', { class: 'up-est small' }, u.epsEstimate == null ? h('span', { class: 'muted' }, 'No estimate available') : [h('span', null, `EPS est. $${num(u.epsEstimate)}`), u.revenueEstimate ? h('span', null, `Rev. est. ${money(u.revenueEstimate)}`) : null]),
-        saveBtn('company', u.ticker, u.company)))))) : state('empty', 'No upcoming earnings found', 'The calendar shows the next 7 days.')));
+      h('h3', null, dayLabel(d)),
+      h('ul', { class: 'uplist' }, list.map(upItem)))) : state('empty', 'No large companies listed for the next 7 days', 'The free calendar can miss companies, so this does not mean nobody is reporting.'),
+    E.meta?.note ? h('p', { class: 'muted small' }, E.meta.note) : null));
+
+  if (E.unconfirmed?.length) root.append(h('section', { class: 'card', 'aria-labelledby': 'unc-h' }, h('h2', { id: 'unc-h' }, 'Listed date passed, no results yet'),
+    h('p', { class: 'sec-sub' }, 'The data provider has no results for these companies. It may have the wrong date or be running late, so check the company before relying on it.'),
+    h('ul', { class: 'uplist' }, E.unconfirmed.map((u) => h('li', null,
+      h('div', null, h('p', { class: 'up-co' }, u.company), h('p', { class: 'muted small' }, `${u.ticker} · listed for ${dayLabel(u.date)}`)),
+      saveBtn('company', u.ticker, u.company))))));
 }
