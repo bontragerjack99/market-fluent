@@ -11,7 +11,12 @@ const from = ymd(new Date(now - 3 * 864e5)), to = ymd(new Date(+now + 7 * 864e5)
 const old = await readJSON('earnings.json');
 try {
   const j = await getJSON(`https://finnhub.io/api/v1/calendar/earnings?from=${from}&to=${to}&token=${KEY}`);
-  const rows = (j.earningsCalendar || []).filter((r) => (r.revenueEstimate || 0) >= MIN_REV);
+  const all = j.earningsCalendar || [];
+  const missing = all.filter((r) => r.revenueEstimate == null);
+  console.log(`Finnhub calendar ${from} to ${to}: ${all.length} rows, ${missing.length} without a revenue estimate`);
+  const big = (r) => Math.max(r.revenueEstimate || 0, r.revenueActual || 0);
+  console.log('Largest by revenue:', [...all].sort((a, b) => big(b) - big(a)).slice(0, 15).map((r) => `${r.symbol} ${r.date} est=${r.revenueEstimate} act=${r.revenueActual}`).join('; ') || 'none');
+  const rows = all.filter((r) => (r.revenueEstimate || 0) >= MIN_REV);
   const names = {};
   for (const sym of [...new Set(rows.map((r) => r.symbol))].slice(0, 50)) {
     try { names[sym] = (await getJSON(`https://finnhub.io/api/v1/stock/profile2?symbol=${sym}&token=${KEY}`)).name; } catch { /* name optional */ }

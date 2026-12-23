@@ -4,6 +4,11 @@ on:
     - cron: '0 11 * * 1-6'   # ~6-7 a.m. ET: FRED publishes the prior day's values overnight
     - cron: '45 21 * * 1-5'  # ~4:45-5:45 p.m. ET: end-of-day ETF prices
   workflow_dispatch:
+    inputs:
+      earnings_only:
+        description: Refresh only the earnings calendar (saves the Alpha Vantage daily quota)
+        type: boolean
+        default: false
 permissions:
   contents: write
   actions: write  # to start the deploy: pushes made with GITHUB_TOKEN don't trigger other workflows
@@ -16,6 +21,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: Market data
+        if: ${{ !inputs.earnings_only }}
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
           ALPHAVANTAGE_API_KEY: ${{ secrets.ALPHAVANTAGE_API_KEY }}
@@ -27,6 +33,7 @@ jobs:
         continue-on-error: true
       - run: node scripts/validate-data.mjs
       - name: Commit
+        if: github.ref == 'refs/heads/main'  # a test run on another branch must not commit data or deploy
         run: |
           git config user.name "market-fluent-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
