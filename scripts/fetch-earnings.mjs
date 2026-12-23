@@ -14,6 +14,12 @@ try {
   const all = j.earningsCalendar || [];
   const missing = all.filter((r) => r.revenueEstimate == null);
   console.log(`Finnhub calendar ${from} to ${to}: ${all.length} rows, ${missing.length} without a revenue estimate`);
+  console.log('DBG missing:', missing.map((r) => `${r.symbol}/${r.date}/${r.epsEstimate}/${r.epsActual}/${r.revenueActual}`).join(' '));
+  for (const q of ['PAYX', 'KBH', 'WS', 'CAG', 'NKE']) {
+    const a = await getJSON(`https://finnhub.io/api/v1/calendar/earnings?from=2026-12-01&to=2027-01-31&symbol=${q}&token=${KEY}`);
+    console.log('DBG sym', q, JSON.stringify(a.earningsCalendar));
+    const pr = await getJSON(`https://finnhub.io/api/v1/stock/profile2?symbol=${q}&token=${KEY}`); console.log('DBG prof', q, pr.name, pr.marketCapitalization);
+  }
   const big = (r) => Math.max(r.revenueEstimate || 0, r.revenueActual || 0);
   console.log('Largest by revenue:', [...all].sort((a, b) => big(b) - big(a)).slice(0, 15).map((r) => `${r.symbol} ${r.date} est=${r.revenueEstimate} act=${r.revenueActual}`).join('; ') || 'none');
   const rows = all.filter((r) => (r.revenueEstimate || 0) >= MIN_REV);
