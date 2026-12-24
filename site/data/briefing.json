@@ -2,116 +2,119 @@
   "meta": {
     "mode": "live",
     "kind": "daily",
-    "generatedAt": "2026-12-23T12:44:18Z",
+    "generatedAt": "2026-12-24T12:43:57Z",
     "generator": "claude-daily-task",
-    "coversFrom": "2026-12-21T21:00:00Z",
-    "coversTo": "2026-12-23T12:44:18Z",
+    "coversFrom": "2026-12-22T21:00:00Z",
+    "coversTo": "2026-12-24T12:43:57Z",
     "status": "ok",
-    "message": "Recap of Tuesday, Dec. 22, written before the 8:30 a.m. ET data on Wednesday. One-day fund returns are clean, but one-week and longer returns are price-only and leave out dividends paid Dec. 18 and 21. The official broad dollar series is as of Dec. 18 and WTI as of Dec. 15. Premarket and futures figures are early snapshots and will change."
+    "message": "Recap of Wednesday, Dec. 23. U.S. stocks close early today at 1:00 p.m. ET and are closed Friday. One-week and longer fund returns are price-only and leave out dividends paid Dec. 18 and 21. The official broad dollar series is as of Dec. 18 and WTI as of Dec. 22, so it does not show Wednesday's oil drop. Futures figures are early snapshots."
   },
-  "headline": "Chip stocks end the S&P 500's four-day winning streak, but nine of 11 sectors rose. PCE inflation is due at 8:30 a.m. ET",
+  "headline": "All 11 sectors rise as chip stocks rebound and oil falls, even as core inflation hits a three-year high of 3.4%",
   "summary": [
-    "The S&P 500 fell 0.4% to 7,318.07 on Tuesday, its first loss in five sessions, per the AP. In our data SPY fell 0.38%, the Nasdaq Composite 1.08% and the Dow just 0.04%. Tech (XLK) dropped 2.28% and Industrials slipped 0.19%, while the other nine sectors rose, led by Energy (+1.49%). That is unusual [[breadth|breadth]] for a down day: a few very large chip companies did most of the damage.",
-    "Two things hit chips. Congress has sent President Trump the bill tightening [[export-controls|export controls]], and S&P Global Ratings cut Nvidia's [[credit-rating|credit rating]] one notch to AA-. Nvidia closed down 4.6%. Asked if he will sign the bill, Trump said \"We'll see, I'm looking at it now,\" and said it could push chip stocks down.",
-    "[[consumer-confidence|Consumer confidence]] fell to 92.2 from 102.4, far below forecasts of roughly 102 to 104. Weak news like that often pulls yields down, but the 10-year [[treasury-yield|Treasury yield]] held at 5.02%. A jump of more than 3% in oil, which feeds inflation worries, is one possible reason. Oil gave back part of that gain early Wednesday.",
-    "The week's main event is still ahead as this is written: November [[pce|PCE]] inflation at 8:30 a.m. ET, along with personal spending, which will help show whether gloomier consumers are actually buying less. Around 6:25 a.m. S&P 500 futures were up 0.09% and Nasdaq-100 futures were flat."
+    "Stocks recovered Tuesday's loss and more. The S&P 500 rose 0.8% to 7,378.44, and in our data SPY gained 0.79%, the Nasdaq Composite 1.14% and the Dow 0.65%. This time [[breadth|breadth]] was strong: all 11 sectors rose, 406 S&P 500 stocks gained and 92 fell, and the equal-weight fund (RSP) rose 0.72%, almost as much as SPY. Industrials (+1.28%) and Tech (+1.26%) led.",
+    "The inflation report was mixed. Overall [[pce|PCE]] prices rose just 0.1% in November because gasoline got cheaper. But [[core-inflation|core]] prices, which leave out food and energy, were up 3.4% from a year earlier, the most since 2023. Traders' odds of a Fed rate increase in January edged up to about 85% from 83%. The 10-year [[treasury-yield|Treasury yield]] rose 1 [[basis-point|basis point]] to 5.03%.",
+    "Yesterday we asked whether gloomier consumers were spending less. In November they were not: spending rose 0.3% after inflation. Businesses and home buyers looked weaker. [[durable-goods|Durable goods]] orders fell 1.6%, and new home sales fell 11.1%, although that figure has a very wide [[margin-of-error|margin of error]].",
+    "About 10 minutes before the close, the U.S. said its trade truce with China will run six more months, to July 10. Most of the day's gain had already happened by then. Early Thursday, S&P 500 futures were up about 0.2%."
   ],
   "byAsset": [
     {
       "asset": "U.S. stocks",
-      "text": "Tuesday: SPY −0.38%, Nasdaq −1.08%, Dow −0.04%, small caps (IWM) −0.75%. The equal-weight S&P 500 fund (RSP) fell only 0.13%. Over the past week SPY is still up 5.83% and the Nasdaq 7.10%."
+      "text": "Wednesday: SPY +0.79%, Nasdaq +1.14%, Dow +0.65%, small caps (IWM) +0.45%, equal-weight RSP +0.72%. Over the past week SPY is up 5.50%, but it is still down 4.27% over three months."
     },
     {
       "asset": "International",
-      "text": "Tuesday: Europe's STOXX 600 rose 0.53%, its fourth straight gain, per MLQ. Wednesday in Asia: Hong Kong's Hang Seng +1.6% and Japan's Nikkei 225 −1.3% (TipRanks), with Taiwan's Taiex, heavy in chipmakers, down 3.6% (The Company Chronicle)."
+      "text": "Wednesday: the U.K., France, Germany, Hong Kong and South Korea each gained at least 1%, while Tokyo fell 1.3% (AP). Thursday: Nikkei 225 +0.7%, Taiwan's Taiex +2.1%, Hang Seng +0.5% (AP), and Europe's STOXX 600 +0.2% in early trading."
     },
     {
       "asset": "Bonds and yields",
-      "text": "10-year 5.02% (unchanged), 2-year 4.85% (−1 bp), gap between them 0.17 points. The $13 billion 20-year auction went fine: a 5.440% yield, with $2.80 of bids per $1 sold against an average of $2.64, per Helious."
+      "text": "10-year 5.03% (+1 bp), 2-year 4.86% (+1 bp), gap between them 0.17 points. Over the past week the 10-year is up 13 bp and the 2-year 15 bp, so borrowing costs have climbed alongside stocks."
     },
     {
       "asset": "Currencies",
-      "text": "The official broad dollar index was 125.88 on Dec. 18. For Tuesday, Babypips had the narrower DXY index nearly flat at 106.11 and the euro flat at $1.0704."
+      "text": "The official broad dollar index was 125.88 on Dec. 18. For Wednesday, Babypips had the narrower DXY index up 0.21% at 106.35 and the euro down 0.23% at $1.0678."
     },
     {
       "asset": "Commodities",
-      "text": "Brent crude rose 3.6% to $93.90 Tuesday (ETF.net) on tanker attacks, then fell to $91.48 by 3:53 a.m. ET Wednesday (Reuters). The official WTI series is still at Dec. 15 ($77.73). Gold (GLD) fell 0.49%."
+      "text": "U.S. crude futures fell about 3.5% to roughly $81.36 (TheStreet Pro). The official WTI price in our data, $86.64, is from Tuesday, before that drop. Gold (GLD) rose 0.49%."
     },
     {
       "asset": "Volatility",
-      "text": "VIX 17.35, up 0.35 points Tuesday but down 8.05 over the past week. A small rise on a day chips fell hard fits a problem investors saw as confined to one industry."
+      "text": "VIX 15.68, down 1.67 points Wednesday and 8.09 points over the past week. Options traders are pricing much calmer markets than they were a week ago."
     },
     {
       "asset": "Crypto",
-      "text": "Babypips had bitcoin up 4.28% to about $47,001. Yahoo Finance linked the jump to Anthropic research notes on protecting bitcoin from quantum computers, and to about $340 million of bearish bets being forced closed. (Anthropic makes Claude, which writes this briefing.)"
+      "text": "Bitcoin was near $48,259 early Thursday (Yahoo Finance). Closing figures for Wednesday differ by source because crypto trades around the clock and each site picks its own cutoff, so we are not quoting a daily change."
     }
   ],
   "takeaways": [
     {
       "id": "t1",
-      "title": "The index fell, but most sectors rose",
-      "confidence": "well-supported",
-      "reported": "Congress's chip export bill is on the president's desk. S&P Global Ratings cut Nvidia from AA to AA-, with a negative outlook, citing weak management oversight and export investigations. It still called Nvidia's finances strong, per Reuters. ETF.net calculated that Nvidia, Broadcom and AMD together accounted for roughly all of SPY's decline.",
-      "marketDid": "Tuesday, Dec. 22: Tech (XLK) −2.28%, SPY −0.38%, equal-weight RSP −0.13%, nine of 11 sectors up. Nvidia fell 4.6% and AMD 5.8% (ETF.net). Chip toolmakers Lam Research and Applied Materials fell 5.8% and 5.6% (StockTitan).",
-      "relationship": "The bill looks like the bigger driver. Chip stocks were already falling before the market opened, and Reuters' downgrade story says Nvidia had been down nearly 5% earlier in the session. It closed down 4.6%, so the downgrade did not clearly add to the day's loss.",
-      "uncertain": "We could not confirm the exact minute the downgrade came out. Trump has not said whether he will sign. Quartz says he has 10 days to sign or veto. The bill passed both chambers without a no vote, so a veto could be overridden, but that would take new votes.",
+      "title": "Chips rebounded, and this time most stocks joined in",
+      "confidence": "uncertain",
+      "reported": "President Trump voiced doubts about the chip export bill, warning it could start a trade war, but has not said whether he will sign it. At about 3:50 p.m. ET, Treasury Secretary Bessent posted that the U.S.-China trade truce will be extended to July 10, 2027.",
+      "marketDid": "Wednesday, Dec. 23: Tech (XLK) +1.26%, SPY +0.79%, RSP +0.72%, all 11 sectors up. Nvidia rose 4.4% after Tuesday's 4.6% loss.",
+      "relationship": "Trump's doubts were public before the open and fit a chip rebound. The truce fits only the final minutes: SPY was already up 0.56% at 3:03 p.m., and Nvidia was up 3.52% at 3:49 p.m., just before the post.",
+      "uncertain": "No source can prove why chips rose. A simple bounce after a sharp drop is also possible. China's Commerce Ministry had not commented on the extension as of 5:12 p.m. ET.",
       "counterpoints": [
-        "Beyond the S&P 500 the picture was weaker: 2,981 Nasdaq stocks fell and 1,724 rose, and small caps (IWM) lost 0.75%.",
-        "Tech is still up 8.38% over the past week, so some of the selling may be profit-taking."
+        "Cadence and Synopsys, which fell 13.9% and 10.7% Tuesday, regained only 0.4% and 0.1%.",
+        "Tech is still down 14.33% over three months, so one good day repairs little.",
+        "Midday, more Nasdaq stocks were falling than rising, so breadth was weaker outside the S&P 500."
       ],
-      "wouldChange": "The president's decision, China's response (Reuters reports it is weighing wider rare earth export limits, per The Company Chronicle), or losses spreading beyond chips.",
-      "whyMatters": "A client who asks \"why was the market down?\" deserves the real answer: a few huge companies fell while most sectors rose. A client with a big tech holding had a very different day from one who is spread out.",
+      "wouldChange": "Trump's decision on the bill, or new Chinese limits on rare earth exports, which Reuters says Beijing is considering if he signs.",
+      "whyMatters": "Tuesday's loss was narrow and Wednesday's gain was broad. Checking how many stocks took part tells a client more than the index number alone.",
       "sources": [
-        "s1",
-        "s2",
         "s3",
         "s4",
         "s5",
-        "s12",
-        "s16"
+        "s6",
+        "s14",
+        "s18"
       ],
       "learn": "rotation"
     },
     {
       "id": "t2",
-      "title": "Consumers got much gloomier, and markets mostly shrugged",
-      "confidence": "uncertain",
-      "reported": "The Conference Board's index fell 10.2 points to 92.2. Its gauge of expectations fell to 73.8, and fewer people called jobs plentiful. Advisor Perspectives called it the steepest drop since April 2020. The survey ran Dec. 1 to 16.",
-      "marketDid": "Tuesday, Dec. 22: Consumer Discretionary (XLY) +0.46%, Staples (XLP) +0.80%, 10-year yield unchanged at 5.02%, 2-year −1 bp.",
-      "relationship": "Staples, which sell everyday needs, beat Discretionary, which fits mild caution. But nothing moved much. One likely reason is that the survey is dated: it closed Dec. 16, before most of the past week's 5.83% gain in SPY. The Conference Board's economist listed stock losses and higher rates among the probable causes.",
-      "uncertain": "We cannot tell how much investors ignored the report and how much rising oil prices offset it in the bond market. December's figure is also preliminary.",
+      "title": "Cheaper gasoline hid stubborn core inflation",
+      "confidence": "well-supported",
+      "reported": "BEA: PCE prices +0.1% on the month and 3.8% on the year; core +0.2% and 3.4%. Energy prices fell 4.6% in November. The yearly core rate matched some forecasts and beat others, which called for 3.3%.",
+      "marketDid": "Wednesday, Dec. 23: 10-year yield +1 bp to 5.03%, 2-year +1 bp to 4.86%. Rate-sensitive Real Estate (XLRE) still rose 0.90% and Utilities (XLU) 0.60%.",
+      "relationship": "The report barely moved bonds. It was close to expectations, and an increase in January was already seen as likely. Weak home sales and durable goods, along with falling oil, may have offset the firm core reading.",
+      "uncertain": "Several reports came out at once, so we cannot separate their effects. The odds come from futures prices and change daily.",
       "counterpoints": [
-        "Expected household income did not change, so people are worried about jobs and business conditions more than their own pay.",
-        "KB Home gave harder evidence of caution the same day: net orders fell 24% from a year earlier."
+        "Core prices rose 0.2% on the month, slower than October's 0.3%.",
+        "The official WTI oil price rose 11.46% in the week to Dec. 22, so energy may not hold down the next report as much."
       ],
-      "wouldChange": "Today's personal spending figure, then December retail sales. If spending weakens too, the survey was an early warning.",
-      "whyMatters": "Clients often sell when they feel gloomy. Knowing that mood surveys lag markets and do not measure spending helps you slow that conversation down.",
+      "wouldChange": "December jobs and inflation data in January, before the Fed meets Jan. 26 and 27.",
+      "whyMatters": "Clients notice gas prices first. The Fed watches core inflation because it better shows where prices are heading, so cheaper gas does not mean lower loan rates are coming.",
       "sources": [
-        "s6",
-        "s7",
+        "s2",
         "s8",
-        "s17",
+        "s11",
+        "s12",
         "s27"
       ],
       "learn": "yields"
     },
     {
       "id": "t3",
-      "title": "Oil jumped on tanker attacks, then slipped on one remark",
-      "confidence": "well-supported",
-      "reported": "Several tankers were attacked around the Strait of Hormuz, Iraq and the UAE, and Yemen's Houthis said they hit Saudi energy sites. Trump later said the U.S. had no immediate plan for new action against Iran, per Reuters.",
-      "marketDid": "Tuesday, Dec. 22: Energy (XLE) +1.49%, the best sector, and +7.88% over the past week. Brent +3.6% to $93.90 (ETF.net), then down 2.6% to $91.48 by 3:53 a.m. ET Wednesday (Reuters).",
-      "relationship": "The timing supports both moves: oil climbed as attack reports spread, and fell after Trump's comments. Energy company shares usually follow oil because higher prices raise their profits.",
-      "uncertain": "Some attack claims come from the groups involved. How much oil supply was actually lost is not clear from what we read.",
+      "title": "Consumers kept spending while housing and business orders weakened",
+      "confidence": "uncertain",
+      "reported": "Spending rose 0.4%, or 0.3% after inflation, while income rose 0.3%. New home sales ran at a 562,000 yearly pace, against forecasts near 650,000. Orders for core capital goods, a guide to business investment, fell 1.5%. Jobless claims held at 181,000.",
+      "marketDid": "Wednesday, Dec. 23: Consumer Discretionary (XLY) +0.26%, near the bottom of the 11 sectors. Industrials (XLI) +1.28%, the best sector despite the weak orders.",
+      "relationship": "Sector moves did not follow the data. Industrials led on a day its orders disappointed, a reminder that one day's sector return is a poor test of an economic report.",
+      "uncertain": "The monthly home sales drop is 11.1% plus or minus 11.5%, so Census cannot say for sure that sales fell from October. Babypips notes that cyberattacks on some states' unemployment systems make claims harder to read.",
       "counterpoints": [
-        "XLE is still down 1.48% over three months, so one strong week of tanker news has not made a lasting trend."
+        "The share of income people save slipped to 4.2% from 4.3%. Spending grew faster than income, which cannot go on forever.",
+        "November spending came before December's drop in confidence, so the survey could still prove an early warning."
       ],
-      "wouldChange": "A long disruption to shipping through the strait, or a real easing of tension.",
-      "whyMatters": "Oil reaches clients through gas prices and inflation, and so through interest rates. It also shows how fast a price built on fear can reverse.",
+      "wouldChange": "December retail sales, and another month of home sales in the same direction.",
+      "whyMatters": "When reports disagree, resist choosing the one that fits your view. For a client buying a home, high mortgage rates matter more than strong GDP.",
       "sources": [
         "s2",
-        "s10",
-        "s11"
+        "s3",
+        "s8",
+        "s9",
+        "s10"
       ],
       "learn": "catalysts"
     }
@@ -119,290 +122,299 @@
   "sectorNews": {
     "tech": [
       {
-        "text": "Chip-design software makers fell hardest: Cadence −13.9%, its worst day since 2008, and Synopsys −10.7%. Reports blamed the export bill and also new AI models from Anthropic, but no single cause is confirmed. (Anthropic makes Claude, which writes this briefing.)",
+        "text": "Anthropic rose 10.9% after falling about 11% over Monday and Tuesday. Yahoo Finance noted another block of insider shares can be sold from Jan. 5. (Anthropic makes Claude, which writes this briefing.)",
         "sources": [
-          "s15"
+          "s3",
+          "s20"
         ]
       }
     ],
     "energy": [
       {
-        "text": "XLE led all sectors at +1.49% as Brent rose 3.6% to $93.90 on attacks on Gulf shipping. Brent was back near $91.48 early Wednesday.",
+        "text": "Energy (XLE) rose just 0.15%, the weakest sector, as crude fell. Trump said he had no immediate plan for military action against Iran, and U.S. crude stocks rose by 828,000 barrels when analysts expected a drop.",
         "sources": [
-          "s2",
-          "s11"
+          "s7",
+          "s13"
+        ]
+      }
+    ],
+    "mat": [
+      {
+        "text": "Rare earth miners swung hard. MP Materials was up 7.37% just before the truce post and closed down 1.84%. A truce makes a Chinese export ban look less likely, which would remove a reason to pay more for U.S. suppliers.",
+        "sources": [
+          "s5"
         ]
       }
     ],
     "discr": [
       {
-        "text": "KB Home reported a 24% drop in net orders and earnings of $1.07 a share, down from $1.55. It expects a slimmer first-quarter gross margin of 11.2% to 12.8% and called that quarter the likely low point of 2027. Shares fell about 5% in early after-hours trading.",
+        "text": "New home sales fell to a 562,000 yearly pace, down 25.8% from a year earlier per TheStreet Pro. There were 10.1 months of new homes for sale at that pace, which gives buyers more bargaining power.",
         "sources": [
-          "s17",
-          "s18"
+          "s3",
+          "s9"
         ]
       }
     ],
     "indust": [
       {
-        "text": "Paychex, which runs payroll for smaller firms, grew revenue 4% and adjusted earnings to $1.30 a share from $1.26. It lifted the low end of its profit growth outlook to 8% but cut the growth outlook for its core payroll and HR unit to 4% to 4.5%, from 5% to 6%.",
+        "text": "Airlines gained as oil fell: Southwest +3.8%, United +2.2%, American +2.1% and Delta +1.6%. Fuel is one of their largest costs.",
         "sources": [
-          "s19"
+          "s14"
         ]
       }
     ]
   },
   "watchNext": [
     {
-      "when": "2026-12-23T13:30:00Z",
-      "event": "November PCE price index, personal income and spending (BEA)",
-      "why": "The week's main event. October core PCE was +0.3% on the month and 3.3% on the year. Forecasts for November range from +0.2% to +0.3% on the month and 3.3% to 3.4% on the year. A monthly 0.4% would be a hot surprise; 0.1% would be soft. Check spending too: it tests whether falling confidence is changing behavior.",
-      "source": "s23"
+      "when": "2026-12-24T18:00:00Z",
+      "event": "U.S. stock markets close early at 1:00 p.m. ET",
+      "why": "Light trading can exaggerate moves. Today also starts the \"Santa Claus rally\" window, which runs to Jan. 5. The S&P 500 has risen in 78% of these windows since 1950, but the last three all fell. It is a pattern, not a forecast.",
+      "source": "s26"
     },
     {
-      "when": "2026-12-23T13:30:00Z",
-      "event": "Q3 GDP, third estimate (BEA)",
-      "why": "Forecast to stay at 4.3% annualized. It covers July to September, so only a large revision would be news.",
-      "source": "s23"
-    },
-    {
-      "when": "2026-12-23T13:30:00Z",
-      "event": "Weekly jobless claims (moved up for the holiday)",
-      "why": "Last reading was 181,000, and forecasts are about 188,000 to 190,000. More people told the survey jobs are harder to find, so this checks that mood against actual layoffs. Our source for the holiday date is a calendar site, not the Labor Department.",
+      "when": "2026-12-25",
+      "event": "U.S. stock markets closed for Christmas",
+      "why": "Trading resumes Monday, Dec. 28. Saturday's briefing will cover today's short session and the week.",
       "source": "s25"
     },
     {
-      "when": "2026-12-23T13:30:00Z",
-      "event": "Durable goods orders, November (Census)",
-      "why": "Forecasts disagree, from −0.6% to +0.1%, mostly because aircraft orders are hard to predict. Look at the figure excluding transportation.",
+      "when": "2026-12-30T19:00:00Z",
+      "event": "Minutes of the Fed's Dec. 8-9 meeting",
+      "why": "The Fed raised rates at that meeting. The minutes show how many officials wanted to keep going. Broad support for another increase soon would fit current January odds of about 85%; clear hesitation would be the surprise.",
+      "source": "s21"
+    },
+    {
+      "when": "2026-12-31T13:30:00Z",
+      "event": "Weekly jobless claims",
+      "why": "Last reading was 181,000, near the lowest since 1969. Holiday weeks are hard to adjust for, so a jump would need confirming the next week.",
+      "source": "s22"
+    },
+    {
+      "when": "2027-01-01",
+      "event": "Expected deadline for Trump to act on the chip export bill",
+      "why": "He can sign or veto it. If he does nothing it would normally become law, though that could be disputed because Congress is on a holiday break. The Jan. 1 date is a published count from the bill's Dec. 21 delivery, not an official notice.",
+      "source": "s19"
+    },
+    {
+      "when": "2027-01-06",
+      "event": "Conagra earnings (morning; Q&A at 9:30 a.m. ET)",
+      "why": "Shows whether shoppers are accepting higher packaged-food prices or switching to cheaper brands. Our earnings feed had listed this for Dec. 17, which was wrong.",
       "source": "s24"
     },
     {
-      "when": "2026-12-23T15:00:00Z",
-      "event": "New home sales, November (Census)",
-      "why": "Forecast about 650,000 to 660,000, down from 701,000. After KB Home's 24% drop in orders, a weaker number would suggest the problem is industry-wide.",
-      "source": "s24"
-    },
-    {
-      "when": "2026-12-23T15:30:00Z",
-      "event": "Weekly U.S. crude oil inventories (EIA)",
-      "why": "Shows whether supply is tight at home while tanker attacks push prices around.",
-      "source": "s8"
-    },
-    {
-      "when": "2026-12-24T18:00:00Z",
-      "event": "U.S. stock markets close early at 1:00 p.m. ET",
-      "why": "Light trading can make moves look bigger than they are. Markets are closed Friday for Christmas.",
-      "source": "s26"
+      "when": "2027-01-27",
+      "event": "Fed rate decision (meeting Jan. 26-27)",
+      "why": "Traders already lean strongly toward an increase, so holding steady would be the bigger surprise.",
+      "source": "s23"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "How major US stock indexes fared Tuesday 12/22/2026",
+      "title": "How major US stock indexes fared Wednesday 12/23/2026",
       "publisher": "Associated Press via Yahoo Finance",
       "type": "reporting",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html",
-      "publishedAt": "2026-12-22T21:24:00Z"
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html",
+      "publishedAt": "2026-12-23T21:31:00Z"
     },
     {
       "id": "s2",
-      "title": "Stock market today: S&P 500 falls 0.4% as Nvidia drops 4.6% after Congress passes chip bill",
-      "publisher": "ETF.net",
-      "type": "reporting",
-      "url": "https://etf.net/news/sp-500-falls-on-chip-bill-2026-12-22",
-      "publishedAt": null
+      "title": "Personal Income and Outlays, November 2026",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "type": "primary",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "publishedAt": "2026-12-23T13:30:00Z"
     },
     {
       "id": "s3",
-      "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
-      "publisher": "Reuters via MarketScreener",
+      "title": "Stock Market Today: December 23, 2026",
+      "publisher": "TheStreet Pro",
       "type": "reporting",
-      "url": "https://www.marketscreener.com/news/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-ce7959dad980ff21",
-      "publishedAt": "2026-12-22T18:38:00Z"
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-23",
+      "publishedAt": null
     },
     {
       "id": "s4",
-      "title": "'We'll see': Trump noncommittal on signing chip export control bill that Congress passed unanimously",
-      "publisher": "ABC News",
+      "title": "Stock Market Today, December 23, 2026: US and China Agree to Extend Trade Truce",
+      "publisher": "StockTitan",
       "type": "reporting",
-      "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
-      "publishedAt": "2026-12-22T23:59:00Z"
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026",
+      "publishedAt": null
     },
     {
       "id": "s5",
-      "title": "Trump warns AI chip export bill could spark a trade war",
-      "publisher": "Quartz",
+      "title": "US and China Agreed to Extend Their Trade Truce by Six Months, US Officials Say",
+      "publisher": "StockTitan",
       "type": "reporting",
-      "url": "https://qz.com/trump-warns-ai-chip-export-bill-trade-war-122326",
+      "url": "https://www.stocktitan.net/articles/us-china-trade-truce-extended-july-10-2027",
       "publishedAt": null
     },
     {
       "id": "s6",
-      "title": "US Consumer Confidence Retreated in December",
-      "publisher": "The Conference Board via PR Newswire",
-      "type": "primary",
-      "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
-      "publishedAt": "2026-12-22T15:00:00Z"
+      "title": "US, China to extend trade truce for six months despite chip tensions",
+      "publisher": "Reuters via Yahoo Finance",
+      "type": "reporting",
+      "url": "https://finance.yahoo.com/news/us-china-agree-6-month-211850248.html",
+      "publishedAt": "2026-12-23T21:18:00Z"
     },
     {
       "id": "s7",
-      "title": "Consumer Confidence Drops Sharply in December",
-      "publisher": "Advisor Perspectives",
-      "type": "commentary",
-      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/22/consumer-confidence-conference-board-december-2026",
+      "title": "Wall Street drifts higher in its last full day of trading this week",
+      "publisher": "Associated Press via BNN Bloomberg",
+      "type": "reporting",
+      "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week/",
       "publishedAt": null
     },
     {
       "id": "s8",
-      "title": "Financial & Forex Market Recap: Dec. 22, 2026",
+      "title": "Financial & Forex Market Recap: Dec. 23, 2026",
       "publisher": "Babypips",
       "type": "commentary",
-      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23",
       "publishedAt": null
     },
     {
       "id": "s9",
-      "title": "20-Year Bond Auction, Dec 22, 2026: 5.440% High, In Line",
-      "publisher": "Helious",
-      "type": "data",
-      "url": "https://helious.io/news/auc-912810UZ9-2026-12-22/20-year-bond-auction-in-line",
-      "publishedAt": "2026-12-22T18:03:00Z"
+      "title": "New Residential Sales, November 2026",
+      "publisher": "U.S. Census Bureau",
+      "type": "primary",
+      "url": "https://www.census.gov/construction/nrs/current/index.html",
+      "publishedAt": "2026-12-23T15:00:00Z"
     },
     {
       "id": "s10",
-      "title": "Oil prices up more than 3% on escalating Middle East attacks",
-      "publisher": "BOE Report",
+      "title": "Durable goods orders fall 1.6% in November, ending a five-month run",
+      "publisher": "MLQ",
       "type": "reporting",
-      "url": "https://boereport.com/2026/12/22/oil-prices-up-more-than-3-on-escalating-middle-east-attacks/",
+      "url": "https://mlq.ai/news/durable-goods-orders-fall-16-in-november-ending-a-five-month-run/",
       "publishedAt": null
     },
     {
       "id": "s11",
-      "title": "Oil prices fall after Trump says no immediate plan on Iran",
-      "publisher": "Reuters via AOL",
+      "title": "Prices Outside Food and Energy Were 3.4% Higher in November Than a Year Earlier",
+      "publisher": "StockTitan",
       "type": "reporting",
-      "url": "https://www.aol.co.uk/articles/oil-prices-fall-slightly-trump-015358000.html",
+      "url": "https://www.stocktitan.net/articles/november-2026-pce-inflation-report",
       "publishedAt": null
     },
     {
       "id": "s12",
-      "title": "Before the bell: Oil drops 3%, Dow futures rise and inflation data lands at 8:30",
-      "publisher": "The Company Chronicle",
-      "type": "reporting",
-      "url": "https://thecompanychronicle.com/story/before-the-bell-december-23-2026",
-      "publishedAt": "2026-12-23T11:40:00Z"
+      "title": "The Fed's Preferred Core Inflation Metric Just Hit a Three-Year High, Increasing the Odds of a Rate Hike in January",
+      "publisher": "The Motley Fool",
+      "type": "commentary",
+      "url": "https://fool.com/investing/2026/12/23/the-fed-s-preferred-core-inflation-metric-just-hit-a-three-year-high-increasing-the-odds-of-a-rate-hike-in-january",
+      "publishedAt": null
     },
     {
       "id": "s13",
-      "title": "Stock market today: Dow, S&P 500, Nasdaq rise ahead of PCE inflation data",
-      "publisher": "Yahoo Finance",
+      "title": "EIA says US crude stocks, gasoline and distillate inventories rise",
+      "publisher": "BOE Report",
       "type": "reporting",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-      "publishedAt": "2026-12-23T09:06:00Z"
+      "url": "https://boereport.com/2026/12/23/eia-says-us-crude-stocks-gasoline-and-distillate-inventories-rise/",
+      "publishedAt": null
     },
     {
       "id": "s14",
-      "title": "Stock Market Today, Dec. 23: Markets Brace for November's PCE Inflation Report",
-      "publisher": "TipRanks",
+      "title": "Stocks close higher: Nvidia bounces 4.4% and the Dow is back above 50,000",
+      "publisher": "The Company Chronicle",
       "type": "reporting",
-      "url": "https://www.tipranks.com/news/stock-market-today-dec-23-markets-brace-for-novembers-pce-inflation-report",
-      "publishedAt": null
+      "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026",
+      "publishedAt": "2026-12-23T21:41:00Z"
     },
     {
       "id": "s15",
-      "title": "Synopsys falls 10.7% as Cadence drops 13.9% on a chip export bill and AI fears",
-      "publisher": "Startup Fortune",
+      "title": "US stock futures edge higher as US-China trade truce lifts sentiment",
+      "publisher": "Yahoo Finance",
       "type": "reporting",
-      "url": "https://startupfortune.com/synopsys-falls-107-as-cadence-drops-139-on-a-chip-export-bill-and-ai-fears/",
-      "publishedAt": null
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
+      "publishedAt": "2026-12-24T10:42:00Z"
     },
     {
       "id": "s16",
-      "title": "Stock Market Today, December 22, 2026: Congress Passes a Bill to Restrict AI Chip Sales to China",
-      "publisher": "StockTitan",
+      "title": "Shares advance on US-China trade truce extension and oil prices fall",
+      "publisher": "Associated Press via KSAT",
       "type": "reporting",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+      "url": "https://www.ksat.com/business/2026/12/24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
       "publishedAt": null
     },
     {
       "id": "s17",
-      "title": "KB Home reports 2026 fourth quarter and full year results",
-      "publisher": "KB Home",
-      "type": "primary",
-      "url": "https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-REPORTS-2026-FOURTH-QUARTER-AND-FULL-YEAR-RESULTS/default.aspx",
+      "title": "European shares gain on US-China trade truce optimism, lower oil",
+      "publisher": "Business Recorder",
+      "type": "reporting",
+      "url": "https://www.brecorder.com/news/40455164/european-shares-gain-on-us-china-trade-truce-optimism-lower-oil",
       "publishedAt": null
     },
     {
       "id": "s18",
-      "title": "KB Home Q4 2026 Profit Falls to $65.5 Million",
-      "publisher": "StockTitan",
+      "title": "US extends China trade truce six months as Trump weighs chip bill",
+      "publisher": "Fox Business",
       "type": "reporting",
-      "url": "https://www.stocktitan.net/news/KBH/kb-home-reports-2026-fourth-quarter-and-full-year-cbau5vwqz03u.html",
-      "publishedAt": null
+      "url": "https://foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs",
+      "publishedAt": "2026-12-24T05:01:00Z"
     },
     {
       "id": "s19",
-      "title": "Paychex Reports Second Quarter Fiscal 2027 Results",
-      "publisher": "Paychex via GlobeNewswire",
-      "type": "primary",
-      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425943/0/en/paychex-reports-second-quarter-fiscal-2027-results.html",
+      "title": "Will Trump Sign the Chip Export Bill by 1 January 2027?",
+      "publisher": "Admiral Markets",
+      "type": "commentary",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/will-trump-sign-chip-export-bill",
       "publishedAt": null
     },
     {
       "id": "s20",
-      "title": "Stock Market Today: December 22, 2026 (midday)",
-      "publisher": "TheStreet Pro",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges",
+      "publisher": "Yahoo Finance",
       "type": "reporting",
-      "url": "https://pro.thestreet.com/stock-market-today/2026-12-22",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
       "publishedAt": null
     },
     {
       "id": "s21",
-      "title": "Reckitt sinks 7.7% and BKW 11% as European stocks rise for a fourth day",
-      "publisher": "MLQ",
-      "type": "reporting",
-      "url": "https://mlq.ai/news/reckitt-sinks-77-and-bkw-11-as-european-stocks-rise-for-a-fourth-day",
+      "title": "December 2026 calendar",
+      "publisher": "Federal Reserve",
+      "type": "primary",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "publishedAt": null
     },
     {
       "id": "s22",
-      "title": "Bitcoin extends rally to $47.2k as Anthropic research lifts crypto sentiment",
-      "publisher": "Yahoo Finance",
-      "type": "reporting",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-above-49-000-013822101.html",
+      "title": "Economic Indicators Calendar",
+      "publisher": "Federal Reserve Bank of New York",
+      "type": "primary",
+      "url": "https://www.newyorkfed.org/research/calendars/nationalecon_cal",
       "publishedAt": null
     },
     {
       "id": "s23",
-      "title": "Release Schedule",
-      "publisher": "U.S. Bureau of Economic Analysis",
+      "title": "FOMC meeting calendars, statements, and minutes",
+      "publisher": "Federal Reserve",
       "type": "primary",
-      "url": "https://www.bea.gov/news/schedule",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "publishedAt": null
     },
     {
       "id": "s24",
-      "title": "Economic Indicator Calendar 2026",
-      "publisher": "U.S. Census Bureau",
+      "title": "Conagra Brands to Release Fiscal 2027 Second Quarter Earnings on January 6, 2027",
+      "publisher": "Conagra Brands via Placera",
       "type": "primary",
-      "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
+      "url": "https://www.placera.se/pressmeddelanden/conagra-brands-conagra-brands-to-release-fiscal-2027-second-quarter-earnings-on-january-6-2027-20261204",
       "publishedAt": null
     },
     {
       "id": "s25",
-      "title": "US Initial Jobless Claims: next release",
-      "publisher": "FinanceCalendar",
-      "type": "reporting",
-      "url": "https://www.financecalendar.com/weekly-jobless-claims/",
-      "publishedAt": null
-    },
-    {
-      "id": "s26",
       "title": "NYSE Group holiday and early closings calendar 2026 to 2028",
       "publisher": "Intercontinental Exchange (NYSE)",
       "type": "primary",
       "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/",
+      "publishedAt": null
+    },
+    {
+      "id": "s26",
+      "title": "Santa Claus Rally 2026: Dates, History and This Year's Risks",
+      "publisher": "Admiral Markets",
+      "type": "commentary",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/santa-claus-rally-2026",
       "publishedAt": null
     },
     {
@@ -415,8 +427,8 @@
     }
   ],
   "teach": [
+    "yields",
     "rotation",
-    "catalysts",
-    "yields"
+    "catalysts"
   ]
 }

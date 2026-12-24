@@ -253,6 +253,30 @@
         "spread"
       ],
       "addedOn": "2026-12-23"
+    },
+    {
+      "id": "durable-goods",
+      "term": "Durable goods orders",
+      "short": "A monthly count of new orders for manufactured products built to last three years or more.",
+      "long": "It covers things like machinery, cars, computers and aircraft. Aircraft orders swing the total a lot, so analysts often look at core capital goods, which leave out aircraft and defense, as a guide to business investment.",
+      "example": "In November 2026 total orders fell 1.6%, but leaving out transportation they fell only 0.2%. Core capital goods orders fell 1.5%.",
+      "related": [
+        "gdp",
+        "capex"
+      ],
+      "addedOn": "2026-12-24"
+    },
+    {
+      "id": "margin-of-error",
+      "term": "Margin of error",
+      "short": "The range around a survey estimate that shows how far off it could be.",
+      "long": "Many economic reports survey a sample, not everyone, so the result is an estimate. If the margin is larger than the reported change, the data cannot show for sure that anything changed.",
+      "example": "New home sales for November 2026 were reported down 11.1%, plus or minus 11.5%. The likely range runs from about a 22.6% drop to a 0.4% gain.",
+      "related": [
+        "housing-starts",
+        "primary-source"
+      ],
+      "addedOn": "2026-12-24"
     }
   ]
 }

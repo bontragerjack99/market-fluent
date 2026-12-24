@@ -1,44 +1,44 @@
 {
   "meta": {
     "mode": "live",
-    "generatedAt": "2026-12-23T12:44:18Z",
+    "generatedAt": "2026-12-24T12:43:57Z",
     "generator": "claude-daily-task",
     "status": "ok"
   },
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "questions": [
     {
-      "q": "On Tuesday SPY fell 0.38%, the equal-weight fund RSP fell 0.13%, and nine of 11 sectors rose. What best describes the day?",
+      "q": "In November, overall PCE prices rose 0.1% on the month, but core prices were up 3.4% from a year earlier, a three-year high. Why does the Fed pay close attention to core?",
       "choices": [
-        "A broad sell-off across the market",
-        "A narrow decline driven by a few very large companies",
-        "A data error, because an index cannot fall when most sectors rise"
+        "It counts only what households spend most on",
+        "It removes volatile food and energy, so the underlying trend is easier to see",
+        "It is always lower than overall inflation"
       ],
       "answer": 1,
-      "why": "The S&P 500 is weighted by company size, so big drops in giants like Nvidia can pull it down even when most sectors gain. Checking breadth shows how widely a move is shared.",
-      "term": "breadth"
+      "why": "Gasoline fell sharply in November and pulled the overall number down. Gas prices can reverse quickly, so core gives a steadier view of where inflation is heading.",
+      "term": "core-inflation"
     },
     {
-      "q": "Consumer confidence dropped 10.2 points in December. What does that directly tell you?",
+      "q": "Census says new home sales fell 11.1% in November, plus or minus 11.5%. What can you safely conclude?",
       "choices": [
-        "Consumer spending fell in December",
-        "Stocks will fall in January",
-        "People surveyed felt worse about jobs and business conditions"
+        "Sales fell by exactly 11.1%",
+        "The report is wrong and should be ignored",
+        "Sales probably fell, but the data cannot rule out no change from October"
       ],
       "answer": 2,
-      "why": "It is a survey of how people feel. Spending is measured separately, in reports such as retail sales and the BEA's personal spending figures, and the two can disagree.",
-      "term": "consumer-confidence"
+      "why": "The margin is larger than the change, so the true figure could be slightly above zero. Several months in the same direction would be stronger evidence.",
+      "term": "margin-of-error"
     },
     {
-      "q": "S&P Global Ratings cut Nvidia from AA to AA- but said its finances remain strong. What does the rating measure?",
+      "q": "Wednesday SPY rose 0.79%, equal-weight RSP rose 0.72%, and 406 S&P 500 stocks gained while 92 fell. What does this show?",
       "choices": [
-        "How likely Nvidia is to repay its debts",
-        "Whether Nvidia's stock is a good buy",
-        "Nvidia's weight in the S&P 500"
+        "A broad gain shared by most stocks",
+        "A narrow gain driven only by Nvidia",
+        "That stocks will rise again today"
       ],
       "answer": 0,
-      "why": "A credit rating is an opinion on ability to repay debt, not on the share price. AA- is still a high grade, but the cut signals somewhat more risk than before.",
-      "term": "credit-rating"
+      "why": "When the equal-weight fund nearly matches the index and most stocks rise, breadth is strong. It describes that day and does not predict the next one.",
+      "term": "breadth"
     }
   ]
 }

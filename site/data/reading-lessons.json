@@ -181,6 +181,43 @@
         "sector",
         "defensive"
       ]
+    },
+    {
+      "id": "headline-came-after-the-move",
+      "date": "2026-12-24",
+      "title": "Did the China trade truce cause Wednesday's rally?",
+      "prompt": "Wednesday, Dec. 23 (end of day): SPY +0.79%, Tech (XLK) +1.26%, all 11 sectors up. The truce extension was posted at about 3:50 p.m. ET, 10 minutes before the close.",
+      "claim": "The U.S. and China extended their truce and stocks closed higher, so the truce is why the market went up.",
+      "why": [
+        {
+          "point": "Most of the gain came first.",
+          "explain": "StockTitan had SPY up 0.56% at 3:03 p.m., well before the post. That is about 70% of the day's 0.79% gain. News that nobody has seen yet cannot explain it, although some traders may have hoped for a deal."
+        },
+        {
+          "point": "Nvidia had mostly rebounded too.",
+          "explain": "Nvidia was up 3.52% at 3:49 p.m., one minute before the post, and closed up 4.36%. The truce may have helped with the last part, not the bulk."
+        },
+        {
+          "point": "Other causes were there all day.",
+          "explain": "Trump's doubts about the chip bill were reported before the open, and oil was already down more than 3%. Both fit a rise that built up over the day."
+        },
+        {
+          "point": "Part of the claim holds up.",
+          "explain": "Rare earth miners dropped within minutes of the post. MP Materials went from up 7.37% to a 1.84% loss at the close. A sharp move right after the news, in the stocks it affects most, is much better evidence."
+        }
+      ],
+      "betterChecks": [
+        "Find the time the news came out, then look at a one-day price chart. Did the move start before or after?",
+        "Check the stocks the news affects most directly. If they barely moved, the headline probably was not the driver.",
+        "Look at the next session. Futures were up only about 0.2% early Thursday, a small reaction to the truce."
+      ],
+      "rule": "A headline can only explain the part of a move that came after it, so check the clock before you accept the cause.",
+      "terms": [
+        "index",
+        "breadth",
+        "export-controls",
+        "premarket"
+      ]
     }
   ]
 }
