@@ -1,7 +1,7 @@
 {
  "meta": {
   "mode": "live",
-  "generatedAt": "2026-12-24T11:36:47.700Z",
+  "generatedAt": "2026-12-24T22:26:26.182Z",
   "generator": "scripts/fetch-earnings.mjs",
   "status": "ok",
   "note": "The free calendar had 150 entries from 3 days ago to 7 days ahead, and 0 are large companies with a date we can use. It can miss companies or list a wrong date, so check a company's investor relations page."
