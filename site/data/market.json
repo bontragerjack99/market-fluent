@@ -1,7 +1,7 @@
 {
  "meta": {
   "mode": "live",
-  "generatedAt": "2026-12-24T22:26:26.145Z",
+  "generatedAt": "2026-12-25T11:30:23.260Z",
   "generator": "scripts/fetch-market.mjs",
   "status": "ok"
  },
@@ -39,11 +39,11 @@
    "group": "equities",
    "unit": "index points",
    "term": "index",
-   "value": 25028.96,
-   "change": 1.144,
+   "value": 25187.15,
+   "change": 0.632,
    "changeKind": "pct",
-   "week": 6.74,
-   "asOf": "2026-12-23T21:00:00.000Z",
+   "week": 3.141,
+   "asOf": "2026-12-24T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "FRED (St. Louis Fed)",
@@ -203,15 +203,15 @@
    "group": "volatility",
    "unit": "index (annualized %)",
    "term": "vix",
-   "value": 15.68,
-   "change": -1.67,
+   "value": 14.82,
+   "change": -0.86,
    "changeKind": "abs",
-   "week": -8.09,
-   "asOf": "2026-12-23T21:00:00.000Z",
+   "week": -5.56,
+   "asOf": "2026-12-24T21:00:00.000Z",
    "dataType": "eod",
    "source": {
-    "name": "FRED (St. Louis Fed)",
-    "url": "https://fred.stlouisfed.org/series/VIXCLS"
+    "name": "Cboe (VIX daily history)",
+    "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/"
    },
    "decimals": 2
   }
