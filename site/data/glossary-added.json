@@ -302,6 +302,32 @@
         "index"
       ],
       "addedOn": "2026-12-25"
+    },
+    {
+      "id": "futures-contract",
+      "term": "Futures contract",
+      "short": "An agreement to buy or sell something at a set price on a set future date.",
+      "long": "Futures trade by delivery month, so one commodity has several prices at once. News sites usually quote the nearest month, but switch to the next one as the first nears its end. Check the month before comparing two oil prices.",
+      "example": "On Dec. 24, 2026, Brent crude for February delivery settled at $90.80, while the March contract was at $88.22. Both prices were correct.",
+      "related": [
+        "wti",
+        "commodity",
+        "options"
+      ],
+      "addedOn": "2026-12-26"
+    },
+    {
+      "id": "santa-claus-rally",
+      "term": "Santa Claus rally",
+      "short": "The tendency of U.S. stocks to rise over the last five trading days of December and the first two of January.",
+      "long": "The S&P 500 has gained about 1.3% on average in this window since 1950 and risen a little over three-quarters of the time. Researchers disagree on whether it is a real effect or luck. An average over many years says little about any single year.",
+      "example": "The pattern failed three years in a row: the S&P 500 fell 0.9%, 0.5% and 0.1% in the windows ending January 2024, 2025 and 2026.",
+      "related": [
+        "index",
+        "volume",
+        "lookback-period"
+      ],
+      "addedOn": "2026-12-26"
     }
   ]
 }

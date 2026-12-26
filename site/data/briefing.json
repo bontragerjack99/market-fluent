@@ -2,414 +2,493 @@
   "meta": {
     "mode": "live",
     "kind": "daily",
-    "generatedAt": "2026-12-25T12:44:40Z",
+    "generatedAt": "2026-12-26T12:45:02Z",
     "generator": "claude-daily-task",
-    "coversFrom": "2026-12-23T21:00:00Z",
-    "coversTo": "2026-12-25T12:44:40Z",
+    "coversFrom": "2026-12-24T18:00:00Z",
+    "coversTo": "2026-12-26T12:45:02Z",
     "status": "ok",
-    "message": "U.S. markets are closed today for Christmas. Numbers come from Thursday, Dec. 24, a short session that ended at 1:00 p.m. ET. The app's 1W column counts five trading sessions, back to Dec. 17, so it differs from the Monday-to-Thursday week in the news. Fund returns are price-only and leave out dividends paid Dec. 18 and 21. The official dollar series is as of Dec. 18 and WTI as of Dec. 22."
+    "message": "U.S. markets were closed Friday for Christmas, so the numbers are still from Thursday, Dec. 24, and match yesterday's briefing. What is new is the news since then. The app's 1W column counts five trading sessions, back to Dec. 17. Fund returns are price-only and leave out dividends paid Dec. 18 and 21. The official dollar series is as of Dec. 18 and WTI as of Dec. 22."
   },
-  "headline": "Stocks finish a second straight winning week, and Trump says he will sign the China chip bill",
+  "headline": "Another Gulf tanker is hit while oil markets are closed, and holiday sales look smaller after inflation",
   "summary": [
-    "U.S. markets are closed today for Christmas, so these numbers come from Thursday's short session. SPY rose 0.79%, the Nasdaq Composite 0.63% and the Dow 0.86%. All 11 sectors gained, and [[breadth|breadth]] was strong again: 438 S&P 500 stocks rose and 60 fell. [[volume|Volume]] was light, at 10.42 billion shares against a recent average of 18.6 billion.",
-    "Yesterday we said Trump's decision on the chip [[export-controls|export]] bill could change the picture. At about 12:38 p.m. ET, 22 minutes before the close, NBC News reported that he will sign it. The wider market barely reacted. Rare earth miners swung from losses to gains, because China could answer by limiting rare earth exports.",
-    "Borrowing costs stayed high. The 10-year [[treasury-yield|Treasury yield]] rose 1 [[basis-point|basis point]] to 5.04%, and Freddie Mac's average 30-year mortgage rate rose to 7.21% from 7.15%.",
-    "You may see two different numbers for the week. AP says the S&P 500 rose 1.8%, while our app shows SPY up 2.93%. Both are right. AP starts from last Friday's close, and our 1W column goes back five trading sessions to Thursday, Dec. 17, which adds one more strong day. Always check the [[lookback-period|lookback period]] before comparing returns."
+    "U.S. markets were closed Friday for Christmas, so there are no new closing prices. The latest session is still Thursday, Dec. 24, when SPY rose 0.79%. Today's briefing covers what has happened since, and what prices have not had a chance to react to.",
+    "On Friday a tanker caught fire after a projectile hit it off Saudi Arabia, and China warned of \"chaos\" if Trump signs the chip [[export-controls|export]] bill. We found no report that he had signed it. Oil [[futures-contract|futures]] reopen Sunday at 6:00 p.m. ET and U.S. stocks Monday at 9:30 a.m., so those are the first real tests of both stories.",
+    "Holiday shopping looks strong at first glance. Visa says card sales rose 5% from last year. After removing price increases, its figure is 1.7%. That is the difference between [[nominal-vs-real|nominal and real]] growth, and it is still better than last year's 0.3%.",
+    "You will also hear about the [[santa-claus-rally|Santa Claus rally]], the seven trading days that began Thursday and end Jan. 5. Stocks have often risen then, but the pattern failed in each of the last three years. It is a historical average, not a reason to change a plan. The week finished well overall: over the five sessions to Dec. 24, SPY rose 2.93% and all 11 sectors gained, while the [[vix|VIX]] fell 5.56 points to 14.82."
   ],
   "byAsset": [
     {
       "asset": "U.S. stocks",
-      "text": "Thursday: SPY +0.79%, Nasdaq +0.63%, Dow +0.86%, small caps (IWM) +0.49%, equal-weight RSP +0.83%. SPY is up 2.98% over one month but still down 4.03% over three months."
+      "text": "Closed Friday. Over the five sessions to Thursday, Dec. 24: SPY +2.93%, Nasdaq +3.14%, Dow +3.20%, small caps (IWM) +1.19%. SPY is still down 4.03% over three months."
     },
     {
       "asset": "International",
-      "text": "Europe's STOXX 600 closed up 1.2% on Thursday, with Frankfurt and Milan shut (Trading Economics). On Friday Tokyo's Nikkei 225 fell 0.6% and Shanghai 0.8%, while most other Asian markets were closed (AP)."
+      "text": "Tokyo's Nikkei 225 fell 0.6% Friday. Three chip and AI-related stocks caused about 265 of its 370-point drop (Nerosignal). Reports of Shanghai's loss differ: AP had 0.8%, Nerosignal 0.4%. Most other major markets were closed."
     },
     {
       "asset": "Bonds and yields",
-      "text": "10-year 5.04% (+1 bp), 2-year 4.85% (-1 bp), gap between them 0.19 points. Some news sites show 5.03% for the 10-year most likely because they use live market quotes instead of the Treasury's official daily figure."
+      "text": "No new U.S. figures. Thursday's 10-year was 5.04%, up 5 bp over five sessions, and the 2-year 4.85%, up 4 bp. In Japan, Tokyo core inflation rose to 3.1% from 2.9%, just below the 3.2% forecast."
     },
     {
       "asset": "Currencies",
-      "text": "The official broad dollar index was 125.88 on Dec. 18. The narrower DXY index was down about 0.3% early Thursday afternoon (DTN), and the euro was near $1.0704 early Friday (AP)."
+      "text": "The dollar was near 161.8 yen and the euro near $1.0704 early Friday (AP). The official broad dollar index was 125.88 on Dec. 18."
     },
     {
       "asset": "Commodities",
-      "text": "U.S. crude settled at $80.93, down 0.4%, after falling more than 3% Wednesday (DTN). The $86.64 in our data is Tuesday's official price, from before that drop. Gold (GLD) rose 0.34%."
+      "text": "Oil did not trade Friday. On Thursday U.S. crude settled at $80.93 and February Brent at $90.80. You may also see Brent at $88.22, which is the March contract. Gold (GLD) is down 1.99% over five sessions."
     },
     {
       "asset": "Volatility",
-      "text": "VIX 14.82, down 0.86 points on the day and 5.56 over five sessions. TheStreet Pro calls it the lowest close since Sept. 22. Low means calm is expected, not that risk is gone."
+      "text": "VIX 14.82 on Thursday, down 5.56 points over five sessions. It was measured before Friday's tanker attack and China's latest warning, so it says nothing about either."
     },
     {
       "asset": "Crypto",
-      "text": "Bitcoin reached about $49,919 Thursday morning and slipped to about $48,462 by 4:30 p.m. ET, according to one market newsletter. It trades through the holiday, so the price will have moved since."
+      "text": "Bitcoin was about $49,300 at 10:55 p.m. ET Friday, up a little over 5% in seven days. It passed $50,000 on Christmas Day and slipped back in thin holiday trading (CryptoTicker)."
     }
   ],
   "takeaways": [
     {
       "id": "t1",
-      "title": "The chip bill news moved rare earth miners far more than the market",
+      "title": "Tankers are still being hit, and oil has not traded since",
       "confidence": "uncertain",
-      "reported": "Trump told NBC News, \"I'm not going to do a veto.\" The bill passed the House 331-0 and keeps Nvidia's Blackwell-class chips from being sold to China for at least 18 months. China's embassy in Washington warned of \"resolute countermeasures.\" It was not on the White House list of signed bills at 5:15 p.m. ET Thursday.",
-      "marketDid": "Thursday, Dec. 24: SPY +0.79%, Tech (XLK) +0.45%, the weakest of the 11 sector funds. An index of chip stocks fell 0.9%.",
-      "relationship": "Timing is the best evidence. From 12:37 p.m., just before the news, to the 1:00 p.m. close, MP Materials went from down 1.67% to up 3.69%. Nvidia's gain shrank from 1.05% to 0.72%. SPY went from up 0.72% to up 0.79%, so the wider market shrugged.",
-      "uncertain": "Chips were already soft: AMD was down 0.59% before the report. With 22 minutes left on a holiday, many investors had not reacted yet, so Monday is a better test.",
+      "reported": "The UK's maritime agency said an unknown projectile hit a tanker about 66 nautical miles off Al Jubail, Saudi Arabia, on Friday. The fire is out and the crew is safe. Iran's Revolutionary Guards separately claimed four tankers hit mines on Friday. We found no independent confirmation of that.",
+      "marketDid": "No oil price since Thursday, Dec. 24, when U.S. crude settled at $80.93, down 0.4%. Energy (XLE) is up 5.78% over five sessions, second only to Communication Services.",
+      "relationship": "We cannot link Friday's attack to any price yet. Earlier attacks last week are a guide, though: oil ended the week nearly flat despite them. Trump had ruled out immediate action against Iran, and oil kept flowing, much of it by routes that avoid the Strait of Hormuz.",
+      "uncertain": "We do not know who fired or whether Saudi exports were affected. Thin Sunday evening trading can exaggerate the first move.",
       "counterpoints": [
-        "The Company Chronicle looked at the rare earth reversal and found no single announcement that explained it.",
-        "Broad stocks rose despite the news, so investors may already have expected a signature."
+        "Yesterday we said Gulf exports had nearly recovered. That needs a caveat: Kpler's count covers all routes and leaves out Iran. Traffic through Hormuz itself was only about 70% of its pre-war level in the week to Dec. 22.",
+        "Attacks can still move prices fast: Brent jumped 3.6% on Dec. 22 after several tankers were hit, then gave it all back the next day."
       ],
-      "wouldChange": "A formal Chinese limit on rare earth exports, or a large move in chip stocks when trading resumes Monday.",
-      "whyMatters": "One headline can help one group and hurt another. If a client worries about a scary headline, first ask which of their holdings it actually touches.",
+      "wouldChange": "A confirmed drop in tanker traffic, damage to a Saudi terminal, or a large move in oil that lasts beyond Sunday night.",
+      "whyMatters": "Oil reaches clients through gas prices and inflation. The useful question is not \"was there an attack?\" but \"is less oil getting out?\"",
       "sources": [
+        "s1",
+        "s2",
+        "s3",
         "s4",
-        "s5",
-        "s6",
-        "s7",
-        "s8"
+        "s5"
       ],
       "learn": "catalysts"
     },
     {
       "id": "t2",
-      "title": "Most stocks rose again, but on light holiday trading",
+      "title": "China's warning got sharper, but its response is still only a threat",
       "confidence": "uncertain",
-      "reported": "TheStreet Pro says more than 300 S&P 500 stocks have risen on seven straight days, the longest such streak in its data back to 1996. About 10.42 billion shares traded, against a 20-session average of 18.6 billion.",
-      "marketDid": "Thursday, Dec. 24: equal-weight RSP +0.83%, slightly ahead of SPY at +0.79%. All 11 sector funds rose, from Tech at +0.45% to Communication Services at +1.21%.",
-      "relationship": "The average stock kept pace with the giants, which is real evidence of a broad gain. Low volume is weaker evidence against it, because a session about half the normal length will always trade fewer shares.",
-      "uncertain": "No one can tell from a holiday session whether large investors agree. Many of them were away.",
+      "reported": "China's commerce ministry said Friday the chip bill would \"inevitably cause severe disruption and chaos in global production and supply chains.\" Reuters reported earlier that Beijing is weighing rare earth limits, possibly a full ban. Trump said, \"I think we're going to be in good shape.\"",
+      "marketDid": "U.S. markets were closed. As of Thursday, Dec. 24, Tech (XLK) was up 1.26% over five sessions against 2.93% for SPY, and down 14.63% over three months.",
+      "relationship": "Tokyo gives an early hint. In its first session after Trump said he would sign, chip-equipment makers Advantest and Tokyo Electron fell 2.2% and 1.8%. The timing fits, but it is weak evidence, because U.S. chip stocks had also slipped Thursday and Tokyo's trading was the lightest of 2026.",
+      "uncertain": "Reuters could not confirm that Beijing has decided anything. Axios said the bill was still unsigned on Christmas evening.",
       "counterpoints": [
-        "SPY is still down 4.03% over three months and Tech (XLK) is down 14.63%.",
-        "AP says the S&P 500 fell nearly 12% below its record before this rebound. It is now within 5%."
+        "The trade truce was extended to July 10, which gives both sides a reason to limit the damage.",
+        "A U.S. official expects Beijing to watch how the law is applied before responding."
       ],
-      "wouldChange": "Breadth fading once normal trading returns in January.",
-      "whyMatters": "Seven good days feel like proof that the danger has passed. For a client, that feeling is a reason to check the plan, not to change it.",
+      "wouldChange": "A signature, a veto, or a formal Chinese export rule. Until then this is a risk to watch, not an event.",
+      "whyMatters": "China made 91% of the world's refined rare earths in 2024, according to the IEA. Limits could reach carmakers and electronics firms, not just chip stocks.",
       "sources": [
-        "s1",
-        "s2",
-        "s3",
-        "s9"
+        "s8",
+        "s9",
+        "s10",
+        "s11"
       ],
-      "learn": "rotation"
+      "learn": "catalysts"
     },
     {
       "id": "t3",
-      "title": "Stocks look calm while home loans cost more than 7%",
+      "title": "Holiday sales rose 5%, but most of that was higher prices",
       "confidence": "well-supported",
-      "reported": "Freddie Mac: the 30-year fixed mortgage averaged 7.21%, up from 7.15% a week earlier and 6.18% a year ago. The 15-year averaged 6.59%.",
-      "marketDid": "Thursday, Dec. 24: 10-year yield 5.04%, up 5 bp over five sessions. Real Estate (XLRE) still rose 1.19%, second among the sectors.",
-      "relationship": "Mortgage rates usually follow the 10-year Treasury yield, and both rose this week. The real estate fund's gain does not contradict that: XLRE mostly holds companies that own and rent out property such as cell towers and warehouses, so it does not track house prices.",
-      "uncertain": "Freddie Mac reports a weekly average for borrowers with 20% down and excellent credit. Many people will be quoted something different.",
+      "reported": "Visa: card sales up 5% from Nov. 1 to about Dec. 20, or 1.7% after inflation. Mastercard: up 5.7%, not adjusted for inflation. Its economist estimates about half came from higher prices. Both were published Dec. 22, and we had not covered them.",
+      "marketDid": "Five sessions to Dec. 24: Consumer Discretionary (XLY) +3.16%, slightly ahead of SPY at +2.93%. Over one month XLY is up 1.10%, behind SPY at +2.98%.",
+      "relationship": "The fund's small lead is not proof that shoppers drove it. XLY is dominated by a few giants such as Amazon and Tesla, and the whole market rose. The spending data itself is the better evidence.",
+      "uncertain": "These are company estimates that stop before the last days of shopping. Official December retail sales come out in January.",
       "counterpoints": [
-        "Freddie Mac says the rate \"remains within a narrow range.\"",
-        "The 2-year yield slipped 1 bp Thursday, so not every rate rose."
+        "Growth of 1.7% after inflation is still far better than last year's 0.3%.",
+        "Mastercard says electronics and software jumped 18.4% while apparel rose 3% and jewelry 1%, so the gains were uneven."
       ],
-      "wouldChange": "Fed minutes on Dec. 30, and January's jobs and inflation reports. On Wednesday evening, futures put the odds of a January increase near 86%.",
-      "whyMatters": "On a $400,000 30-year loan, 7.21% costs about $273 a month more than 6.18% (our calculation, principal and interest only). That matters more to a family than a good week for stocks.",
+      "wouldChange": "Official December retail sales, or retailers' own January updates, showing weaker demand or heavier discounts.",
+      "whyMatters": "The same check applies to a client's savings. A 5% return with 3.7% inflation (November's CPI rate) adds only about 1.3% of buying power.",
       "sources": [
-        "s10",
-        "s11",
-        "s12"
+        "s13",
+        "s14",
+        "s15"
       ],
-      "learn": "yields"
+      "learn": "rotation"
     }
   ],
   "sectorNews": {
     "tech": [
       {
-        "text": "Nvidia rose 0.7%, AMD fell 1.3% and Broadcom slipped 0.3%, so chip stocks did not join the rally as a group. Anthropic closed up 2.7%. (Anthropic makes Claude, which writes this briefing.)",
+        "text": "SoftBank paused plans to list SB Energy, which is building a large Ohio data center campus for OpenAI, Bloomberg reported. SB Energy has about $176 billion of building costs planned over roughly six years. A paused listing shows that raising money for AI projects is not automatic.",
         "sources": [
-          "s3",
-          "s9"
+          "s20"
         ]
       }
     ],
     "comm": [
       {
-        "text": "Communication Services (XLC) led with a 1.21% gain as Meta and Alphabet rose. It is up 13% over one month.",
+        "text": "Avengers: Doomsday has taken $519.2 million in the U.S. and Canada in seven days. Disney closed Thursday at $136.27, a one-year high. One film cannot explain the whole gain, since the wider market rose too.",
         "sources": [
-          "s3"
+          "s21"
         ]
       }
     ],
-    "mat": [
+    "discr": [
       {
-        "text": "Rare earth miners fell early because the truce eased supply worries, then ended higher after the chip bill report: USA Rare Earth +4.73%, MP Materials +3.69%.",
+        "text": "Families of two students who died in a parked Ford Bronco Sport have sued Ford, blaming an exhaust defect. Ford closed a 2023 review without a recall, then approved one in November for 704,152 U.S. vehicles. The claims have not been tested in court.",
         "sources": [
-          "s4",
-          "s8"
+          "s22"
         ]
       }
     ],
     "energy": [
       {
-        "text": "Energy (XLE) rose 0.88% even though U.S. crude slipped. Tankers were attacked off Oman, yet Gulf oil exports have nearly recovered to pre-war levels, which kept prices steady.",
+        "text": "Energy (XLE) is up 5.78% over five sessions even though crude ended the calendar week nearly flat. Part of the gap is timing: our window starts Dec. 17, a day earlier than most weekly oil figures.",
         "sources": [
-          "s13",
-          "s14"
-        ]
-      }
-    ],
-    "util": [
-      {
-        "text": "XPLR Infrastructure nearly doubled before the open after an Ares fund agreed to buy it for $11.00 a unit. A buyout price usually pulls a stock close to the offer.",
-        "sources": [
-          "s4"
+          "s3",
+          "s5"
         ]
       }
     ]
   },
   "watchNext": [
     {
+      "when": "2026-12-27T23:00:00Z",
+      "event": "Oil and stock index futures reopen, Sunday 6:00 p.m. ET",
+      "why": "The first prices since Friday's tanker attack. Early trading is thin, so see whether a move holds into Monday.",
+      "source": "s7"
+    },
+    {
       "when": "2026-12-28T14:30:00Z",
       "event": "U.S. stock trading resumes at 9:30 a.m. ET",
-      "why": "This is the first full session since Trump said he will sign the chip bill. Watch chip stocks and rare earth miners against the wider market.",
-      "source": "s15"
+      "why": "The first full session since Trump said he will sign the chip bill. Compare chip stocks and rare earth miners with the wider market.",
+      "source": "s25"
     },
     {
       "when": "2026-12-28",
       "event": "Treasury auctions of 2-year ($69 billion) and 5-year ($70 billion) notes",
-      "why": "Auctions show how much investors want to lend to the government at today's yields. Weak demand can push yields up. Published times differ, so we list only the date.",
-      "source": "s16"
+      "why": "Weak demand can push yields up. Many buyers are away this week, so a poor auction may say less than usual.",
+      "source": "s23"
     },
     {
       "when": "2026-12-29T18:00:00Z",
       "event": "Treasury auction of 7-year notes ($44 billion)",
-      "why": "The week's last note sale. Thin holiday trading can make the bond market's reaction larger than usual.",
-      "source": "s16"
+      "why": "The week's last note sale, and another check on demand with the 10-year above 5%.",
+      "source": "s23"
     },
     {
       "when": "2026-12-30T14:45:00Z",
       "event": "Chicago PMI for December",
-      "why": "A survey of Chicago-area businesses. Above 50 means growth. November's drop in durable goods orders makes this a useful early check on factories.",
-      "source": "s16"
+      "why": "A survey of Chicago-area businesses. The forecast is 56.1, down from 57.4. Above 50 means growth.",
+      "source": "s28"
     },
     {
       "when": "2026-12-30T19:00:00Z",
       "event": "Minutes of the Fed's Dec. 8-9 meeting",
-      "why": "They show how many officials wanted to keep raising rates. With January odds near 86%, clear hesitation would be the bigger surprise.",
-      "source": "s17"
+      "why": "They show how divided officials were about 2027. Markets already expect a January increase, so signs of hesitation would be the bigger surprise.",
+      "source": "s24"
     },
     {
       "when": "2026-12-31T13:30:00Z",
       "event": "Weekly jobless claims",
-      "why": "The last reading was 181,000, which is very low. Holiday weeks are hard to adjust for, so a jump would need confirming.",
-      "source": "s16"
+      "why": "The forecast is 189,000, up from 181,000. Both are low. Holiday weeks are hard to adjust for, so do not read much into one jump.",
+      "source": "s28"
     },
     {
-      "when": "2026-12-31T19:00:00Z",
-      "event": "Bond market's recommended early close, 2:00 p.m. ET",
-      "why": "NYSE lists no early close for stocks that day, so the two markets keep different hours.",
-      "source": "s18"
+      "when": "2026-12-31",
+      "event": "China's tariff waivers for some U.S. goods are due to expire",
+      "why": "As of Dec. 24 no extension had been announced. Letting them lapse would be one quiet way to respond to the chip bill.",
+      "source": "s29"
     },
     {
       "when": "2027-01-01",
       "event": "U.S. markets closed for New Year's Day",
-      "why": "Also the date one published count gives as the deadline for Trump to act on the chip bill. He says he will sign it.",
-      "source": "s15"
+      "why": "Also the date one published count gives as the deadline for Trump to act on the chip bill.",
+      "source": "s25"
     },
     {
       "when": "2027-01-06",
       "event": "Conagra earnings (morning; Q&A at 9:30 a.m. ET)",
       "why": "Shows whether shoppers accept higher packaged-food prices or switch to cheaper brands.",
-      "source": "s19"
+      "source": "s26"
+    },
+    {
+      "when": "2027-01-08T13:30:00Z",
+      "event": "December jobs report",
+      "why": "The first of two big reports before the Fed's January meeting.",
+      "source": "s30"
+    },
+    {
+      "when": "2027-01-13T13:30:00Z",
+      "event": "December consumer prices (CPI)",
+      "why": "The November rate was 3.7%. This is the last CPI report before the Fed decides.",
+      "source": "s30"
     },
     {
       "when": "2027-01-27",
       "event": "Fed rate decision (meeting Jan. 26-27)",
       "why": "Traders lean strongly toward an increase, so holding steady would be the bigger surprise.",
-      "source": "s20"
+      "source": "s27"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "How major US stock indexes fared Thursday 12/24/2026",
-      "publisher": "Associated Press via myMotherLode",
+      "title": "Tanker hit by projectile off Saudi Arabia catches fire, UKMTO says",
+      "publisher": "Iran International",
       "type": "reporting",
-      "url": "https://mymotherlode.com/news/national/11414009/how-major-us-stock-indexes-fared-thursday-12-24-2026.html",
-      "publishedAt": null
+      "url": "https://www.iranintl.com/en/202612251455",
+      "publishedAt": "2026-12-25T15:20:00Z"
     },
     {
       "id": "s2",
-      "title": "Stock Market Today: December 24, 2026",
-      "publisher": "TheStreet Pro",
+      "title": "Iran reports 4 tanker explosions near Strait of Hormuz, blames naval mines",
+      "publisher": "ANI via Business Standard",
       "type": "reporting",
-      "url": "https://pro.thestreet.com/stock-market-today/2026-12-24",
-      "publishedAt": null
+      "url": "https://www.business-standard.com/world-news/iran-reports-4-tanker-explosions-near-strait-of-hormuz-blames-naval-mines-126122600041_1.html",
+      "publishedAt": "2026-12-26T02:08:00Z"
     },
     {
       "id": "s3",
-      "title": "Wall Street ends higher in shortened Christmas Eve session as trade truce lifts sentiment",
-      "publisher": "N Globe, citing Reuters",
+      "title": "Oil settles flat for the week even as Iran escalates ship attacks",
+      "publisher": "The National",
       "type": "reporting",
-      "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24",
-      "publishedAt": "2026-12-24T20:01:00Z"
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
+      "publishedAt": null
     },
     {
       "id": "s4",
-      "title": "Stock Market Today, December 24, 2026: US Stocks Close Higher on Christmas Eve",
-      "publisher": "StockTitan",
-      "type": "reporting",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026",
+      "title": "Explainer: How Mideast Gulf crude exports returned to pre-war levels",
+      "publisher": "Kpler",
+      "type": "data",
+      "url": "https://www.kpler.com/blog/explainer-how-mideast-gulf-crude-exports-returned-to-pre-war-levels",
       "publishedAt": null
     },
     {
       "id": "s5",
-      "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+      "title": "Holiday spending is up at a surprising pace despite economic pressures",
       "publisher": "Associated Press via PBS NewsHour",
       "type": "reporting",
-      "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
-      "publishedAt": "2026-12-24T19:51:30Z"
+      "url": "https://www.pbs.org/newshour/economy/holiday-spending-is-up-at-a-surprising-pace-despite-economic-pressures",
+      "publishedAt": "2026-12-22T18:24:00Z"
     },
     {
       "id": "s6",
-      "title": "China accuses US of 'weaponising' trade as Trump to sign chip export bill",
-      "publisher": "Al Jazeera",
-      "type": "reporting",
-      "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
-      "publishedAt": "2026-12-25T04:52:42Z"
+      "title": "Mastercard SpendingPulse: U.S. holiday retail sales rise 5.7% as tech spending surges",
+      "publisher": "Mastercard",
+      "type": "primary",
+      "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
+      "publishedAt": null
     },
     {
       "id": "s7",
-      "title": "Here's what's in the China chip curbs bill Donald Trump will sign",
-      "publisher": "ABC News (Australia)",
+      "title": "Christmas and New Year futures trading hours: when ES, oil, gold and FX close",
+      "publisher": "ForexLive via TradingView",
       "type": "reporting",
-      "url": "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620",
-      "publishedAt": "2026-12-25T02:45:00Z"
+      "url": "https://www.tradingview.com/news/forexlive:9c5965441094b:0-christmas-and-new-year-futures-trading-hours-when-es-oil-gold-and-fx-close/",
+      "publishedAt": null
     },
     {
       "id": "s8",
-      "title": "Rare earth stocks sank on the China truce, then closed higher. MP ended up 3.7%",
-      "publisher": "The Company Chronicle",
+      "title": "China warns of \"chaos\" if Trump signs chip exports bill",
+      "publisher": "Axios via Yahoo News",
       "type": "reporting",
-      "url": "https://thecompanychronicle.com/story/rare-earth-stocks-fall-then-close-higher-december-24-2026",
-      "publishedAt": "2026-12-24T21:50:00Z"
+      "url": "https://www.yahoo.com/news/politics/articles/china-warns-chaos-trump-signs-215218945.html",
+      "publishedAt": "2026-12-25T21:52:00Z"
     },
     {
       "id": "s9",
-      "title": "Shares fall in Japan and China after US stocks finish a second straight winning week",
-      "publisher": "Associated Press via KSAT",
+      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "publisher": "Reuters via Onmanorama",
       "type": "reporting",
-      "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
-      "publishedAt": null
+      "url": "https://www.onmanorama.com/news/world/2026/12/26/us-export-controls-microchip-legislation.html",
+      "publishedAt": "2026-12-26T02:03:00Z"
     },
     {
       "id": "s10",
-      "title": "Primary Mortgage Market Survey",
-      "publisher": "Freddie Mac",
-      "type": "primary",
-      "url": "https://www.freddiemac.com/pmms",
-      "publishedAt": "2026-12-24T17:00:00Z"
+      "title": "China considers rare earth export ban if US chip curbs bill becomes law",
+      "publisher": "StockAnalysis, citing Reuters and the IEA",
+      "type": "reporting",
+      "url": "https://stockanalysis.com/news/china-weighs-rare-earth-export-ban-chip-bill/",
+      "publishedAt": "2026-12-23T10:07:00Z"
     },
     {
       "id": "s11",
-      "title": "Daily Treasury par yield curve rates",
-      "publisher": "U.S. Department of the Treasury",
-      "type": "data",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-      "publishedAt": null
+      "title": "Three stocks supplied about 265 of the Nikkei's 370-point drop on year-low volume",
+      "publisher": "Nerosignal (Substack)",
+      "type": "commentary",
+      "url": "https://nerosignal.substack.com/p/three-stocks-supplied-about-265-of",
+      "publishedAt": "2026-12-25T08:21:25Z"
     },
     {
       "id": "s12",
-      "title": "Trump Says Fed Is America's 'Biggest Problem' As Traders Bet On A January Rate Hike",
-      "publisher": "Stocktwits via Yahoo Finance",
+      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "publisher": "Reuters via Onmanorama",
       "type": "reporting",
-      "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-fed-america-biggest-013142791.html",
-      "publishedAt": "2026-12-24T01:31:00Z"
+      "url": "https://www.onmanorama.com/news/world/2026/12/26/us-export-controls-microchip-legislation.html",
+      "publishedAt": "2026-12-26T02:03:00Z"
     },
     {
       "id": "s13",
-      "title": "Oil Ends Christmas Week Lower Amid Brisk Hormuz Shipments",
-      "publisher": "DTN Progressive Farmer",
+      "title": "Holiday spending is up at a surprising pace despite economic pressures",
+      "publisher": "Associated Press via PBS NewsHour",
       "type": "reporting",
-      "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/24/oil-ends-christmas-week-lower-amid",
-      "publishedAt": "2026-12-24T19:19:00Z"
+      "url": "https://www.pbs.org/newshour/economy/holiday-spending-is-up-at-a-surprising-pace-despite-economic-pressures",
+      "publishedAt": "2026-12-22T18:24:00Z"
     },
     {
       "id": "s14",
-      "title": "Oil barely moves as tankers are hit off Oman. US crude is still up 40% in 2026",
-      "publisher": "The Company Chronicle",
-      "type": "reporting",
-      "url": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026",
-      "publishedAt": "2026-12-24T23:33:00Z"
-    },
-    {
-      "id": "s15",
-      "title": "NYSE Group holiday and early closings calendar 2026 to 2028",
-      "publisher": "Intercontinental Exchange (NYSE)",
+      "title": "Mastercard SpendingPulse: U.S. holiday retail sales rise 5.7% as tech spending surges",
+      "publisher": "Mastercard",
       "type": "primary",
-      "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/",
+      "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
       "publishedAt": null
     },
     {
+      "id": "s15",
+      "title": "Consumer Price Index Summary, November 2026",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "type": "primary",
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "publishedAt": "2026-12-10T13:30:00Z"
+    },
+    {
       "id": "s16",
-      "title": "Weekly Event Calendar: 12/27/2026 - 12/31/2026",
-      "publisher": "Investrade",
-      "type": "reporting",
-      "url": "https://investrade.com/weekly-event-calendar-12-27-2026-12-31-2026/",
+      "title": "Will Santa Break His Cold Streak in 2026?",
+      "publisher": "The Motley Fool",
+      "type": "commentary",
+      "url": "https://www.fool.com/investing/2026/12/21/will-santa-break-his-cold-streak-in-2026-the-prospects-for-a-santa-claus-rally-are-better-than-ever-this-year/",
       "publishedAt": null
     },
     {
       "id": "s17",
-      "title": "December 2026 calendar",
-      "publisher": "Federal Reserve",
-      "type": "primary",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "title": "Santa Claus Rally: What It Is and What the Studies Found",
+      "publisher": "Tradicted, citing LPL Financial and academic studies",
+      "type": "commentary",
+      "url": "https://www.tradicted.com/learn/santa-claus-rally/",
       "publishedAt": null
     },
     {
       "id": "s18",
-      "title": "Fixed Income Market Close Recommendations for New Year's Day Holiday",
-      "publisher": "SIFMA",
-      "type": "primary",
-      "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-new-years-day-holiday-2026",
+      "title": "Tokyo Core Inflation Tops 3% but Falls Short of Forecasts",
+      "publisher": "FXBrokerTrust",
+      "type": "reporting",
+      "url": "https://www.fxbrokertrust.com/insights/tokyo-core-inflation-tops-3-but-falls-short-of-forecasts",
       "publishedAt": null
     },
     {
       "id": "s19",
-      "title": "Conagra Brands to Release Fiscal 2027 Second Quarter Earnings on January 6, 2027",
-      "publisher": "Conagra Brands via Placera",
-      "type": "primary",
-      "url": "https://www.placera.se/pressmeddelanden/conagra-brands-conagra-brands-to-release-fiscal-2027-second-quarter-earnings-on-january-6-2027-20261204",
-      "publishedAt": null
+      "title": "Crypto market December 26, 2026: Bitcoin at $49,300",
+      "publisher": "CryptoTicker",
+      "type": "reporting",
+      "url": "https://cryptoticker.io/en/crypto-market-december-26-2026/",
+      "publishedAt": "2026-12-26T08:14:53Z"
     },
     {
       "id": "s20",
-      "title": "FOMC meeting calendars, statements, and minutes",
-      "publisher": "Federal Reserve",
-      "type": "primary",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "publishedAt": null
+      "title": "SoftBank puts SB Energy IPO on hold with a $176 billion building bill still to fund",
+      "publisher": "The Company Chronicle, citing Bloomberg",
+      "type": "reporting",
+      "url": "https://thecompanychronicle.com/story/softbank-pauses-sb-energy-ipo-176-billion-december-25-2026",
+      "publishedAt": "2026-12-25T18:34:00Z"
     },
     {
       "id": "s21",
-      "title": "European Stocks Close Higher",
-      "publisher": "Trading Economics",
+      "title": "Avengers: Doomsday hits $519 million in 7 days, and Disney shares close at a one-year high",
+      "publisher": "The Company Chronicle",
       "type": "reporting",
-      "url": "https://tradingeconomics.com/euro-area/stock-market/news/612462",
-      "publishedAt": null
+      "url": "https://thecompanychronicle.com/story/avengers-doomsday-519-million-seven-days-disney-december-25-2026",
+      "publishedAt": "2026-12-25T23:58:00Z"
     },
     {
       "id": "s22",
-      "title": "The Fed Up Report: Closing Recap, Thursday December 24, 2026",
-      "publisher": "Dave Weisberger (Substack)",
-      "type": "commentary",
-      "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-ae8",
-      "publishedAt": null
+      "title": "Ford sued over 2 student deaths: it closed a 2023 exhaust review with no recall",
+      "publisher": "The Company Chronicle",
+      "type": "reporting",
+      "url": "https://thecompanychronicle.com/story/ford-sued-carbon-monoxide-deaths-2023-review-december-25-2026",
+      "publishedAt": "2026-12-25T21:50:00Z"
     },
     {
       "id": "s23",
-      "title": "Will Trump Sign the Chip Export Bill by 1 January 2027?",
-      "publisher": "Admiral Markets",
+      "title": "Will Santa Break His Cold Streak in 2026?",
+      "publisher": "The Motley Fool",
       "type": "commentary",
-      "url": "https://admiralmarkets.com/analytics/traders-blog/will-trump-sign-chip-export-bill",
+      "url": "https://www.fool.com/investing/2026/12/21/will-santa-break-his-cold-streak-in-2026-the-prospects-for-a-santa-claus-rally-are-better-than-ever-this-year/",
       "publishedAt": null
+    },
+    {
+      "id": "s24",
+      "title": "Santa Claus Rally: What It Is and What the Studies Found",
+      "publisher": "Tradicted, citing LPL Financial and academic studies",
+      "type": "commentary",
+      "url": "https://www.tradicted.com/learn/santa-claus-rally/",
+      "publishedAt": null
+    },
+    {
+      "id": "s25",
+      "title": "Consumer Price Index Summary, November 2026",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "type": "primary",
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "publishedAt": "2026-12-10T13:30:00Z"
+    },
+    {
+      "id": "s26",
+      "title": "Crypto market December 26, 2026: Bitcoin at $49,300",
+      "publisher": "CryptoTicker",
+      "type": "reporting",
+      "url": "https://cryptoticker.io/en/crypto-market-december-26-2026/",
+      "publishedAt": "2026-12-26T08:14:53Z"
+    },
+    {
+      "id": "s27",
+      "title": "SoftBank puts SB Energy IPO on hold with a $176 billion building bill still to fund",
+      "publisher": "The Company Chronicle, citing Bloomberg",
+      "type": "reporting",
+      "url": "https://thecompanychronicle.com/story/softbank-pauses-sb-energy-ipo-176-billion-december-25-2026",
+      "publishedAt": "2026-12-25T18:34:00Z"
+    },
+    {
+      "id": "s28",
+      "title": "Summary 12/28 - 1/1 (economic calendar with forecasts)",
+      "publisher": "ActionForex",
+      "type": "reporting",
+      "url": "https://actionforex.com/economic-calendar/665169-summary-12-28-1-1",
+      "publishedAt": null
+    },
+    {
+      "id": "s29",
+      "title": "US China Trade Truce Extended; Beijing Tariff Waivers Face December 31 Cutoff",
+      "publisher": "Tech Times",
+      "type": "reporting",
+      "url": "https://www.techtimes.com/articles/332990/20261225/us-china-trade-truce-extended-beijing-tariff-waivers-face-december-31-cutoff.htm",
+      "publishedAt": "2026-12-25T10:45:00Z"
+    },
+    {
+      "id": "s30",
+      "title": "Release schedule, January 2027",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "type": "primary",
+      "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+      "publishedAt": null
+    },
+    {
+      "id": "s31",
+      "title": "Tanker hit by projectile off Saudi Arabia catches fire, UKMTO says",
+      "publisher": "Iran International",
+      "type": "reporting",
+      "url": "https://www.iranintl.com/en/202612251455",
+      "publishedAt": "2026-12-25T15:20:00Z"
+    },
+    {
+      "id": "s32",
+      "title": "Three stocks supplied about 265 of the Nikkei's 370-point drop on year-low volume",
+      "publisher": "Nerosignal (Substack)",
+      "type": "commentary",
+      "url": "https://nerosignal.substack.com/p/three-stocks-supplied-about-265-of",
+      "publishedAt": "2026-12-25T08:21:25Z"
     }
   ],
   "teach": [
     "catalysts",
-    "rotation",
-    "yields"
+    "rotation"
   ]
 }
