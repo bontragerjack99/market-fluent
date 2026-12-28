@@ -1,0 +1,427 @@
+{
+  "meta": {
+    "mode": "live",
+    "kind": "week-ahead",
+    "generatedAt": "2026-12-28T12:44:25Z",
+    "generator": "claude-daily-task",
+    "coversFrom": "2026-12-24T18:00:00Z",
+    "coversTo": "2027-01-01T21:00:00Z",
+    "status": "ok",
+    "message": "Week-ahead preview for Dec. 28 to Jan. 1. Closing numbers are from Thursday, Dec. 24, the last session. Our 1W column goes back five sessions, to Dec. 17. The official dollar series is as of Dec. 18 and WTI as of Dec. 22. Premarket prices are news reports with times, not closes. Correction: several sources in Saturday's briefing were linked to the wrong items, including the Fed minutes, Treasury auctions and market holiday. Today's links replace those three."
+  },
+  "headline": "Chip law takes effect Friday and Fed minutes land Wednesday, after a U.S. strike on Cuba overnight",
+  "summary": [
+    "Markets go into the last week of 2026 on a strong run. Over the five sessions to Thursday, Dec. 24, SPY rose 2.93%, all 11 sectors gained and the [[vix|VIX]] fell 5.56 points to 14.82. The 10-year [[treasury-yield|Treasury yield]] is still high at 5.04%. Over three months SPY is down 4.03%, with Tech (XLK) the main drag at -14.63%.",
+    "Two things happened while U.S. stocks were closed. On Sunday Trump reversed himself and said he will not sign the chip [[export-controls|export]] bill, but will let it become law on Friday. Then at 2 a.m. ET today the U.S. struck military targets in Havana, Cuba. At 6:41 a.m. ET, S&P 500 [[futures-contract|futures]] were down 0.55% and Nasdaq 100 futures 1.01%. Those are early prices in thin trading, not results.",
+    "The main scheduled event is Wednesday at 2 p.m. ET, when the Fed publishes its [[fomc-minutes|minutes]] from the Dec. 8-9 meeting. The vote to raise rates was 12-0, so the open question is how many officials want more increases in 2027. Traders already put the odds of a January increase at about 85% (CME, Dec. 23), so doubts would surprise them more than firmness.",
+    "The Treasury also sells $183 billion of notes today and Tuesday. A [[treasury-auction|Treasury auction]] shows what yield investors demand to lend to the government. Stocks trade a full day Thursday, bonds close early, and both are shut Friday. No large company in our data is due to report this week."
+  ],
+  "byAsset": [
+    {
+      "asset": "U.S. stocks",
+      "text": "Five sessions to Dec. 24: SPY +2.93%, Nasdaq +3.14%, Dow +3.20%, small caps (IWM) +1.19%. This week's tests are the chip law, any reply from China or Cuba, and Wednesday's Fed minutes."
+    },
+    {
+      "asset": "International",
+      "text": "Asia mostly fell Monday: Japan's Nikkei 225 lost 0.49% and Hong Kong's Hang Seng 1.38% (TipRanks), while South Korea fell about 2% (Bloomberg). China's December factory survey comes Wednesday at 8:30 p.m. ET."
+    },
+    {
+      "asset": "Bonds and yields",
+      "text": "The 10-year was 5.04% and the 2-year 4.85% on Dec. 24, up 5 and 4 bp over five sessions. Bloomberg had the 10-year little changed near 5.02% this morning. Note auctions today and Tuesday, then the Fed minutes, could move yields."
+    },
+    {
+      "asset": "Currencies",
+      "text": "The official broad dollar index was 125.88 on Dec. 18. Early today the dollar rose to 162.73 yen, the yen's weakest since July, and the euro slipped to $1.0683 (Bloomberg, 6 a.m. ET). The Fed minutes are the main scheduled event."
+    },
+    {
+      "asset": "Commodities",
+      "text": "Oil barely moved on the Cuba news. Around 6:27 a.m. ET, March Brent was $88.72 and February U.S. crude $81.29. Gold (GLD) is down 1.99% over five sessions and fell about 1% more early today. U.S. oil inventories are due Wednesday."
+    },
+    {
+      "asset": "Volatility",
+      "text": "The VIX closed at 14.82 on Dec. 24, before both weekend stories. A low reading then does not mean investors have judged this news to be harmless. Today's close will be the first useful one."
+    },
+    {
+      "asset": "Crypto",
+      "text": "Bitcoin was about $48,150 at 6 a.m. ET, down 3% (Bloomberg). It trades all weekend, so it often reacts to news before stocks can. We found no major scheduled crypto event this week."
+    }
+  ],
+  "takeaways": [
+    {
+      "id": "t1",
+      "title": "The chip bill will become law without Trump's signature",
+      "confidence": "uncertain",
+      "reported": "Trump said Sunday the bill \"does serious damage to our relationship with China\" but that he will let it take effect. AP gives the date as Jan. 1. It bars sales of Nvidia's Blackwell chips to China. China's foreign ministry promised \"resolute countermeasures\" today and named none.",
+      "marketDid": "No U.S. stock session has happened since. As of Dec. 24, Tech (XLK) was up 1.26% over five sessions, against 2.93% for SPY. Before the open today, Nvidia was down 2.7% and Micron 3.3%, while rare earth miner MP Materials was up 3.1% (Reuters).",
+      "relationship": "The pattern fits the news. Chip stocks fell more than the market, and miners outside China rose, which makes sense if China limits its own rare earth exports. Futures were already lower Sunday evening, hours before the Cuba strike.",
+      "uncertain": "Trump said Thursday he would sign, so the law itself was largely expected. We cannot tell how much of today's drop reflects the law, his harsher words about China, or fear of Beijing's reply.",
+      "counterpoints": [
+        "The trade truce was extended to July 10, which gives both sides a reason to limit the damage.",
+        "Less powerful chips can still be licensed for China, so this is not a full ban."
+      ],
+      "wouldChange": "A formal Chinese export rule, or a last-minute veto. If chip stocks recover while the news is unchanged, the early drop was probably thin trading.",
+      "whyMatters": "A client with an S&P 500 fund owns a lot of chip stocks, often without knowing it. A policy decision can reach a \"diversified\" portfolio through a few very large companies.",
+      "sources": [
+        "s1",
+        "s3",
+        "s4",
+        "s5",
+        "s7",
+        "s11"
+      ],
+      "learn": "catalysts"
+    },
+    {
+      "id": "t2",
+      "title": "The U.S. struck Cuba, and markets have reacted calmly so far",
+      "confidence": "uncertain",
+      "reported": "F-35 jets hit military sites in Havana at 2 a.m. ET, CBS News reported. U.S. officials called it limited and said no more strikes are planned. Cuba's president reported one injury and called it \"completely unjustified.\" Trump warned of a stronger attack if Cuba responds.",
+      "marketDid": "There are no closing prices yet. The last VIX close, 14.82 on Dec. 24, came before the strike. Early today Delta and American fell 1.5% and the big cruise lines more than 2% (Investing.com). Oil was up less than 1%.",
+      "relationship": "The clearest reaction is in businesses close to the event. U.S. airlines were barred from Cuban-managed airspace until 2 p.m. ET. Oil's small move suggests traders do not see a threat to supply. Gold, often a safe haven, fell about 1%, which is not what a broad panic looks like.",
+      "uncertain": "Many traders are away, so a calm reaction may only mean few people have acted. Cuba's response is unknown.",
+      "counterpoints": [
+        "A Bloomberg strategist argued that low holiday trading could lead to a delayed overreaction.",
+        "Airlines and cruise lines are also sensitive to fuel costs and the wider market, so not all of their drop is about Cuba."
+      ],
+      "wouldChange": "Cuban retaliation, further U.S. strikes, or longer flight limits.",
+      "whyMatters": "Clients often call after news like this. A good first question is \"which company's earnings does this change?\" For most diversified portfolios, the honest answer today is that we do not know of a large effect.",
+      "sources": [
+        "s1",
+        "s2",
+        "s6",
+        "s8",
+        "s9"
+      ],
+      "learn": "vix"
+    }
+  ],
+  "sectorNews": {
+    "tech": [
+      {
+        "text": "The Philadelphia Semiconductor Index fell 4.4% in the week to Dec. 24 while the S&P 500 rose 1.8%, according to Plus500. Chip stocks were already weak before Sunday's news.",
+        "sources": [
+          "s11"
+        ]
+      }
+    ],
+    "mat": [
+      {
+        "text": "Rare earth stocks rose before the open: MP Materials 3.1%, USA Rare Earth 9.1% and Critical Metals 10.5%. China has not announced any limits, so this is a bet on what it might do.",
+        "sources": [
+          "s1"
+        ]
+      }
+    ],
+    "indust": [
+      {
+        "text": "Delta and American fell 1.5% and United 1.1% before the open after the Cuba strike. American canceled all 24 of its Cuba flights scheduled for today.",
+        "sources": [
+          "s8",
+          "s9"
+        ]
+      }
+    ],
+    "discr": [
+      {
+        "text": "Royal Caribbean, Carnival and Norwegian each fell more than 2% before the open. Watch for route changes, which would be a real business effect rather than a first reaction.",
+        "sources": [
+          "s8"
+        ]
+      }
+    ],
+    "energy": [
+      {
+        "text": "Iran said today it will not talk with the U.S. unless sanctions and the naval blockade end. Energy (XLE) is up 5.78% over five sessions, so this week tests whether that gain lasts.",
+        "sources": [
+          "s10"
+        ]
+      }
+    ]
+  },
+  "watchNext": [
+    {
+      "when": "2026-12-28T13:30:00Z",
+      "event": "Goods trade balance for November (advance estimate)",
+      "why": "How much more the U.S. imports than exports in goods. Forecasts are for a gap of about $146 billion, down from $149.5 billion. A much wider gap would tend to lower estimates of fourth-quarter growth.",
+      "source": "s14"
+    },
+    {
+      "when": "2026-12-28T14:30:00Z",
+      "event": "U.S. stock trading resumes at 9:30 a.m. ET",
+      "why": "The first session since the chip decision and the Cuba strike. Compare Tech (XLK) with the equal-weight fund (RSP) to see whether losses are broad or mostly in chips.",
+      "source": "s23"
+    },
+    {
+      "when": "2026-12-28T16:30:00Z",
+      "event": "Treasury sells 2-year notes ($69 billion); 5-year notes ($70 billion) follow at 1:00 p.m. ET",
+      "why": "Last month's 2-year sale drew bids for 2.65 times the amount offered. Clearly weaker demand could push yields up, though many buyers are away this week.",
+      "source": "s17"
+    },
+    {
+      "when": "2026-12-29T14:00:00Z",
+      "event": "Home price indexes for October (Case-Shiller and FHFA)",
+      "why": "They show whether high mortgage rates are slowing price growth. The data is two months old, so it rarely moves the whole market.",
+      "source": "s19"
+    },
+    {
+      "when": "2026-12-29T18:00:00Z",
+      "event": "Treasury auction of 7-year notes ($44 billion)",
+      "why": "The last note sale of the year. November's drew bids for 2.43 times the amount offered.",
+      "source": "s18"
+    },
+    {
+      "when": "2026-12-30T14:45:00Z",
+      "event": "Chicago PMI for December",
+      "why": "A survey of Chicago-area businesses. Forecasts are 56.1 to 56.6, down from 57.4. A reading below 50 would mean activity is shrinking and would be a real surprise.",
+      "source": "s16"
+    },
+    {
+      "when": "2026-12-30T15:30:00Z",
+      "event": "Weekly U.S. crude oil inventories",
+      "why": "Shows whether oil in storage is rising or falling. A large drop would suggest tighter supply, but one holiday week can mislead.",
+      "source": "s20"
+    },
+    {
+      "when": "2026-12-30T19:00:00Z",
+      "event": "Minutes of the Fed's Dec. 8-9 meeting",
+      "why": "Look for how many officials favored more rate increases: \"most\" is stronger than \"some.\" With January odds near 85%, signs of hesitation would be the bigger surprise.",
+      "source": "s13"
+    },
+    {
+      "when": "2026-12-31T01:30:00Z",
+      "event": "China's December factory and services surveys (Wednesday, 8:30 p.m. ET)",
+      "why": "The factory forecast is 49.3 to 49.4, against 49.4 in November. Below 50 means shrinking activity, so a reading above 50 would be a positive surprise.",
+      "source": "s16"
+    },
+    {
+      "when": "2026-12-31T13:30:00Z",
+      "event": "Weekly jobless claims",
+      "why": "Forecasts are 185,000 to 189,000, up from 181,000. All are low. Holidays distort this number, so wait for several weeks before calling a jump a trend.",
+      "source": "s16"
+    },
+    {
+      "when": "2026-12-31T19:00:00Z",
+      "event": "Bond market's recommended early close, 2:00 p.m. ET",
+      "why": "The NYSE lists no early close for stocks, so stocks keep trading for two hours after bonds stop.",
+      "source": "s22"
+    },
+    {
+      "when": "2026-12-31",
+      "event": "China's tariff waivers for some U.S. goods are due to expire",
+      "why": "No extension had been announced as of Dec. 24. Letting them lapse would be one way for China to respond without a new rule.",
+      "source": "s24"
+    },
+    {
+      "when": "2027-01-01",
+      "event": "U.S. markets closed for New Year's Day",
+      "why": "Also the day the chip export bill becomes law, according to AP. Stocks cannot react until Monday, Jan. 4.",
+      "source": "s23"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
+      "publisher": "Reuters via Investing.com",
+      "type": "reporting",
+      "url": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
+      "publishedAt": "2026-12-28T10:53:00Z"
+    },
+    {
+      "id": "s2",
+      "title": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap",
+      "publisher": "Bloomberg via SWI swissinfo.ch",
+      "type": "reporting",
+      "url": "https://www.swissinfo.ch/eng/us-stock-futures-dip-on-chip-concerns,-oil-slips:-markets-wrap/92602665",
+      "publishedAt": null
+    },
+    {
+      "id": "s3",
+      "title": "Trump says he won't sign chips export control bill but it will become law without him",
+      "publisher": "Associated Press via WRAL",
+      "type": "reporting",
+      "url": "https://www.wral.com/news/ap/c71d4-trump-says-he-won-t-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
+      "publishedAt": "2026-12-27T21:58:10Z"
+    },
+    {
+      "id": "s4",
+      "title": "Trump won't sign China chip export bill but will let it become law",
+      "publisher": "StockAnalysis",
+      "type": "reporting",
+      "url": "https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/",
+      "publishedAt": "2026-12-27T22:50:00Z"
+    },
+    {
+      "id": "s5",
+      "title": "Trump refuses to sign the AI chip bill but will let it become law",
+      "publisher": "The Next Web",
+      "type": "reporting",
+      "url": "https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan",
+      "publishedAt": null
+    },
+    {
+      "id": "s6",
+      "title": "U.S. military launches strikes against Cuba following weeks of anticipated action",
+      "publisher": "CBS News",
+      "type": "reporting",
+      "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+      "publishedAt": "2026-12-28T07:17:00Z"
+    },
+    {
+      "id": "s7",
+      "title": "U.S. stock futures dip as Trump lets China AI chip bill become law",
+      "publisher": "Investing.com",
+      "type": "reporting",
+      "url": "https://ca.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5029216",
+      "publishedAt": null
+    },
+    {
+      "id": "s8",
+      "title": "Airline, cruise stocks fall premarket after U.S. attacks Cuba",
+      "publisher": "Investing.com",
+      "type": "reporting",
+      "url": "https://www.investing.com/news/stock-market-news/airline-cruise-stocks-fall-premarket-after-us-attacks-cuba-5104302",
+      "publishedAt": "2026-12-28T09:56:00Z"
+    },
+    {
+      "id": "s9",
+      "title": "US strikes Havana with F-35s; FAA bars US flights from Cuban airspace",
+      "publisher": "The Company Chronicle",
+      "type": "reporting",
+      "url": "https://thecompanychronicle.com/story/us-strikes-cuba-havana-oil-gold-futures-december-28-2026",
+      "publishedAt": null
+    },
+    {
+      "id": "s10",
+      "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
+      "publisher": "Reuters via Yahoo News Canada",
+      "type": "reporting",
+      "url": "https://ca.news.yahoo.com/iran-says-no-talks-us-102211908.html",
+      "publishedAt": "2026-12-28T10:22:00Z"
+    },
+    {
+      "id": "s11",
+      "title": "28 Dec Week Ahead: US Chip Export Law, China's Response & Fed Minutes",
+      "publisher": "Plus500",
+      "type": "commentary",
+      "url": "https://us.plus500.com/en/newsandmarketinsights/28-december-week-ahead-us-chip-export-law-china-fed-minutes",
+      "publishedAt": null
+    },
+    {
+      "id": "s12",
+      "title": "Federal Reserve issues FOMC statement, December 9, 2026",
+      "publisher": "Federal Reserve",
+      "type": "primary",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?newTab=1",
+      "publishedAt": null
+    },
+    {
+      "id": "s13",
+      "title": "December 2026 calendar",
+      "publisher": "Federal Reserve",
+      "type": "primary",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "publishedAt": null
+    },
+    {
+      "id": "s14",
+      "title": "Foreign Trade: Press Release Schedule",
+      "publisher": "U.S. Census Bureau",
+      "type": "primary",
+      "url": "https://www.census.gov/foreign-trade/schedule.html",
+      "publishedAt": null
+    },
+    {
+      "id": "s15",
+      "title": "Advance Economic Indicators Report, October 2026",
+      "publisher": "U.S. Census Bureau",
+      "type": "primary",
+      "url": "https://www.census.gov/econ/indicators/2026/advance_report2610.pdf",
+      "publishedAt": null
+    },
+    {
+      "id": "s16",
+      "title": "Summary 12/28 - 1/1 (economic calendar with forecasts)",
+      "publisher": "ActionForex",
+      "type": "reporting",
+      "url": "https://actionforex.com/economic-calendar/665169-summary-12-28-1-1",
+      "publishedAt": null
+    },
+    {
+      "id": "s17",
+      "title": "Treasury Auction Schedule: Dec 2026 to Mar 2027 Dates and Results",
+      "publisher": "Crowdfunded Wealth",
+      "type": "data",
+      "url": "https://www.crowdfundedwealth.com/articles/treasury-auction-schedule-december-2026-q1-2027-t-bills-notes-results",
+      "publishedAt": null
+    },
+    {
+      "id": "s18",
+      "title": "US Treasury auction schedule and results",
+      "publisher": "SafeRate",
+      "type": "data",
+      "url": "https://saferate.com/treasury/auctions",
+      "publishedAt": null
+    },
+    {
+      "id": "s19",
+      "title": "Weekly Event Calendar: 12/27/2026 - 12/31/2026",
+      "publisher": "Investrade",
+      "type": "data",
+      "url": "https://investrade.com/weekly-event-calendar-12-27-2026-12-31-2026/",
+      "publishedAt": null
+    },
+    {
+      "id": "s20",
+      "title": "Weekly Petroleum Status Report release schedule",
+      "publisher": "U.S. Energy Information Administration",
+      "type": "primary",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php",
+      "publishedAt": null
+    },
+    {
+      "id": "s21",
+      "title": "Global Macro Week Ahead: Dec. 28, 2026-Jan. 1, 2027",
+      "publisher": "Official Analysis (Substack)",
+      "type": "commentary",
+      "url": "https://analysisofficial.substack.com/p/global-macro-week-ahead-dec-28-2026jan",
+      "publishedAt": null
+    },
+    {
+      "id": "s22",
+      "title": "Fixed Income Market Close Recommendations for New Year's Day Holiday",
+      "publisher": "SIFMA",
+      "type": "primary",
+      "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-new-years-day-holiday-2026",
+      "publishedAt": null
+    },
+    {
+      "id": "s23",
+      "title": "NYSE Group holiday and early closings calendar, 2026 to 2028",
+      "publisher": "Intercontinental Exchange",
+      "type": "primary",
+      "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/",
+      "publishedAt": null
+    },
+    {
+      "id": "s24",
+      "title": "US China Trade Truce Extended; Beijing Tariff Waivers Face December 31 Cutoff",
+      "publisher": "Tech Times",
+      "type": "reporting",
+      "url": "https://www.techtimes.com/articles/332990/20261225/us-china-trade-truce-extended-beijing-tariff-waivers-face-december-31-cutoff.htm",
+      "publishedAt": "2026-12-25T10:45:00Z"
+    },
+    {
+      "id": "s25",
+      "title": "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump's Chip Bill Reversal",
+      "publisher": "TipRanks",
+      "type": "reporting",
+      "url": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins",
+      "publishedAt": null
+    }
+  ],
+  "teach": [
+    "catalysts",
+    "yields"
+  ]
+}

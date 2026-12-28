@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T12:44:40Z",
+    "generatedAt": "2026-12-28T12:44:25Z",
     "generator": "claude-daily-task"
   },
   "terms": [
@@ -328,6 +328,45 @@
         "lookback-period"
       ],
       "addedOn": "2026-12-26"
+    },
+    {
+      "id": "fomc-minutes",
+      "term": "Fed minutes",
+      "short": "A written summary of what Fed officials discussed at a rate meeting, published three weeks later.",
+      "long": "The minutes explain the debate behind a decision that was announced on the day of the meeting. They use words such as \"most,\" \"several\" and \"a few\" to show how widely a view was shared, without naming anyone. They can be out of date, because new data often arrives in between.",
+      "example": "The Fed voted 12-0 on Dec. 9, 2026 to raise rates to 4%-4.25%. The minutes, due Dec. 30, can show whether officials who agreed on that step disagree about the next one.",
+      "related": [
+        "fed",
+        "fed-funds",
+        "inflation"
+      ],
+      "addedOn": "2026-12-28"
+    },
+    {
+      "id": "treasury-auction",
+      "term": "Treasury auction",
+      "short": "A sale in which the U.S. government borrows by letting investors bid on new bills, notes or bonds.",
+      "long": "Bids set the yield the government pays. The bid-to-cover ratio compares the total bids with the amount for sale, so a higher number means stronger demand. When demand is weak, the government has to pay a higher yield, and other yields can rise too.",
+      "example": "A $69 billion sale with a bid-to-cover ratio of 2.65 drew about $183 billion of bids.",
+      "related": [
+        "treasury-yield",
+        "bond-price",
+        "spread"
+      ],
+      "addedOn": "2026-12-28"
+    },
+    {
+      "id": "pmi",
+      "term": "Purchasing managers' index (PMI)",
+      "short": "A monthly survey that shows whether business activity is growing or shrinking.",
+      "long": "Companies report whether things like orders and output rose or fell from the month before. A reading above 50 means more firms saw growth than decline, and below 50 means the opposite. It arrives early, but it measures how widespread changes are, not how large.",
+      "example": "A drop from 57.4 to 56.1 means growth was slightly less widespread. It does not mean activity shrank, because the reading is still above 50.",
+      "related": [
+        "gdp",
+        "durable-goods",
+        "consensus"
+      ],
+      "addedOn": "2026-12-28"
     }
   ]
 }
