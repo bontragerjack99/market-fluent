@@ -1,9 +1,10 @@
 {
  "meta": {
   "mode": "live",
-  "generatedAt": "2026-12-29T11:37:43.688Z",
+  "generatedAt": "2026-12-29T22:18:47.692Z",
   "generator": "scripts/fetch-market.mjs",
-  "status": "ok"
+  "status": "partial",
+  "message": "Some sources failed: fin: We have detected your API key as *** and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly remove all daily rate limits.; kept last good value from 2026-12-28T21:00:00.000Z; health: Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-second burst limit, and instantly unlock all premium endpoints; kept last good value from 2026-12-28T21:00:00.000Z; discr: Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-second burst limit, and instantly unlock all premium endpoints; kept last good value from 2026-12-28T21:00:00.000Z; staples: Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-second burst limit, and instantly unlock all premium endpoints; kept last good value from 2026-12-28T21:00:00.000Z; energy: Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-second burst limit, and instantly unlock all premium endpoints; kept last good value from 2026-12-28T21:00:00.000Z; indust: Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-second burst limit, and instantly unlock all premium endpoints; kept last good value from 2026-12-28T21:00:00.000Z; mat: Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-second burst limit, and instantly unlock all premium endpoints; kept last good value from 2026-12-28T21:00:00.000Z; util: Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-second burst limit, and instantly unlock all premium endpoints; kept last good value from 2026-12-28T21:00:00.000Z; re: Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-second burst limit, and instantly unlock all premium endpoints; kept last good value from 2026-12-28T21:00:00.000Z; comm: Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-second burst limit, and instantly unlock all premium endpoints; kept last good value from 2026-12-28T21:00:00.000Z"
  },
  "indicators": [
   {
@@ -12,11 +13,11 @@
    "group": "equities",
    "unit": "USD per share",
    "term": "index",
-   "value": 738.58,
-   "change": -0.22,
+   "value": 736.27,
+   "change": -0.31,
    "changeKind": "pct",
-   "week": 1.54,
-   "asOf": "2026-12-28T21:00:00.000Z",
+   "week": 0.65,
+   "asOf": "2026-12-29T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
@@ -25,8 +26,8 @@
    "decimals": 2,
    "proxy": "SPY ETF used because FRED publishes the S&P 500 index level a day late.",
    "index": {
-    "value": 7430.93,
-    "asOf": "2026-12-24T21:00:00.000Z",
+    "value": 7418.97,
+    "asOf": "2026-12-28T21:00:00.000Z",
     "source": {
      "name": "FRED (St. Louis Fed)",
      "url": "https://fred.stlouisfed.org/series/SP500"
@@ -76,11 +77,11 @@
    "unit": "USD per share",
    "term": "small-cap",
    "proxy": "IWM ETF price used as a proxy for the Russell 2000 index.",
-   "value": 267.21,
-   "change": -0.32,
+   "value": 266.58,
+   "change": -0.24,
    "changeKind": "pct",
-   "week": 0.15,
-   "asOf": "2026-12-28T21:00:00.000Z",
+   "week": -0.38,
+   "asOf": "2026-12-29T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
@@ -94,11 +95,11 @@
    "group": "rates",
    "unit": "percent",
    "term": "treasury-yield",
-   "value": 5.04,
-   "change": 0,
+   "value": 5.07,
+   "change": 3,
    "changeKind": "bp",
-   "week": 6,
-   "asOf": "2026-12-28T21:00:00.000Z",
+   "week": 5,
+   "asOf": "2026-12-29T21:00:00.000Z",
    "dataType": "official",
    "source": {
     "name": "U.S. Treasury (daily par yield curve)",
@@ -115,8 +116,8 @@
    "value": 4.85,
    "change": 0,
    "changeKind": "bp",
-   "week": 4,
-   "asOf": "2026-12-28T21:00:00.000Z",
+   "week": -1,
+   "asOf": "2026-12-29T21:00:00.000Z",
    "dataType": "official",
    "source": {
     "name": "U.S. Treasury (daily par yield curve)",
@@ -130,11 +131,11 @@
    "group": "rates",
    "unit": "percentage points",
    "term": "yield-curve",
-   "value": 0.19,
-   "change": 0,
+   "value": 0.22,
+   "change": 3,
    "changeKind": "bp",
-   "week": 2,
-   "asOf": "2026-12-28T21:00:00.000Z",
+   "week": 6,
+   "asOf": "2026-12-29T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "FRED (St. Louis Fed)",
@@ -185,11 +186,11 @@
    "unit": "USD per share",
    "term": "commodity",
    "proxy": "GLD ETF price used as a proxy for gold. Free sources do not offer a spot gold price.",
-   "value": 329.02,
-   "change": -1.03,
+   "value": 324.24,
+   "change": -1.45,
    "changeKind": "pct",
-   "week": -1.49,
-   "asOf": "2026-12-28T21:00:00.000Z",
+   "week": -2.13,
+   "asOf": "2026-12-29T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
@@ -210,8 +211,8 @@
    "asOf": "2026-12-28T21:00:00.000Z",
    "dataType": "eod",
    "source": {
-    "name": "Cboe (VIX daily history)",
-    "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/"
+    "name": "FRED (St. Louis Fed)",
+    "url": "https://fred.stlouisfed.org/series/VIXCLS"
    },
    "decimals": 2
   }
@@ -220,12 +221,12 @@
   "etf": "SPY",
   "label": "S&P 500 (SPY)",
   "returns": {
-   "1D": -0.22,
-   "1W": 1.54,
-   "1M": 3.05,
-   "3M": -3.53
+   "1D": -0.31,
+   "1W": 0.65,
+   "1M": 1.09,
+   "3M": -3.65
   },
-  "asOf": "2026-12-28T21:00:00.000Z",
+  "asOf": "2026-12-29T21:00:00.000Z",
   "dataType": "eod",
   "source": {
    "name": "Alpha Vantage (end-of-day)",
@@ -236,12 +237,12 @@
   "etf": "RSP",
   "label": "S&P 500 Equal Weight (RSP)",
   "returns": {
-   "1D": -0.06,
-   "1W": 1.25,
-   "1M": 0.92,
-   "3M": 3.8
+   "1D": -0.16,
+   "1W": 1.21,
+   "1M": -0.46,
+   "3M": 3.76
   },
-  "asOf": "2026-12-28T21:00:00.000Z",
+  "asOf": "2026-12-29T21:00:00.000Z",
   "dataType": "eod",
   "source": {
    "name": "Alpha Vantage (end-of-day)",
@@ -253,12 +254,12 @@
    "id": "tech",
    "etf": "XLK",
    "returns": {
-    "1D": -0.13,
-    "1W": -0.55,
-    "1M": 7.41,
-    "3M": -13.98
+    "1D": -0.62,
+    "1W": -1.36,
+    "1M": 3.84,
+    "3M": -14.5
    },
-   "asOf": "2026-12-28T21:00:00.000Z",
+   "asOf": "2026-12-29T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
@@ -275,7 +276,7 @@
     "3M": 3.3
    },
    "asOf": "2026-12-28T21:00:00.000Z",
-   "dataType": "eod",
+   "dataType": "cached",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
     "url": "https://www.alphavantage.co/"
@@ -291,7 +292,7 @@
     "3M": 5.89
    },
    "asOf": "2026-12-28T21:00:00.000Z",
-   "dataType": "eod",
+   "dataType": "cached",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
     "url": "https://www.alphavantage.co/"
@@ -307,7 +308,7 @@
     "3M": 8.72
    },
    "asOf": "2026-12-28T21:00:00.000Z",
-   "dataType": "eod",
+   "dataType": "cached",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
     "url": "https://www.alphavantage.co/"
@@ -323,7 +324,7 @@
     "3M": 8.52
    },
    "asOf": "2026-12-28T21:00:00.000Z",
-   "dataType": "eod",
+   "dataType": "cached",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
     "url": "https://www.alphavantage.co/"
@@ -339,7 +340,7 @@
     "3M": 0.32
    },
    "asOf": "2026-12-28T21:00:00.000Z",
-   "dataType": "eod",
+   "dataType": "cached",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
     "url": "https://www.alphavantage.co/"
@@ -355,7 +356,7 @@
     "3M": 0.52
    },
    "asOf": "2026-12-28T21:00:00.000Z",
-   "dataType": "eod",
+   "dataType": "cached",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
     "url": "https://www.alphavantage.co/"
@@ -371,7 +372,7 @@
     "3M": 0.81
    },
    "asOf": "2026-12-28T21:00:00.000Z",
-   "dataType": "eod",
+   "dataType": "cached",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
     "url": "https://www.alphavantage.co/"
@@ -387,7 +388,7 @@
     "3M": 11.16
    },
    "asOf": "2026-12-28T21:00:00.000Z",
-   "dataType": "eod",
+   "dataType": "cached",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
     "url": "https://www.alphavantage.co/"
@@ -403,7 +404,7 @@
     "3M": 9.26
    },
    "asOf": "2026-12-28T21:00:00.000Z",
-   "dataType": "eod",
+   "dataType": "cached",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
     "url": "https://www.alphavantage.co/"
@@ -419,7 +420,7 @@
     "3M": 5.23
    },
    "asOf": "2026-12-28T21:00:00.000Z",
-   "dataType": "eod",
+   "dataType": "cached",
    "source": {
     "name": "Alpha Vantage (end-of-day)",
     "url": "https://www.alphavantage.co/"
