@@ -367,6 +367,32 @@
         "consensus"
       ],
       "addedOn": "2026-12-28"
+    },
+    {
+      "id": "bid-to-cover",
+      "term": "Bid-to-cover ratio",
+      "short": "How many dollars of bids an auction received for each dollar of bonds sold.",
+      "long": "Divide the total bids by the amount sold. A higher number means stronger demand. Compare it with recent auctions of the same type of note, because what counts as normal differs between a 2-year and a 7-year.",
+      "example": "On Dec. 28, 2026, investors bid $170.7 billion for $69 billion of 2-year notes. That is a ratio of 2.47, down from 2.65 a month earlier.",
+      "related": [
+        "treasury-auction",
+        "treasury-yield",
+        "bond-price"
+      ],
+      "addedOn": "2026-12-29"
+    },
+    {
+      "id": "trade-deficit",
+      "term": "Trade deficit",
+      "short": "The amount by which a country's imports are larger than its exports.",
+      "long": "It can cover goods only, or goods and services together, so check which one a headline uses. A larger deficit is not automatically bad. It can mean strong spending or investment at home, or it can mean weaker sales abroad.",
+      "example": "In November 2026 the U.S. imported $373.6 billion of goods and exported $210.9 billion, a goods deficit of $162.7 billion.",
+      "related": [
+        "gdp",
+        "dollar-index",
+        "capex"
+      ],
+      "addedOn": "2026-12-29"
     }
   ]
 }

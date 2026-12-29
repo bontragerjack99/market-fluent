@@ -1,44 +1,44 @@
 {
   "meta": {
     "mode": "live",
-    "generatedAt": "2026-12-28T12:44:25Z",
+    "generatedAt": "2026-12-29T12:44:39Z",
     "generator": "claude-daily-task",
     "status": "ok"
   },
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "questions": [
     {
-      "q": "Traders see about an 85% chance of a January rate increase. Which line in Wednesday's Fed minutes would surprise them most?",
+      "q": "On Monday SPY fell 0.22% but the equal-weight fund (RSP) fell only 0.06%. What does that suggest?",
       "choices": [
-        "\"Most officials expected further increases\"",
-        "\"Several officials favored a pause to see more data\"",
-        "\"Officials agreed inflation remains too high\""
+        "Most of the 500 companies fell sharply",
+        "The largest companies did more of the damage",
+        "Small companies outside the index caused the drop"
       ],
       "answer": 1,
-      "why": "Markets move most on what they do not already expect. More increases and high inflation are widely expected, so clear support for a pause would be the bigger surprise.",
-      "term": "fomc-minutes"
+      "why": "SPY gives bigger companies more weight, and RSP gives every company the same weight. When SPY falls more, the giants are usually the reason. Five of them took about 14 points off the index.",
+      "term": "equal-weight"
     },
     {
-      "q": "Today's 5-year Treasury auction draws much weaker demand than usual. What typically happens to yields?",
+      "q": "The 2-year auction's bid-to-cover ratio fell from 2.65 to 2.47. What happened?",
       "choices": [
-        "They rise, because investors need a better return to buy",
-        "They fall, because fewer people want bonds",
-        "Nothing, because the Fed sets every yield"
+        "Demand was softer, but bids were still well above the amount sold",
+        "The Treasury could not sell all of the notes",
+        "The yield fell by 0.18 percentage points"
       ],
       "answer": 0,
-      "why": "With fewer bidders, the government must offer a higher yield to sell all its notes. In a holiday week, check whether the move lasts, because many buyers are simply away.",
-      "term": "treasury-auction"
+      "why": "A ratio of 2.47 means $2.47 of bids for every $1 sold. That is weaker than last month but far from a failed sale, which would need a ratio below 1.",
+      "term": "bid-to-cover"
     },
     {
-      "q": "Chicago PMI falls from 57.4 to 56.1. What does that tell you?",
+      "q": "A client reads that the goods trade deficit hit a record. What is the best first question to ask?",
       "choices": [
-        "Business activity in the area shrank",
-        "Output fell by 1.3%",
-        "Activity is still growing, but the growth is a little less widespread"
+        "How fast should we sell stocks?",
+        "Which country is to blame?",
+        "What did imports and exports each do, and what was bought?"
       ],
       "answer": 2,
-      "why": "The dividing line is 50, not last month's number. A reading of 56.1 still means more firms saw growth than decline. PMI does not measure the size of the change.",
-      "term": "pmi"
+      "why": "The same deficit can come from strong investment or from weak exports. In November it was both: equipment imports rose $9.0 billion and total exports fell $6.6 billion.",
+      "term": "trade-deficit"
     }
   ]
 }

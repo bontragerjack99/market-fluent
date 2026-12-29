@@ -218,6 +218,43 @@
         "export-controls",
         "premarket"
       ]
+    },
+    {
+      "id": "did-the-chip-law-sink-the-market",
+      "date": "2026-12-29",
+      "title": "Did the China chip law drag the market down on Monday?",
+      "prompt": "Monday, Dec. 28 (end of day): SPY -0.22%, Tech (XLK) -0.13%, Communication Services (XLC) -0.87%, equal-weight RSP -0.06%. The chip export news came out on Sunday.",
+      "claim": "The big news was bad for chip companies and the market fell, so the chip law is why stocks went down.",
+      "why": [
+        {
+          "point": "Chip stocks finished higher.",
+          "explain": "The Philadelphia chip index closed up 0.84%, and Nvidia ended flat. If the law had caused the day's loss, the companies it targets should have been among the worst."
+        },
+        {
+          "point": "The losses came from somewhere else.",
+          "explain": "Alphabet, Apple, Microsoft, Meta and Tesla took about 14 points off the S&P 500, which lost 12. Chip stocks added about 5 points (Kalkine)."
+        },
+        {
+          "point": "The typical stock barely moved.",
+          "explain": "RSP fell 0.06%, and 245 stocks in the S&P 500 rose while 252 fell. That is close to an even split, not a broad sell-off."
+        },
+        {
+          "point": "Part of the claim holds up.",
+          "explain": "Chips did fall first. The index was down about 1.1% at 9:53 a.m. ET. The law helps explain the weak open, but not the close."
+        }
+      ],
+      "betterChecks": [
+        "List the companies the news hurts most, then check whether they fell more than the market by the close.",
+        "Compare SPY with RSP. A gap tells you whether a few giants or most companies drove the day.",
+        "Look at which stocks took the most points off the index, not just which had the biggest headlines."
+      ],
+      "rule": "Before you blame a headline for a market drop, check whether the companies it hurts most actually fell the most.",
+      "terms": [
+        "equal-weight",
+        "breadth",
+        "export-controls",
+        "index"
+      ]
     }
   ]
 }
