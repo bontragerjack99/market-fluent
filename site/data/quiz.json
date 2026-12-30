@@ -1,44 +1,44 @@
 {
   "meta": {
     "mode": "live",
-    "generatedAt": "2026-12-29T12:44:39Z",
+    "generatedAt": "2026-12-30T12:45:00Z",
     "generator": "claude-daily-task",
     "status": "ok"
   },
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "questions": [
     {
-      "q": "On Monday SPY fell 0.22% but the equal-weight fund (RSP) fell only 0.06%. What does that suggest?",
+      "q": "The S&P 500 just made a \"death cross\". What does that tell you for certain?",
       "choices": [
-        "Most of the 500 companies fell sharply",
-        "The largest companies did more of the damage",
-        "Small companies outside the index caused the drop"
+        "The index will be lower in a year",
+        "Average prices over the last 50 days are now below the average of the last 200",
+        "Most investors are selling their stocks"
       ],
       "answer": 1,
-      "why": "SPY gives bigger companies more weight, and RSP gives every company the same weight. When SPY falls more, the giants are usually the reason. Five of them took about 14 points off the index.",
-      "term": "equal-weight"
+      "why": "It is a statement about past prices only. After the 38 earlier crosses since 1950, the index was higher a year later 71% of the time, close to the usual 74% (Trade Risk).",
+      "term": "moving-average"
     },
     {
-      "q": "The 2-year auction's bid-to-cover ratio fell from 2.65 to 2.47. What happened?",
+      "q": "Traders expected the 7-year note to sell at about 4.97%. It sold at 4.985%. What does that gap suggest?",
       "choices": [
-        "Demand was softer, but bids were still well above the amount sold",
-        "The Treasury could not sell all of the notes",
-        "The yield fell by 0.18 percentage points"
+        "Demand was weaker than expected",
+        "Demand was stronger than expected",
+        "The Fed raised interest rates"
       ],
       "answer": 0,
-      "why": "A ratio of 2.47 means $2.47 of bids for every $1 sold. That is weaker than last month but far from a failed sale, which would need a ratio below 1.",
-      "term": "bid-to-cover"
+      "why": "The Treasury had to offer a slightly higher yield to sell all the notes. That gap, about 1.5 basis points, is called the tail.",
+      "term": "auction-tail"
     },
     {
-      "q": "A client reads that the goods trade deficit hit a record. What is the best first question to ask?",
+      "q": "On Tuesday the 10-year yield rose 3 bp and the 2-year did not move. What happened to the yield curve?",
       "choices": [
-        "How fast should we sell stocks?",
-        "Which country is to blame?",
-        "What did imports and exports each do, and what was bought?"
+        "It inverted",
+        "It flattened",
+        "It steepened"
       ],
       "answer": 2,
-      "why": "The same deficit can come from strong investment or from weak exports. In November it was both: equipment imports rose $9.0 billion and total exports fell $6.6 billion.",
-      "term": "trade-deficit"
+      "why": "The gap between the two widened to 0.22 percentage points. Short yields mostly follow expected Fed moves. Long yields also reflect inflation, government borrowing and demand for long-term bonds.",
+      "term": "yield-curve"
     }
   ]
 }

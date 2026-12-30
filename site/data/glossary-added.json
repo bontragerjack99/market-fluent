@@ -393,6 +393,32 @@
         "capex"
       ],
       "addedOn": "2026-12-29"
+    },
+    {
+      "id": "moving-average",
+      "term": "Moving average",
+      "short": "The average closing price over a set number of recent days, updated every day.",
+      "long": "A 50-day average follows recent prices, and a 200-day average follows the longer trend. When the 50-day falls below the 200-day, people call it a \"death cross\"; the reverse is a \"golden cross\". Both are built from past prices, so they confirm a trend late and do not predict the next one.",
+      "example": "On Dec. 29, 2026, the S&P 500's 50-day average (about 7,394) closed just below its 200-day average (about 7,399). The index had already fallen about 5.4% from its October record.",
+      "related": [
+        "index",
+        "lookback-period",
+        "volatility"
+      ],
+      "addedOn": "2026-12-30"
+    },
+    {
+      "id": "auction-tail",
+      "term": "Auction tail",
+      "short": "How much higher the auction yield came in than the yield traders expected just before bidding closed.",
+      "long": "Before an auction, traders already buy and sell the coming note, which sets an expected yield. If the Treasury has to pay more than that, the gap is called the tail, and it signals weak demand. If the yield comes in lower than expected, demand was strong.",
+      "example": "On Dec. 29, 2026, 7-year notes sold at 4.985% when traders expected about 4.97%. The tail was about 1.5 basis points.",
+      "related": [
+        "treasury-auction",
+        "bid-to-cover",
+        "basis-point"
+      ],
+      "addedOn": "2026-12-30"
     }
   ]
 }

@@ -2,403 +2,385 @@
   "meta": {
     "mode": "live",
     "kind": "daily",
-    "generatedAt": "2026-12-29T12:44:39Z",
+    "generatedAt": "2026-12-30T12:45:00Z",
     "generator": "claude-daily-task",
-    "coversFrom": "2026-12-24T18:00:00Z",
-    "coversTo": "2026-12-29T12:44:39Z",
+    "coversFrom": "2026-12-28T21:00:00Z",
+    "coversTo": "2026-12-30T12:45:00Z",
     "status": "ok",
-    "message": "Recap of Monday, Dec. 28. The 1W column counts five sessions, back to Dec. 18. Returns are price-only: most sector funds and RSP paid dividends on Dec. 21, so their 1W gains look a little smaller than what holders earned. The official dollar index is as of Dec. 24 and WTI as of Dec. 22, before this week's news. Prices from this morning are early and will change. Our calendar lists Constellation Brands for Jan. 5, but the company says Jan. 6."
+    "message": "Recap of Tuesday, Dec. 29. Our data provider hit its daily limit last night, so only Tech (XLK) has Tuesday's sector return. The other 10 sector cards still show Monday, Dec. 28. Where we give Tuesday's moves for those sectors, they come from TheStreet Pro and may differ slightly from the funds. The dollar index is as of Dec. 24 and WTI as of Dec. 22. Prices from this morning are early and will change."
   },
-  "headline": "Stocks slip as the biggest tech names fall, while chip stocks recover from the China export law",
+  "headline": "Chip stocks give back Monday's rebound, and the year's last Treasury note auction draws weak demand",
   "summary": [
-    "Monday was a small down day. SPY lost 0.22%, the Nasdaq 0.38% and the Dow 0.11%. The [[equal-weight|equal-weight]] fund (RSP), which counts every company the same, lost only 0.06%. That gap points to the largest companies. Alphabet, Apple, Microsoft, Meta and Tesla together took about 14 points off the S&P 500, more than its whole 12-point loss.",
-    "The surprise was chips. Monday morning's preview said they were falling before the open on the new China [[export-controls|export law]]. They opened lower, then recovered, and the main chip index closed up 0.84%. The market also stayed calm about the U.S. strike on Cuba. Cuba cut diplomatic ties but has not retaliated militarily, and the [[vix|VIX]] rose just 0.61 points to 15.43.",
-    "Bonds are the story to watch this morning. Two Treasury auctions on Monday drew weaker demand than in November, measured by the [[bid-to-cover|bid-to-cover ratio]]. The 10-year [[treasury-yield|yield]] still closed unchanged at 5.04%, but it was near 5.09% early today. Another auction comes at 1 p.m. ET, and the Fed's [[fomc-minutes|minutes]] follow on Wednesday.",
-    "The U.S. goods [[trade-deficit|trade deficit]] also hit a record $162.7 billion in November. Much of the reason is imported equipment, a category that includes the computers and chips used for AI."
+    "Stocks slipped again on Tuesday. SPY lost 0.31%, the Nasdaq 0.61% and the Dow 0.05%. Chip companies did most of the damage: they cost the S&P 500 about 17 of the 26 points it lost. The [[equal-weight|equal-weight]] fund (RSP) fell less, 0.16%, but this was not only a big-company problem. In the S&P 500, 290 stocks fell and 204 rose.",
+    "Yesterday we said strong bidding at the 7-year Treasury auction would ease worries about demand. The opposite happened. Bids were 2.30 times the amount sold, the lowest [[bid-to-cover|bid-to-cover ratio]] since December 2021, and the sale had a [[auction-tail|tail]]. The 10-year [[treasury-yield|yield]] closed at 5.07%, up 3 [[basis-point|bp]], but most of that rise came before the auction.",
+    "You may see scary headlines about a \"death cross\" today. It means the S&P 500's 50-day [[moving-average|moving average]] closed below its 200-day average. It describes a drop that already happened, and its record as a warning is weak. Today's Reading the market lesson goes through the numbers.",
+    "The main event today is the Fed's [[fomc-minutes|minutes]] at 2 p.m. ET. Futures already put the odds of a January rate increase near 85%, so the detail to look for is how many more increases officials expect after that."
   ],
   "byAsset": [
     {
       "asset": "U.S. stocks",
-      "text": "Monday: SPY -0.22%, Nasdaq -0.38%, Dow -0.11%, small caps (IWM) -0.32%, equal-weight RSP -0.06%. SPY is up 1.54% over five sessions and down 3.53% over three months. S&P 500 futures were down about 0.2% at 6:16 a.m. ET today."
+      "text": "Tuesday: SPY -0.31%, Nasdaq -0.61%, Dow -0.05%, small caps (IWM) -0.24%, equal-weight RSP -0.16%. SPY is up 0.65% over five sessions and down 3.65% over three months. At 5:46 a.m. ET today, S&P 500 futures were flat and Nasdaq 100 futures were up 0.3% (Reuters)."
     },
     {
       "asset": "International",
-      "text": "Asia rose today: Taiwan 2.4%, South Korea 1.9% and Japan's Nikkei 225 1.4% (Al Jazeera). Europe's STOXX 600 was up 0.1% in early trading (Reuters)."
+      "text": "Early today Europe's STOXX 600 was up 0.3% and Hong Kong gained about 1%. South Korea's Kospi fell 1.2%, but it is still up 23% for the year (Bloomberg)."
     },
     {
       "asset": "Bonds and yields",
-      "text": "Monday's close: 10-year 5.04% and 2-year 4.85%, both unchanged. Early today the 10-year was near 5.09%, its highest since Dec. 3. German and British yields rose too, so this is not only a U.S. move."
+      "text": "Tuesday's close: 10-year 5.07%, up 3 bp, and 2-year 4.85%, unchanged. The gap between them widened to 0.22 points. Early today the 10-year was near 5.08% (Bloomberg)."
     },
     {
       "asset": "Currencies",
-      "text": "The official broad dollar index was 125.37 on Dec. 24, down 0.27% on the day. Early today Bloomberg's dollar index was down 0.1%, with the euro at $1.0684 and the dollar at 162.71 yen."
+      "text": "The official broad dollar index was 125.37 on Dec. 24. Early today the dollar was little changed, with the euro at $1.0608 after Spanish inflation slowed unexpectedly (Bloomberg)."
     },
     {
       "asset": "Commodities",
-      "text": "Brent settled at $90.15 on Monday, down 0.7%, then rose to about $91.21 early today after two tankers were hit near Oman. Gold (GLD) fell 1.03% Monday. Our WTI figure, $86.64, is a Dec. 22 cash price and misses all of this."
+      "text": "Brent (February contract) settled at $89.37 on Tuesday, down 0.9%, and was near $87.36 early today after a report of rising U.S. oil stocks. Gold (GLD) fell 1.45% Tuesday. Our WTI figure, $86.64, is an old Dec. 22 cash price."
     },
     {
       "asset": "Volatility",
-      "text": "The VIX closed at 15.43, up 0.61 points. It touched 17.29 during the day (TheStreet), so the early worry faded by the close."
+      "text": "The VIX closed at 15.55, up 0.12 points. It is 1.45 points lower than five sessions ago, so options traders are not showing much fear."
     },
     {
       "asset": "Crypto",
-      "text": "Bitcoin was about $48,227 at 6:16 a.m. ET, down 0.8% (Bloomberg). Coinbase fell 3.6% on Monday."
+      "text": "Bitcoin was about $48,794 early today, up 1.5% (Bloomberg), after falling on Tuesday."
     }
   ],
   "takeaways": [
     {
       "id": "t1",
-      "title": "Chip stocks recovered even though the China export law is still coming",
+      "title": "Chip stocks fell again, this time with new evidence about memory prices",
       "confidence": "uncertain",
-      "reported": "Trump said Sunday he will let the chip export bill become law without signing it. It bars sales of Nvidia's Blackwell chips to China and gives allies 150 days to match U.S. limits on chipmaking tools. China has promised \"resolute countermeasures\" but had announced none that we found.",
-      "marketDid": "Tech (XLK) fell 0.13% on Monday, less than SPY's 0.22%. The Philadelphia chip index was down about 1.1% near 9:53 a.m. ET and closed up 0.84%. Nvidia went from down 2.3% to flat. Broadcom rose 1.4% and Micron fell 1.8%.",
-      "relationship": "The early drop followed the news, so the law probably caused some of it. The recovery came with no change in the law we could find. Kalkine reports traders were betting that many rules will take months to apply. Broadcom also had its own reason to rise, an analyst upgrade.",
-      "uncertain": "We cannot see why people bought. Trading is thin this week, so prices can swing both ways on few orders.",
+      "reported": "TrendForce, a research firm, forecast that standard memory chip (DRAM) contract prices will rise 3% to 8% next quarter. Its last forecast, for the current quarter, was 10% to 15%. It expects prices for NAND, the storage type, to fall 3% to 8%. It cited U.S. export limits, trimmed server plans in China and weak demand for PCs and phones.",
+      "marketDid": "Tech (XLK) fell 0.62% on Tuesday, twice SPY's 0.31% loss. The Philadelphia chip index fell 1.9%, erasing Monday's gain. Micron, a big memory maker, fell 4.5% (TheStreet, AP).",
+      "relationship": "The forecast fits which stock fell most, since Micron sells memory. But we could not confirm what time it was published, and chip stocks were already lower before the open. It is a plausible reason for part of the move.",
+      "uncertain": "Micron had other bad news, including the Pentagon's removal of its Chinese rival CXMT from a military-linked list. AP also points to the China chip law, which takes effect Friday. We cannot separate these causes.",
       "counterpoints": [
-        "Tech is still down 13.98% over three months. One good afternoon does not settle the concerns about the sector.",
-        "Micron fell for a second reason: the Pentagon removed its Chinese rival CXMT from a list of companies linked to China's military."
+        "Slower price growth is still growth. DRAM prices are forecast to rise, not fall.",
+        "The chip index is still up 36% for 2026, against 8% for the S&P 500 (Reuters)."
       ],
-      "wouldChange": "A formal Chinese response, such as limits on rare earth exports. Rare earth miners outside China jumped again Monday (USA Rare Earth +13%), so some investors are still betting on one.",
-      "whyMatters": "A client who sold chip stocks at the open on scary news would have missed the recovery. The first price after a headline is a quick guess, often made with few people trading.",
+      "wouldChange": "Micron's next results. If its prices rise faster than 3% to 8%, the forecast was too cautious.",
+      "whyMatters": "Yesterday we noted that one good afternoon did not settle the worries about tech. One bad day does not confirm them either. A client who reacts to each swing pays for trading and learns little.",
       "sources": [
-        "s3",
-        "s5",
-        "s6",
         "s1",
-        "s18"
+        "s4",
+        "s2",
+        "s3",
+        "s8"
       ],
       "learn": "catalysts"
     },
     {
       "id": "t2",
-      "title": "Demand slipped at two Treasury auctions, and yields rose the next morning",
-      "confidence": "uncertain",
-      "reported": "The Treasury sold $69 billion of 2-year notes at 4.864%, the highest yield at a 2-year sale since May 2024. Bids were 2.47 times the amount sold, down from 2.65 in November. The $70 billion 5-year sale drew 2.26 times, down from 2.37.",
-      "marketDid": "The 10-year closed Monday at 5.04% and the 2-year at 4.85%, both unchanged. Over five sessions the 10-year is up 6 bp. Early today it was near 5.09%, according to FinancialMarkets.com.",
-      "relationship": "Weaker demand can push yields up, but the timing is a poor fit. Yields did not close higher on the day of the auctions. They rose overnight, along with oil and with German and British yields, which suggests a wider cause.",
-      "uncertain": "Oil, the coming auction and better moods in stock markets could each explain part of the rise. Our source lists these and does not choose between them.",
+      "title": "The 7-year auction was weak, but it did not cause most of the day's rise in yields",
+      "confidence": "well-supported",
+      "reported": "The Treasury sold $44 billion of 7-year notes at 4.985%. Bids were 2.30 times the amount sold, down from 2.43 in November. Indirect bidders, a group that includes foreign buyers, took 50.5%, compared with a recent average near 60%. Dealers were left with 15.5%, up from 8.6%.",
+      "marketDid": "The 10-year yield closed at 5.07%, up 3 bp. The 2-year was unchanged at 4.85%. SPY fell 0.31%.",
+      "relationship": "The clock settles most of this. The 10-year touched 5.10% before U.S. stocks opened, and bidding closed at 1 p.m. ET. The yield did not jump after the result (FinancialMarkets.com), and it ended the day below its early high.",
+      "uncertain": "We do not know why demand was soft. Many buyers are away in the last week of the year, but investors may also want higher yields before lending for seven years.",
       "counterpoints": [
-        "Both sales still drew more than twice the bids needed. That is softer demand, not a failed auction.",
-        "Many buyers are away in the last week of the year."
+        "All three note sales this week drew fewer bids than in November, so this was not a single bad auction.",
+        "The notes still drew more than twice the bids needed."
       ],
-      "wouldChange": "Strong bidding at today's 7-year sale would weaken the idea that buyers are pulling back. November's drew 2.43 times the amount offered.",
-      "whyMatters": "When yields rise, bonds that clients already own lose value, while new bonds pay more. Longer-term bonds lose the most, so a client's time horizon matters.",
+      "wouldChange": "January's auctions, when buyers are back at work. If bids stay this low, the holiday explanation gets much weaker.",
+      "whyMatters": "Only the longer yield rose on Tuesday. A client holding long-term bonds lost more than one holding short-term bonds, even though both own \"safe\" Treasuries.",
       "sources": [
-        "s7",
-        "s8",
-        "s9"
+        "s5",
+        "s6",
+        "s1"
       ],
       "learn": "yields"
     },
     {
       "id": "t3",
-      "title": "The goods trade deficit hit a record, and AI equipment is a big part of it",
+      "title": "Google disclosed stolen AI code; Alphabet fell and security stocks rose",
       "confidence": "well-supported",
-      "reported": "The November goods deficit was $162.7 billion, up from $149.7 billion in October. Imports rose 1.8% to $373.6 billion and exports fell 3.0% to $210.9 billion (Census). Forecasts were near $146 billion to $147 billion. Capital goods imports, which include servers and chips, rose $9.0 billion.",
-      "marketDid": "The report came out at 8:30 a.m. ET Monday. The 10-year yield closed unchanged and SPY fell 0.22%. We found no clear move tied to the number.",
-      "relationship": "The import side is well documented: equipment rose by more than total imports did. Any link to Monday's stock prices is weak, because the Cuba and chip news came first.",
-      "uncertain": "This is an early estimate for goods only. The full report, with services, is due Jan. 7.",
+      "reported": "Alphabet told the SEC that an attacker used an employee credential to copy code from two Gemini 4 models on Dec. 24 and 25. It said it found no sign of tampering or of access to customer, user or training data, and that its products are running normally.",
+      "marketDid": "Alphabet closed down 1.6%. Okta rose 5%, Akamai 4% and Fortinet 2.6% (TheStreet). SPY fell 0.31%.",
+      "relationship": "The timing fits. The filing appeared at 9:24 a.m. ET, just before the open. Alphabet was down 0.7% at 10:04 and 1.7% by 11:03. Security companies rose on a day when most stocks fell, which suggests investors expect more spending on protection.",
+      "uncertain": "The filing does not say how much code was taken or what it could cost. Alphabet also fell about 1% on Monday, before this news, so the breach may not explain the whole drop.",
       "counterpoints": [
-        "A bigger deficit is not automatically bad. Companies buying equipment are investing.",
-        "Falling exports are less encouraging, and they made up about half of the change."
+        "A 1.6% drop is small for what experts call the first disclosed theft of its kind. Investors do not seem to expect serious harm so far.",
+        "Interest in security stocks after a breach can fade if company budgets do not actually grow."
       ],
-      "wouldChange": "A large revision on Jan. 7, or equipment imports falling back in December.",
-      "whyMatters": "Clients may hear \"record deficit\" and think the economy is failing. Explain what was bought. Equipment imports subtract from GDP as imports but are also counted as investment, so the two largely offset.",
+      "wouldChange": "A later filing showing that customer data was reached, or that the stolen code is being used by others.",
+      "whyMatters": "Companies must report serious cyber incidents on a Form 8-K. Reading the filing takes two minutes and tells you what the company actually claims, before the headlines add to it.",
       "sources": [
-        "s10",
-        "s11",
-        "s12"
-      ]
+        "s7",
+        "s3",
+        "s1",
+        "s8"
+      ],
+      "learn": "catalysts"
     }
   ],
   "sectorNews": {
-    "comm": [
+    "tech": [
       {
-        "text": "Communication Services (XLC) was the weakest sector at -0.87%. Alphabet and Meta each fell about 1%. We found no single new cause. The fund is still up 11.03% over one month, so some investors may simply be taking gains.",
+        "text": "Tech (XLK) lost 0.62%. Security software held up while chips fell: Okta rose 5%, while Micron lost 4.5% and Broadcom 1.5%. One sector can hold very different businesses.",
         "sources": [
           "s1"
+        ]
+      }
+    ],
+    "comm": [
+      {
+        "text": "Communication Services was the weakest sector on Tuesday, down 1.2% (TheStreet). Alphabet fell 1.6% after the code theft news, and Netflix lost 2.4%.",
+        "sources": [
+          "s1",
+          "s2"
         ]
       }
     ],
     "energy": [
       {
-        "text": "Energy (XLE) led with a 0.35% gain even though crude fell Monday, with Chevron and Exxon Mobil the main support. Natural gas producers dropped as gas futures fell 14% on milder weather forecasts.",
+        "text": "Energy led again on Tuesday, up 1.3%, even though oil fell. Refiners Valero, Phillips 66 and Marathon Petroleum each rose about 3%. Refiners buy crude, so cheaper oil can help them if fuel prices hold up.",
         "sources": [
-          "s4",
           "s1"
         ]
       }
     ],
-    "discr": [
+    "re": [
       {
-        "text": "Cruise lines fell after the Cuba strike: Norwegian 3.1%, Royal Caribbean 2.3% and Carnival 1.9%. Consumer Discretionary (XLY) lost 0.42%, with Tesla's 2% drop also weighing on it.",
+        "text": "Real estate fell 0.8% on Tuesday as the 10-year yield rose. Separately, U.S. home prices were up just 1.9% in October from a year earlier. Consumer prices rose 3.7%, so homes have lost value after inflation for 17 months in a row.",
         "sources": [
-          "s6",
-          "s1"
-        ]
-      }
-    ],
-    "staples": [
-      {
-        "text": "Consumer Staples (XLP) rose 0.31%. Discount stores had the S&P 500's two best gains: Dollar Tree 4.3% and Dollar General 3.5%.",
-        "sources": [
-          "s1"
+          "s1",
+          "s12"
         ]
       }
     ],
     "health": [
       {
-        "text": "Moderna fell 6.4%, the worst drop in the S&P 500, but Health Care (XLV) slipped only 0.07%. One company's bad day rarely moves a whole sector fund.",
+        "text": "Moderna rose 6.9%, the best gain in the S&P 500, one day after being the worst. An appeals court ruling spared it a $1.3 billion patent payment.",
         "sources": [
-          "s1"
+          "s1",
+          "s14"
         ]
       }
     ],
-    "indust": [
+    "mat": [
       {
-        "text": "A Texas factory survey gave a mixed message. Its overall index fell to -1.9 from 6.8, yet its production index jumped to 20.2 from 4.4. Managers felt worse while making more.",
+        "text": "Critical Metals jumped 19% on fears that China will limit rare earth exports. The company has no revenue and does not mine anything yet, so its price moves on hopes and headlines.",
         "sources": [
-          "s17"
+          "s3",
+          "s15"
         ]
       }
     ]
   },
   "watchNext": [
     {
-      "when": "2026-12-29T14:00:00Z",
-      "event": "Home price indexes for October (Case-Shiller and FHFA)",
-      "why": "Prices in 20 big cities are forecast to be up 2.4% from a year earlier, down from 2.6%. That would be slower than inflation. The data is two months old, so it rarely moves markets.",
-      "source": "s19"
-    },
-    {
-      "when": "2026-12-29T18:00:00Z",
-      "event": "Treasury auction of 7-year notes ($44 billion)",
-      "why": "The year's last note sale, after softer demand on Monday. Compare the bid-to-cover ratio with November's 2.43. A clearly lower number would suggest buyers want higher yields.",
-      "source": "s8"
-    },
-    {
       "when": "2026-12-30T14:45:00Z",
       "event": "Chicago PMI for December",
-      "why": "A survey of Chicago-area businesses. Forecasts are 56.1 to 56.6, down from 57.4. A reading below 50 would mean activity is shrinking and would be a real surprise.",
-      "source": "s20"
+      "why": "A survey of Chicago-area businesses. Forecasts are near 56, down from 57.4. A reading below 50 would mean activity is shrinking and would be a real surprise.",
+      "source": "s18"
     },
     {
       "when": "2026-12-30T15:30:00Z",
       "event": "Weekly U.S. crude oil inventories",
-      "why": "Shows whether oil in storage is rising or falling. A large drop would matter more than usual while tankers are being attacked near Hormuz.",
-      "source": "s21"
+      "why": "An industry report showed a surprise rise of 8.5 million barrels, when a small drop was expected. If the official count agrees, it supports this morning's fall in oil. If not, prices could rebound.",
+      "source": "s19"
     },
     {
       "when": "2026-12-30T19:00:00Z",
       "event": "Minutes of the Fed's Dec. 8-9 meeting",
-      "why": "Shows how many officials favored more increases in 2027. Futures put the odds of a January increase at about 83%, so signs of hesitation would be the bigger surprise.",
-      "source": "s22"
+      "why": "Nine officials projected two more increases by the end of 2027 and eight projected three. Look for the reasons behind that split. Doubts about a January increase would be the bigger surprise.",
+      "source": "s16"
     },
     {
       "when": "2026-12-31T01:30:00Z",
-      "event": "China's December factory and services surveys (Wednesday, 8:30 p.m. ET)",
-      "why": "The factory forecast is 49.3 to 49.4, against 49.4 in November. Below 50 means shrinking activity, so a reading above 50 would be a positive surprise.",
-      "source": "s20"
+      "event": "China's December factory and services surveys (today, 8:30 p.m. ET)",
+      "why": "The factory forecast is 49.3, against 49.4 in November. Below 50 means shrinking activity, so a reading above 50 would be a positive surprise.",
+      "source": "s18"
     },
     {
       "when": "2026-12-31T13:30:00Z",
       "event": "Weekly jobless claims",
-      "why": "Forecasts are 185,000 to 189,000, up from 181,000. All are low. Holidays distort this number, so one jump is not a trend.",
-      "source": "s20"
+      "why": "The forecast is 189,000, up from 181,000. Both are low. Holidays distort this number, so one jump is not a trend.",
+      "source": "s18"
     },
     {
       "when": "2026-12-31T19:00:00Z",
       "event": "Bond market's recommended early close, 2:00 p.m. ET",
       "why": "The NYSE lists no early close for stocks, so stocks trade until 4:00 p.m. on the last session of 2026.",
-      "source": "s23"
+      "source": "s20"
     },
     {
       "when": "2027-01-01",
       "event": "U.S. markets closed for New Year's Day",
       "why": "Also the day the chip export law takes effect. Stocks cannot react until Monday, Jan. 4.",
-      "source": "s24"
+      "source": "s21"
     },
     {
       "when": "2027-01-06",
       "event": "Conagra earnings (morning; Q&A at 9:30 a.m. ET)",
       "why": "Shows whether shoppers accept higher packaged-food prices or switch to cheaper brands.",
-      "source": "s26"
+      "source": "s23"
     },
     {
       "when": "2027-01-06",
       "event": "Constellation Brands earnings (after the close)",
-      "why": "The company makes Modelo and Corona for the U.S. market. Its beer sales are a clue about how freely people are spending. The call is Jan. 7 at 8:00 a.m. ET.",
-      "source": "s25"
+      "why": "Our calendar says Jan. 5, but the company says Jan. 6. Its beer sales are a clue about how freely people are spending.",
+      "source": "s22"
     },
     {
       "when": "2027-01-08T13:30:00Z",
       "event": "December jobs report",
-      "why": "The first of two big reports before the Fed's Jan. 26-27 meeting.",
-      "source": "s27"
+      "why": "Employers cut 6,000 jobs in November. A second monthly loss would make a January rate increase harder to defend.",
+      "source": "s24"
     },
     {
       "when": "2027-01-13T13:30:00Z",
       "event": "December consumer prices (CPI)",
       "why": "The last CPI report before the Fed decides. A clear slowdown would challenge the case for a January increase.",
-      "source": "s27"
+      "source": "s24"
+    },
+    {
+      "when": "2027-01-27",
+      "event": "Fed decision (meeting Jan. 26-27)",
+      "why": "Futures put the odds of a quarter-point increase at about 85% (Reuters). With odds that high, no increase would be the surprise.",
+      "source": "s17"
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "Stock Market Today: December 28, 2026",
+      "title": "Stock Market Today: December 29, 2026",
       "publisher": "TheStreet Pro",
       "type": "reporting",
-      "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-29",
       "publishedAt": null
     },
     {
       "id": "s2",
-      "title": "How major US stock indexes fared Monday 12/28/2026",
-      "publisher": "Associated Press via myMotherLode",
+      "title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+      "publisher": "Associated Press via Pittsburgh Post-Gazette",
       "type": "reporting",
-      "url": "https://mymotherlode.com/news/national/11419271/how-major-us-stock-indexes-fared-monday-12-28-2026.html",
-      "publishedAt": null
+      "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/",
+      "publishedAt": "2026-12-29T21:33:00Z"
     },
     {
       "id": "s3",
-      "title": "How the Philadelphia Chip Index Flipped From a Steep Loss to a Gain of 81.82 Points",
-      "publisher": "Kalkine",
+      "title": "Stock Market Today, December 29, 2026: Tech Stocks Drag the Market Lower",
+      "publisher": "StockTitan",
       "type": "reporting",
-      "url": "https://kalkine.com/news/technology/how-the-philadelphia-chip-index-flipped-from-a-steep-loss-to-a-gain-of-8182-points",
-      "publishedAt": "2026-12-29T11:00:00Z"
-    },
-    {
-      "id": "s4",
-      "title": "Why Energy Led the S&P 500 Sectors While Communication Services Lagged",
-      "publisher": "Kalkine",
-      "type": "reporting",
-      "url": "https://kalkine.com/news/energy/why-energy-led-the-sp-500-sectors-while-communication-services-lagged",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
       "publishedAt": null
     },
     {
-      "id": "s5",
-      "title": "Wall St drops on China bill jitters, Cuba strikes; chipmakers fall",
-      "publisher": "Reuters via Kitco",
+      "id": "s4",
+      "title": "Micron stock falls as TrendForce sees slower DRAM gains",
+      "publisher": "Trend and Ticker",
       "type": "reporting",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-28/wall-st-drops-china-bill-jitters-cuba-strikes-chipmakers-fall",
-      "publishedAt": "2026-12-28T16:00:55Z"
+      "url": "https://trendandticker.com/news/markets/semiconductors/2026-12-29/micron-mu-falls-trendforce-dram-price-forecast-slows",
+      "publishedAt": "2026-12-30T00:16:00Z"
+    },
+    {
+      "id": "s5",
+      "title": "Bidding for Seven-Year Treasuries Was the Thinnest in at Least 20 Auctions",
+      "publisher": "FinancialMarkets.com",
+      "type": "reporting",
+      "url": "https://www.financialmarkets.com/article/bidding-for-seven-year-treasuries-was-the-thinnest-in-at-least-20-auctions-deale",
+      "publishedAt": "2026-12-29T19:41:56Z"
     },
     {
       "id": "s6",
-      "title": "Stocks close lower on Cuba and China curbs, but the chip index rose 0.8%",
-      "publisher": "The Company Chronicle",
-      "type": "reporting",
-      "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
+      "title": "Treasury's seven-year sale exposes weak demand, but 95% of the rise in borrowing costs came before the auction",
+      "publisher": "CTOL Digital Solutions",
+      "type": "commentary",
+      "url": "https://www.ctol.digital/news/us-treasury-seven-year-auction-4985-yield-dealers-financing-pressure-2027/",
       "publishedAt": null
     },
     {
       "id": "s7",
-      "title": "Treasury sells 2-year notes at 4.864% yield, highest since May 2024, as demand slips",
-      "publisher": "StockAnalysis",
-      "type": "reporting",
-      "url": "https://stockanalysis.com/news/two-year-treasury-auction-december-2026/",
-      "publishedAt": null
+      "title": "Form 8-K, Item 1.05: Material Cybersecurity Incidents",
+      "publisher": "Alphabet Inc. via SEC EDGAR",
+      "type": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+      "publishedAt": "2026-12-29T14:24:00Z"
     },
     {
       "id": "s8",
-      "title": "The 10-Year Treasury Yield Neared 5.1% Ahead of the Fed's Minutes",
-      "publisher": "FinancialMarkets.com",
+      "title": "Wall St futures subdued as AI jitters persist; Fed minutes on tap",
+      "publisher": "Reuters via WTVB",
       "type": "reporting",
-      "url": "https://www.financialmarkets.com/article/the-10-year-treasury-yield-neared-51-ahead-of-the-feds-minutes-german-french-and",
-      "publishedAt": null
+      "url": "https://wtvbam.com/2026/12/30/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap/",
+      "publishedAt": "2026-12-30T11:15:00Z"
     },
     {
       "id": "s9",
-      "title": "Treasuries Fall, Stocks Waver as Crude Oil Rises: Markets Wrap",
+      "title": "Treasuries and Dollar Steady Ahead of Fed Minutes: Markets Wrap",
       "publisher": "Bloomberg via SWI swissinfo.ch",
       "type": "reporting",
-      "url": "https://www.swissinfo.ch/eng/treasuries-fall,-stocks-waver-as-crude-oil-rises:-markets-wrap/92608019",
+      "url": "https://www.swissinfo.ch/eng/treasuries-and-dollar-steady-ahead-of-fed-minutes:-markets-wrap/92612489",
       "publishedAt": null
     },
     {
       "id": "s10",
-      "title": "Advance Economic Indicators Report, November 2026",
-      "publisher": "U.S. Census Bureau",
-      "type": "primary",
-      "url": "https://www.census.gov/econ/indicators/advance_report.pdf",
-      "publishedAt": "2026-12-28T13:30:00Z"
+      "title": "Oil Prices Fall More Than 2% as Surging U.S. Crude Inventories Outweigh Middle Eastern Supply Risks",
+      "publisher": "EnergyNow",
+      "type": "reporting",
+      "url": "https://energynow.com/2026/12/oil-prices-fall-more-than-2-as-surging-u-s-crude-inventories-outweigh-middle-eastern-supply-risks/",
+      "publishedAt": "2026-12-30T11:27:00Z"
     },
     {
       "id": "s11",
-      "title": "US goods trade deficit widens to $162.7B in November, the widest on record",
-      "publisher": "StockAnalysis",
+      "title": "A Tanker Was Struck at a Saudi Red Sea Refinery. Oil Fell Anyway",
+      "publisher": "FinancialMarkets.com",
       "type": "reporting",
-      "url": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/",
-      "publishedAt": "2026-12-28T13:38:00Z"
+      "url": "https://www.financialmarkets.com/article/a-tanker-was-struck-at-a-saudi-red-sea-refinery-oil-fell-anyway",
+      "publishedAt": "2026-12-30T10:50:44Z"
     },
     {
       "id": "s12",
-      "title": "$162.7 Billion In One Month: AI's Import Bill Sends US Goods Deficit To Record High",
-      "publisher": "ZeroHedge",
-      "type": "commentary",
-      "url": "https://www.zerohedge.com/economics/1627-billion-one-month-ais-import-bill-sends-us-goods-deficit-record-high",
+      "title": "S&P Cotality Case-Shiller Index Reports Annual Gain in October 2026",
+      "publisher": "S&P Dow Jones Indices",
+      "type": "primary",
+      "url": "https://press.spglobal.com/2026-12-29-S-P-Cotality-Case-Shiller-Index-Reports-Annual-Gain-in-October-2026",
       "publishedAt": null
     },
     {
       "id": "s13",
-      "title": "Oil prices rise as Hormuz tanker attacks revive supply concern",
-      "publisher": "Reuters via Arab News",
-      "type": "reporting",
-      "url": "https://www.arabnews.pk/business/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern-3011343",
-      "publishedAt": "2026-12-29T08:55:00Z"
-    },
-    {
-      "id": "s14",
-      "title": "Cuba cuts diplomatic ties with US after attack, vows to respond forcefully",
-      "publisher": "Al Jazeera",
-      "type": "reporting",
-      "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
+      "title": "The S&P 500 Is About to Make Its First Death Cross Since April 2025. Should You Worry?",
+      "publisher": "Trade Risk",
+      "type": "commentary",
+      "url": "https://www.thetraderisk.com/the-sp-500-is-about-to-make-its-first-death-cross-since-april-2025-should-you-worry/",
       "publishedAt": null
     },
     {
-      "id": "s15",
-      "title": "European shares climb as Cuba does not retaliate to US strikes",
-      "publisher": "Reuters via Investing.com",
+      "id": "s14",
+      "title": "Alphabet Slips on Gemini Hack, Cyber Stocks Rally: Stock Market Today",
+      "publisher": "Benzinga",
       "type": "reporting",
-      "url": "https://www.investing.com/news/stock-market-news/european-shares-climb-as-cuba-does-not-retaliate-to-us-strikes-5105795",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64485821/stock-market-today-alphabet-gemini-hack-cybersecurity-up",
+      "publishedAt": "2026-12-29T17:50:00Z"
+    },
+    {
+      "id": "s15",
+      "title": "Why Critical Metals Stock Popped on Tuesday",
+      "publisher": "Motley Fool",
+      "type": "commentary",
+      "url": "https://www.fool.com/investing/2026/12/29/why-critical-metals-stock-popped-on-tuesday/",
       "publishedAt": null
     },
     {
       "id": "s16",
-      "title": "Asia's stock markets climb, shrugging off US strikes on Cuba",
-      "publisher": "Al Jazeera",
-      "type": "reporting",
-      "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba",
+      "title": "FOMC Minutes, 30 December 2026: The 9-8 Split Behind 4.6%",
+      "publisher": "Traders4Traders",
+      "type": "commentary",
+      "url": "https://traders4traders.com/blog/fomc-minutes-december-2026-nine-eight-split",
       "publishedAt": null
     },
     {
       "id": "s17",
-      "title": "Dallas Fed manufacturing index falls from 6.8 to -1.9 in December",
-      "publisher": "StockAnalysis",
-      "type": "reporting",
-      "url": "https://stockanalysis.com/news/dallas-fed-manufacturing-index-december-2026/",
+      "title": "FOMC meeting calendars, statements and minutes",
+      "publisher": "Federal Reserve",
+      "type": "primary",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "publishedAt": null
     },
     {
       "id": "s18",
-      "title": "Micron Stock Slides Again Tuesday: What's Going On?",
-      "publisher": "Benzinga",
-      "type": "reporting",
-      "url": "https://www.benzinga.com/markets/tech/26/12/64472817/micron-stock-slides-again-tuesday-whats-going-on",
-      "publishedAt": "2026-12-29T12:31:00Z"
-    },
-    {
-      "id": "s19",
-      "title": "US Home Prices: Really Falling? Case-Shiller, 29 Dec 2026",
-      "publisher": "Admiral Markets",
-      "type": "commentary",
-      "url": "https://admiralmarkets.com/analytics/traders-blog/us-home-prices-case-shiller-29-december-2026",
-      "publishedAt": null
-    },
-    {
-      "id": "s20",
       "title": "Summary 12/28 - 1/1 (economic calendar with forecasts)",
       "publisher": "ActionForex",
       "type": "reporting",
@@ -406,7 +388,7 @@
       "publishedAt": null
     },
     {
-      "id": "s21",
+      "id": "s19",
       "title": "Weekly Petroleum Status Report release schedule",
       "publisher": "U.S. Energy Information Administration",
       "type": "primary",
@@ -414,15 +396,7 @@
       "publishedAt": null
     },
     {
-      "id": "s22",
-      "title": "December 2026 calendar",
-      "publisher": "Federal Reserve",
-      "type": "primary",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "publishedAt": null
-    },
-    {
-      "id": "s23",
+      "id": "s20",
       "title": "Fixed Income Market Close Recommendations for New Year's Day Holiday",
       "publisher": "SIFMA",
       "type": "primary",
@@ -430,7 +404,7 @@
       "publishedAt": null
     },
     {
-      "id": "s24",
+      "id": "s21",
       "title": "NYSE Group holiday and early closings calendar, 2026 to 2028",
       "publisher": "Intercontinental Exchange",
       "type": "primary",
@@ -438,7 +412,7 @@
       "publishedAt": null
     },
     {
-      "id": "s25",
+      "id": "s22",
       "title": "Constellation Brands to Report Third Quarter Fiscal 2027 Results on January 6, 2027, After Market Close",
       "publisher": "Constellation Brands via Finviz",
       "type": "primary",
@@ -446,7 +420,7 @@
       "publishedAt": null
     },
     {
-      "id": "s26",
+      "id": "s23",
       "title": "Conagra Sets Jan. 6 Release for Fiscal 2027 Second-Quarter Results",
       "publisher": "EconoTimes",
       "type": "reporting",
@@ -454,7 +428,7 @@
       "publishedAt": null
     },
     {
-      "id": "s27",
+      "id": "s24",
       "title": "Release schedule, January 2027",
       "publisher": "U.S. Bureau of Labor Statistics",
       "type": "primary",

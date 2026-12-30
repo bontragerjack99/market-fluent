@@ -255,6 +255,43 @@
         "export-controls",
         "index"
       ]
+    },
+    {
+      "id": "death-cross-sell-signal",
+      "date": "2026-12-30",
+      "title": "The S&P 500 made a \"death cross\". Is that a signal to sell?",
+      "prompt": "Tuesday, Dec. 29 (end of day): S&P 500 at 7,393.40, SPY -0.31% on the day, +0.65% over five sessions and -3.65% over three months. VIX 15.55. The 50-day average closed near 7,394, just below the 200-day average near 7,399 (TheStreet).",
+      "claim": "The chart just gave a famous warning sign, so a bigger drop is coming and I should get out.",
+      "why": [
+        {
+          "point": "It reports old news.",
+          "explain": "Both averages are made of past prices. The cross happened because stocks had already fallen from October's record. SPY's 3.65% loss over three months came before the signal, not after it."
+        },
+        {
+          "point": "The one-year record is close to normal.",
+          "explain": "After the 38 earlier crosses since 1950, the S&P 500 was higher a year later 71% of the time. From any random day, it was 74% (Trade Risk)."
+        },
+        {
+          "point": "The gap is tiny.",
+          "explain": "The two averages were about 5 points apart on an index near 7,400. That is less than 0.1%, and a few good days could reverse it."
+        },
+        {
+          "point": "Part of the claim holds up.",
+          "explain": "The next month was weaker than usual: up 47% of the time, against 62% from any day. The average gain over a year was also lower, 6.6% against 9.3%. But 38 cases is a small sample, so a few bad years can shape the average."
+        }
+      ],
+      "betterChecks": [
+        "Ask for the base rate: how often did stocks rise after this signal, and how often do they rise anyway?",
+        "Check whether other evidence agrees. A VIX of 15.55 does not show much fear.",
+        "Look at what drives future profits, such as earnings guidance and interest rates, not only the shape of the chart."
+      ],
+      "rule": "Before you trust a signal, compare what happened after it with what happens on an ordinary day.",
+      "terms": [
+        "moving-average",
+        "index",
+        "vix",
+        "lookback-period"
+      ]
     }
   ]
 }
