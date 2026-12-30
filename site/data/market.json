@@ -1,10 +1,9 @@
 {
  "meta": {
   "mode": "live",
-  "generatedAt": "2026-12-29T22:18:47.692Z",
+  "generatedAt": "2026-12-30T11:32:31.012Z",
   "generator": "scripts/fetch-market.mjs",
-  "status": "partial",
-  "message": "Some sources failed: fin: We have detected your API key as *** and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly remove all daily rate limits.; kept last good value from 2026-12-28T21:00:00.000Z; health: Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-second burst limit, and instantly unlock all premium endpoints; kept last good value from 2026-12-28T21:00:00.000Z; discr: Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-second burst limit, and instantly unlock all premium endpoints; kept last good value from 2026-12-28T21:00:00.000Z; staples: Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-second burst limit, and instantly unlock all premium endpoints; kept last good value from 2026-12-28T21:00:00.000Z; energy: Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-second burst limit, and instantly unlock all premium endpoints; kept last good value from 2026-12-28T21:00:00.000Z; indust: Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-second burst limit, and instantly unlock all premium endpoints; kept last good value from 2026-12-28T21:00:00.000Z; mat: Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-second burst limit, and instantly unlock all premium endpoints; kept last good value from 2026-12-28T21:00:00.000Z; util: Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-second burst limit, and instantly unlock all premium endpoints; kept last good value from 2026-12-28T21:00:00.000Z; re: Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-second burst limit, and instantly unlock all premium endpoints; kept last good value from 2026-12-28T21:00:00.000Z; comm: Thank you for using Alpha Vantage! Please consider spreading out your free API requests more sparingly (1 request per second). You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to lift the free key rate limit (25 requests per day), raise the per-second burst limit, and instantly unlock all premium endpoints; kept last good value from 2026-12-28T21:00:00.000Z"
+  "status": "ok"
  },
  "indicators": [
   {
@@ -26,8 +25,8 @@
    "decimals": 2,
    "proxy": "SPY ETF used because FRED publishes the S&P 500 index level a day late.",
    "index": {
-    "value": 7418.97,
-    "asOf": "2026-12-28T21:00:00.000Z",
+    "value": 7393.4,
+    "asOf": "2026-12-29T21:00:00.000Z",
     "source": {
      "name": "FRED (St. Louis Fed)",
      "url": "https://fred.stlouisfed.org/series/SP500"
@@ -40,11 +39,11 @@
    "group": "equities",
    "unit": "index points",
    "term": "index",
-   "value": 25090.63,
-   "change": -0.383,
+   "value": 24936.33,
+   "change": -0.615,
    "changeKind": "pct",
-   "week": 0.813,
-   "asOf": "2026-12-28T21:00:00.000Z",
+   "week": -0.324,
+   "asOf": "2026-12-29T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "FRED (St. Louis Fed)",
@@ -58,11 +57,11 @@
    "group": "equities",
    "unit": "index points",
    "term": "index",
-   "value": 50481.92,
-   "change": -0.113,
+   "value": 50455.94,
+   "change": -0.051,
    "changeKind": "pct",
-   "week": 1.83,
-   "asOf": "2026-12-28T21:00:00.000Z",
+   "week": 1.317,
+   "asOf": "2026-12-29T21:00:00.000Z",
    "dataType": "eod",
    "source": {
     "name": "FRED (St. Louis Fed)",
@@ -204,15 +203,15 @@
    "group": "volatility",
    "unit": "index (annualized %)",
    "term": "vix",
-   "value": 15.43,
-   "change": 0.61,
+   "value": 15.55,
+   "change": 0.12,
    "changeKind": "abs",
-   "week": -1.96,
-   "asOf": "2026-12-28T21:00:00.000Z",
+   "week": -1.45,
+   "asOf": "2026-12-29T21:00:00.000Z",
    "dataType": "eod",
    "source": {
-    "name": "FRED (St. Louis Fed)",
-    "url": "https://fred.stlouisfed.org/series/VIXCLS"
+    "name": "Cboe (VIX daily history)",
+    "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/"
    },
    "decimals": 2
   }
