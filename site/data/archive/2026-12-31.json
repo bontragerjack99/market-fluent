@@ -1,0 +1,472 @@
+{
+  "meta": {
+    "mode": "live",
+    "kind": "daily",
+    "generatedAt": "2026-12-31T12:44:29Z",
+    "generator": "claude-daily-task",
+    "coversFrom": "2026-12-29T21:00:00Z",
+    "coversTo": "2026-12-31T12:44:29Z",
+    "status": "ok",
+    "message": "Recap of Wednesday, Dec. 30. All 11 sector returns are up to date again. The dollar index is as of Dec. 24 and the WTI card is a cash price from Dec. 29, so neither shows the latest moves. Prices from this morning are early and will change. Weekly jobless claims were not out when this was written."
+  },
+  "headline": "Stocks fall a third day, then a report on possible Iran strikes lifts oil and yields overnight",
+  "summary": [
+    "Stocks fell broadly on Wednesday. SPY lost 0.90%, the Nasdaq 0.83% and the Dow 0.98%. All 11 sectors dropped, and about 86% of S&P 500 stocks closed lower. The [[equal-weight|equal-weight]] fund (RSP) lost 0.92%, almost the same as SPY, so this was not just a big-tech problem. Small companies did worse: IWM fell 1.55%.",
+    "The Fed's [[fomc-minutes|minutes]] came out at 2 p.m. ET and leaned toward more rate increases. But SPY was already down 1.03% a minute earlier. The minutes may have added to the selling, but they did not start it.",
+    "The bigger news reached markets overnight. The New York Times reported that Trump is considering a return to major strikes on Iran. Oil rose about 6% early today. That reversed Wednesday's drop, which followed a surprise rise in [[crude-inventories|crude inventories]]. The 10-year [[treasury-yield|yield]], 5.06% at Wednesday's close, was near 5.15% this morning.",
+    "Trump also set a 15% [[tariff|tariff]] on refined copper starting tomorrow, and copper mining stocks jumped before the open. Today is the last session of 2026. The S&P 500 was up 7.1% for the year through Wednesday, but it needs a gain of about 0.2% today to avoid a fourth losing month in a row."
+  ],
+  "byAsset": [
+    {
+      "asset": "U.S. stocks",
+      "text": "Wednesday: SPY -0.90%, Nasdaq -0.83%, Dow -0.98%, small caps (IWM) -1.55%, equal-weight RSP -0.92%. SPY is still up 0.12% over five sessions because that count starts at the Dec. 22 close. Early today S&P 500 futures were down about 0.4% (Reuters, Bloomberg)."
+    },
+    {
+      "asset": "International",
+      "text": "Europe's STOXX 600 was down 0.1% early today but up almost 12% for the year (Bloomberg). China's official factory survey was 49.5 in December, up from 49.4. Below 50 means activity is still shrinking."
+    },
+    {
+      "asset": "Bonds and yields",
+      "text": "Wednesday's close: 10-year 5.06%, down 1 bp, and 2-year 4.83%, down 2 bp. Early today the 10-year was up 7 bp near 5.15% (Bloomberg). When yields rise, prices of existing bonds fall."
+    },
+    {
+      "asset": "Currencies",
+      "text": "The official broad dollar index was 125.37 on Dec. 24. A narrower dollar index rose on Wednesday to its highest since March 2025 (Finance in Time). Early today the euro was at $1.0587 (Bloomberg)."
+    },
+    {
+      "asset": "Commodities",
+      "text": "WTI futures settled at $76.36 on Wednesday, down 3.3%, then rose to about $81 early today. Brent's March contract was near $89. Our WTI card shows $80.90, a Dec. 29 cash price. Gold (GLD) fell 0.62% Wednesday; spot gold was up 1% early today."
+    },
+    {
+      "asset": "Volatility",
+      "text": "The VIX rose 1.27 points to 16.82. That is a clear step up in one day, but it is still 0.53 points lower than five sessions ago."
+    },
+    {
+      "asset": "Crypto",
+      "text": "Bitcoin was about $51,008 early today, up 4.5%. Bloomberg linked the rise to progress among developers on a plan to improve its security."
+    }
+  ],
+  "takeaways": [
+    {
+      "id": "t1",
+      "title": "The Fed leaned toward more increases, but stocks were already falling",
+      "confidence": "well-supported",
+      "reported": "In the minutes of the Dec. 8-9 meeting, almost all officials said further rate increases would likely be appropriate if the economy develops as they expect. Almost all saw inflation risks as \"elevated and tilted to the upside.\" A couple said an increase of more than a quarter point could become appropriate if inflation does not improve.",
+      "marketDid": "SPY closed down 0.90%. The 2-year yield, which follows Fed expectations closely, fell 2 bp to 4.83%. The 10-year fell 1 bp to 5.06%.",
+      "relationship": "The clock says the minutes were not the main cause. SPY was down 0.79% at 1:03 p.m. ET and 1.03% at 1:59 p.m. The minutes came out at 2:00. SPY reached its low, down 1.27%, at 2:42 and then recovered some of it (StockTitan).",
+      "uncertain": "We do not know what started the selling. Large tech stocks were weak, and trading was thin because many big investors had finished their year. Thin trading can make moves larger.",
+      "counterpoints": [
+        "If the minutes had truly surprised investors, the 2-year yield would normally rise. It fell.",
+        "The odds of a January increase were 85% in the morning and still 85% just after the release (StockTitan)."
+      ],
+      "wouldChange": "The Jan. 8 jobs report and Jan. 13 inflation report. Both are newer than the Dec. 8-9 meeting, so they can change officials' minds.",
+      "whyMatters": "Many headlines will say stocks fell because of the Fed. When a client repeats that, check what the market was doing before the news came out.",
+      "sources": [
+        "s5",
+        "s2",
+        "s4",
+        "s1"
+      ],
+      "learn": "catalysts"
+    },
+    {
+      "id": "t2",
+      "title": "Oil fell on a supply surprise, then jumped on a war report",
+      "confidence": "well-supported",
+      "reported": "U.S. crude inventories rose 5 million barrels last week, when analysts expected a drop of 2.1 million. Later, the New York Times reported that Trump is considering a return to major strikes on Iran. He has not made a final decision.",
+      "marketDid": "Energy (XLE) fell 0.70% on Wednesday, a bit less than SPY's 0.90%. XLE is still up 1.99% over five sessions. Our market data does not yet include this morning's moves.",
+      "relationship": "WTI futures fell 3.3% on Wednesday to $76.36, then rose about 6% to around $81 early today. Bond yields rose too. The likely link is inflation: if oil stays expensive, the Fed has more reason to keep raising rates.",
+      "uncertain": "This is a report about a possible decision, not an event. Bloomberg notes that Trump has weighed strikes several times this year and then dropped the idea. The price could fall back just as fast.",
+      "counterpoints": [
+        "Oil was already falling on Wednesday before the official report, after an industry estimate had shown an even larger rise of 8.5 million barrels.",
+        "At about $81, WTI futures are only about $2 above Tuesday's settlement, so much of this jump just undoes Wednesday's fall."
+      ],
+      "wouldChange": "A clear White House decision either way, or evidence that tankers through the Strait of Hormuz are being disrupted.",
+      "whyMatters": "Oil reaches a client's portfolio through more than energy stocks. It can raise inflation, push up yields and lower the value of bonds they already own.",
+      "sources": [
+        "s9",
+        "s8",
+        "s7",
+        "s10",
+        "s2"
+      ],
+      "learn": "yields"
+    },
+    {
+      "id": "t3",
+      "title": "A copper tariff lifted U.S. miners, but copper buyers will pay for it",
+      "confidence": "well-supported",
+      "reported": "The White House set a 15% tariff on imports of refined copper and copper alloys from Jan. 1, 2027, rising to 30% on Jan. 1, 2028. Reuters says the U.S. imports about half the copper it uses and that Chile supplies 46% of refined copper imports.",
+      "marketDid": "Materials (XLB) was Wednesday's weakest sector, down 1.70%. The tariff was announced after that close, so our numbers do not show the reaction yet.",
+      "relationship": "The reaction before today's open fits the news. Freeport-McMoRan, which mines and refines copper in the U.S., was up nearly 13%. U.S. copper futures jumped as much as 18%, while London copper rose at most 9% and later slipped back to a 2.6% gain. A tariff raises the U.S. price above the price elsewhere.",
+      "uncertain": "Some countries may win exemptions. The U.S. also holds about a year's supply of refined copper, bought partly in advance (Reuters), which could soften the effect at first.",
+      "counterpoints": [
+        "Companies that make electrical equipment and cars would pay more for copper, which could reduce their profits or raise prices.",
+        "Miners were up before the open. Early moves often shrink once full trading begins."
+      ],
+      "wouldChange": "An exemption for Chile. That would remove much of the tariff's effect on U.S. prices.",
+      "whyMatters": "A tariff creates winners and losers inside the same market. Ask who sells the product and who has to buy it.",
+      "sources": [
+        "s11",
+        "s12",
+        "s13",
+        "s7"
+      ],
+      "learn": "catalysts"
+    }
+  ],
+  "sectorNews": {
+    "tech": [
+      {
+        "text": "Tech (XLK) fell 0.63%, less than the market. Nvidia lost 2.5%, while security software rose for a second day after Google's code theft: Okta gained 4.8% and CrowdStrike 3.4%.",
+        "sources": [
+          "s1"
+        ]
+      }
+    ],
+    "health": [
+      {
+        "text": "Health care held up best, down 0.56%. Abbott rose 4.2% after Medicare raised its payment for the company's Cologuard Plus cancer screening test.",
+        "sources": [
+          "s1",
+          "s17"
+        ]
+      }
+    ],
+    "mat": [
+      {
+        "text": "Materials fell 1.70%, the worst sector, before the copper tariff was announced. In early trading today, Freeport-McMoRan was up nearly 13% and Southern Copper 6.7%.",
+        "sources": [
+          "s13"
+        ]
+      }
+    ],
+    "comm": [
+      {
+        "text": "Communication Services fell 1.31% and is the weakest sector over five sessions, down 1.49%. Meta lost 2.3% and Alphabet 1.2% on Wednesday.",
+        "sources": [
+          "s4"
+        ]
+      }
+    ],
+    "discr": [
+      {
+        "text": "Trump signed a law banning Chinese cars from the U.S. until at least 2042. That protects U.S. carmakers from cheaper rivals, but critics say it leaves buyers with fewer affordable electric cars. Separately, homebuilder Lennar fell 4.2% to its lowest close since July 2020.",
+        "sources": [
+          "s14",
+          "s1"
+        ]
+      }
+    ],
+    "energy": [
+      {
+        "text": "Energy (XLE) fell 0.70% on Wednesday as oil dropped. Before the open today, Exxon was up about 1.5% and Chevron 1.4% as oil rebounded.",
+        "sources": [
+          "s8"
+        ]
+      }
+    ]
+  },
+  "watchNext": [
+    {
+      "when": "2026-12-31T13:30:00Z",
+      "event": "Weekly jobless claims",
+      "why": "Forecasts are near 188,000, up from 181,000. Both are low. Holidays distort this number, so one jump is not a trend.",
+      "source": "s18"
+    },
+    {
+      "when": "2026-12-31T19:00:00Z",
+      "event": "Bond market's recommended early close, 2:00 p.m. ET",
+      "why": "The 10-year is on track for its first year-end above 5% since 2001 (Quartz). Prices can jump around when few people are trading.",
+      "source": "s24"
+    },
+    {
+      "when": "2026-12-31T21:00:00Z",
+      "event": "Last stock market close of 2026",
+      "why": "Stocks trade a full day. The S&P 500 has never fallen in September, October, November and December of the same year since the index began in 1957 (Reuters). It needs about +0.2% today to avoid that.",
+      "source": "s6"
+    },
+    {
+      "when": "2027-01-01",
+      "event": "U.S. markets closed for New Year's Day",
+      "why": "The copper tariff and the chip export law both take effect. Stocks cannot react until Monday, Jan. 4.",
+      "source": "s25"
+    },
+    {
+      "when": "2027-01-05T15:00:00Z",
+      "event": "ISM manufacturing survey for December",
+      "why": "The forecast is 55.0, down from 55.4 (Admiral Markets). Chicago's survey just missed badly, at 53.9 against about 56 expected. A similar miss here would suggest the slowdown is national.",
+      "source": "s19"
+    },
+    {
+      "when": "2027-01-05T15:00:00Z",
+      "event": "Job openings for November (JOLTS)",
+      "why": "The forecast is 7.75 million (Admiral Markets), about the same as October. A sharp drop would suggest companies are hiring less.",
+      "source": "s21"
+    },
+    {
+      "when": "2027-01-06",
+      "event": "Conagra earnings (morning; Q&A at 9:30 a.m. ET)",
+      "why": "Shows whether shoppers accept higher packaged-food prices or switch to cheaper brands.",
+      "source": "s27"
+    },
+    {
+      "when": "2027-01-06",
+      "event": "Constellation Brands earnings (after the close)",
+      "why": "Our calendar says Jan. 5, but the company says Jan. 6. Its beer sales are a clue about how freely people are spending.",
+      "source": "s26"
+    },
+    {
+      "when": "2027-01-06",
+      "event": "Jefferies earnings (after the close)",
+      "why": "Our calendar says Jan. 5, but the company says Jan. 6. It is an early look at deal and trading activity before the big banks report.",
+      "source": "s22"
+    },
+    {
+      "when": "2027-01-07T15:00:00Z",
+      "event": "ISM services survey for December",
+      "why": "The forecast is 55.3, down from 55.8 (Admiral Markets). Services are most of the economy, so this matters more than the factory survey.",
+      "source": "s19"
+    },
+    {
+      "when": "2027-01-08T13:30:00Z",
+      "event": "December jobs report",
+      "why": "The forecast is a gain of 70,000 jobs after a loss of 6,000 in November (Admiral Markets). A second loss would make a January rate increase harder to defend.",
+      "source": "s21"
+    },
+    {
+      "when": "2027-01-13T13:30:00Z",
+      "event": "December consumer prices (CPI)",
+      "why": "The last CPI report before the Fed decides. A clear slowdown would challenge the case for a January increase.",
+      "source": "s21"
+    },
+    {
+      "when": "2027-01-27",
+      "event": "Fed decision (meeting Jan. 26-27)",
+      "why": "Futures put the odds of a quarter-point increase at about 85%. With odds that high, no increase would be the surprise.",
+      "source": "s23"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Stock Market Today: December 30, 2026",
+      "publisher": "TheStreet Pro",
+      "type": "reporting",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-30",
+      "publishedAt": "2026-12-30T21:39:00Z"
+    },
+    {
+      "id": "s2",
+      "title": "Stock Market Today, December 30, 2026: S&P 500 Falls for a Third Day",
+      "publisher": "StockTitan",
+      "type": "reporting",
+      "url": "https://stocktitan.net/articles/stock-market-today-live-december-30-2026",
+      "publishedAt": null
+    },
+    {
+      "id": "s3",
+      "title": "How major US stock indexes fared Wednesday 12/30/2026",
+      "publisher": "Associated Press via Yahoo Finance",
+      "type": "reporting",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html",
+      "publishedAt": null
+    },
+    {
+      "id": "s4",
+      "title": "Wall Street's third straight loss was mostly in place before the Fed minutes arrived",
+      "publisher": "Finance in Time",
+      "type": "reporting",
+      "url": "https://financeintime.com/news/2026/12/30/wall-street-was-already-falling-for-a-third-day-when-the-fed-minutes-arrived",
+      "publishedAt": null
+    },
+    {
+      "id": "s5",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "publisher": "Federal Reserve",
+      "type": "primary",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "publishedAt": "2026-12-30T19:00:00Z"
+    },
+    {
+      "id": "s6",
+      "title": "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite",
+      "publisher": "Reuters via WTVB",
+      "type": "reporting",
+      "url": "https://wtvbam.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/",
+      "publishedAt": "2026-12-31T11:45:00Z"
+    },
+    {
+      "id": "s7",
+      "title": "Oil Jump Weighs on Stocks and Bonds Into Year-End: Markets Wrap",
+      "publisher": "Bloomberg via SWI swissinfo.ch",
+      "type": "reporting",
+      "url": "https://www.swissinfo.ch/eng/oil-jump-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
+      "publishedAt": null
+    },
+    {
+      "id": "s8",
+      "title": "Oil jumps more than 5% on report Trump is considering renewed major strikes on Iran",
+      "publisher": "StockAnalysis",
+      "type": "reporting",
+      "url": "https://stockanalysis.com/news/oil-jumps-trump-weighs-iran-strikes/",
+      "publishedAt": "2026-12-31T09:48:00Z"
+    },
+    {
+      "id": "s9",
+      "title": "US crude stocks and distillate inventories rise, gasoline inventories fall, EIA says",
+      "publisher": "BOE Report",
+      "type": "reporting",
+      "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/",
+      "publishedAt": null
+    },
+    {
+      "id": "s10",
+      "title": "10-year Treasury yield tops 5.1% as oil jumps on Iran strike report",
+      "publisher": "Quartz",
+      "type": "reporting",
+      "url": "https://qz.com/treasury-yield-oil-jumps-trump-iran-strikes-123126",
+      "publishedAt": null
+    },
+    {
+      "id": "s11",
+      "title": "Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry",
+      "publisher": "The White House",
+      "type": "primary",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+      "publishedAt": null
+    },
+    {
+      "id": "s12",
+      "title": "Trump hits refined copper imports with 15% tariff",
+      "publisher": "Reuters via Yahoo Finance",
+      "type": "reporting",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html",
+      "publishedAt": "2026-12-31T10:53:00Z"
+    },
+    {
+      "id": "s13",
+      "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
+      "publisher": "Reuters via Yahoo Finance",
+      "type": "reporting",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/copper-miners-rise-trump-announces-103355577.html",
+      "publishedAt": null
+    },
+    {
+      "id": "s14",
+      "title": "Copper surges as Trump imposes 15% tariff and signs Chinese car ban into law",
+      "publisher": "The National",
+      "type": "reporting",
+      "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
+      "publishedAt": null
+    },
+    {
+      "id": "s15",
+      "title": "Chicago PMI Expands for Fourth Consecutive Month",
+      "publisher": "Advisor Perspectives",
+      "type": "reporting",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/30/chicago-pmi-december-2026",
+      "publishedAt": null
+    },
+    {
+      "id": "s16",
+      "title": "China's factories shrink for a third month, but high-tech makers are still growing",
+      "publisher": "investingLive",
+      "type": "reporting",
+      "url": "https://investinglive.com/news/china-s-factories-shrink-for-a-third-month-but-high-tech-makers-are-still-growing/",
+      "publishedAt": null
+    },
+    {
+      "id": "s17",
+      "title": "Why Is Abbott (ABT) Stock Up Today? CMS Raises Cologuard Plus Payment",
+      "publisher": "GuruFocus",
+      "type": "reporting",
+      "url": "https://www.gurufocus.com/news/9275778/why-is-abbott-abt-stock-up-today-cms-raises-cologuard-plus-payment",
+      "publishedAt": null
+    },
+    {
+      "id": "s18",
+      "title": "Stock Market Today, December 30, 2026: Wall Street Falls for a Third Day After Hawkish Fed Minutes",
+      "publisher": "Eurasia Business News",
+      "type": "reporting",
+      "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/",
+      "publishedAt": "2026-12-30T23:49:00Z"
+    },
+    {
+      "id": "s19",
+      "title": "ISM PMI Reports release dates",
+      "publisher": "Institute for Supply Management",
+      "type": "primary",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "publishedAt": null
+    },
+    {
+      "id": "s20",
+      "title": "Week Ahead 4-8 January 2027: Will Jobs Jolt Markets?",
+      "publisher": "Admiral Markets",
+      "type": "commentary",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027",
+      "publishedAt": null
+    },
+    {
+      "id": "s21",
+      "title": "Release schedule, January 2027",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "type": "primary",
+      "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+      "publishedAt": null
+    },
+    {
+      "id": "s22",
+      "title": "Jefferies to Release its Fourth-Quarter and Annual 2026 Financial Results on January 6, 2027",
+      "publisher": "Jefferies via Business Wire / Morningstar",
+      "type": "primary",
+      "url": "https://www.morningstar.com/news/business-wire/20261216099358/jefferies-to-release-its-fourth-quarter-and-annual-2026-financial-results-on-january-6-2027",
+      "publishedAt": null
+    },
+    {
+      "id": "s23",
+      "title": "FOMC meeting calendars, statements and minutes",
+      "publisher": "Federal Reserve",
+      "type": "primary",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "publishedAt": null
+    },
+    {
+      "id": "s24",
+      "title": "Fixed Income Market Close Recommendations for New Year's Day Holiday",
+      "publisher": "SIFMA",
+      "type": "primary",
+      "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-new-years-day-holiday-2026",
+      "publishedAt": null
+    },
+    {
+      "id": "s25",
+      "title": "NYSE Group holiday and early closings calendar, 2026 to 2028",
+      "publisher": "Intercontinental Exchange",
+      "type": "primary",
+      "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/",
+      "publishedAt": null
+    },
+    {
+      "id": "s26",
+      "title": "Constellation Brands to Report Third Quarter Fiscal 2027 Results on January 6, 2027, After Market Close",
+      "publisher": "Constellation Brands via Finviz",
+      "type": "primary",
+      "url": "https://finviz.com/news/432568/constellation-brands-to-report-third-quarter-fiscal-2027-financial-results-on-january-6-2027-after-market-close-and-host-conference-call-on-january-7-2027-at-8-00-am-et",
+      "publishedAt": null
+    },
+    {
+      "id": "s27",
+      "title": "Conagra Sets Jan. 6 Release for Fiscal 2027 Second-Quarter Results",
+      "publisher": "EconoTimes",
+      "type": "reporting",
+      "url": "https://econotimes.com/Conagra-Sets-Jan-6-Release-for-Fiscal-2027-Second-Quarter-Results-1783343",
+      "publishedAt": null
+    }
+  ],
+  "teach": [
+    "catalysts",
+    "yields"
+  ]
+}

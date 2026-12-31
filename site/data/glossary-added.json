@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T12:44:25Z",
+    "generatedAt": "2026-12-31T12:44:29Z",
     "generator": "claude-daily-task"
   },
   "terms": [
@@ -419,6 +419,32 @@
         "basis-point"
       ],
       "addedOn": "2026-12-30"
+    },
+    {
+      "id": "tariff",
+      "term": "Tariff",
+      "short": "A tax on goods brought in from another country, paid by the importer.",
+      "long": "A tariff makes imported goods more expensive, so sellers inside the country can often charge more too. That helps domestic producers and hurts businesses and shoppers who buy the product. Who ends up paying depends on how easily buyers can switch to something else.",
+      "example": "With a 15% tariff, an importer buying $10,000 of refined copper owes $1,500 in tax. The U.S. applied that rate from Jan. 1, 2027.",
+      "related": [
+        "export-controls",
+        "inflation",
+        "commodity"
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "crude-inventories",
+      "term": "Crude oil inventories",
+      "short": "The amount of crude oil held in U.S. commercial storage, reported weekly by the government.",
+      "long": "The Energy Information Administration usually publishes the number on Wednesdays. Traders compare the change with what analysts expected. A larger rise than expected suggests plenty of supply and tends to push prices down, while a surprise drop does the opposite.",
+      "example": "On Dec. 30, 2026, inventories rose 5 million barrels when a 2.1 million drop was expected. WTI futures fell 3.3% that day.",
+      "related": [
+        "wti",
+        "commodity",
+        "consensus"
+      ],
+      "addedOn": "2026-12-31"
     }
   ]
 }

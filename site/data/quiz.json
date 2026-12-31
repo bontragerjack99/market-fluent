@@ -1,44 +1,44 @@
 {
   "meta": {
     "mode": "live",
-    "generatedAt": "2026-12-30T12:45:00Z",
+    "generatedAt": "2026-12-31T12:44:29Z",
     "generator": "claude-daily-task",
     "status": "ok"
   },
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "questions": [
     {
-      "q": "The S&P 500 just made a \"death cross\". What does that tell you for certain?",
+      "q": "SPY was down 1.03% at 1:59 p.m. ET. The Fed minutes came out at 2:00 p.m. What can you conclude?",
       "choices": [
-        "The index will be lower in a year",
-        "Average prices over the last 50 days are now below the average of the last 200",
-        "Most investors are selling their stocks"
+        "The minutes caused the whole decline",
+        "The minutes did not start the decline, though they may have added to it",
+        "The minutes had no effect at all"
       ],
       "answer": 1,
-      "why": "It is a statement about past prices only. After the 38 earlier crosses since 1950, the index was higher a year later 71% of the time, close to the usual 74% (Trade Risk).",
-      "term": "moving-average"
+      "why": "A cause has to come before its effect. SPY did reach its low 42 minutes after the release, so a smaller role is still possible.",
+      "term": "fomc-minutes"
     },
     {
-      "q": "Traders expected the 7-year note to sell at about 4.97%. It sold at 4.985%. What does that gap suggest?",
+      "q": "Analysts expected U.S. crude inventories to fall 2.1 million barrels. They rose 5 million. How would you normally expect oil to react?",
       "choices": [
-        "Demand was weaker than expected",
-        "Demand was stronger than expected",
-        "The Fed raised interest rates"
+        "Fall, because there is more unsold oil than expected",
+        "Rise, because more oil in storage means strong demand",
+        "Not move, because the report covers last week"
       ],
       "answer": 0,
-      "why": "The Treasury had to offer a slightly higher yield to sell all the notes. That gap, about 1.5 basis points, is called the tail.",
-      "term": "auction-tail"
+      "why": "More oil in storage than expected suggests supply is running ahead of demand. WTI futures fell 3.3% that day, though other news can also move oil.",
+      "term": "crude-inventories"
     },
     {
-      "q": "On Tuesday the 10-year yield rose 3 bp and the 2-year did not move. What happened to the yield curve?",
+      "q": "The U.S. puts a 15% tariff on imported refined copper. Who is most likely to be hurt?",
       "choices": [
-        "It inverted",
-        "It flattened",
-        "It steepened"
+        "A U.S. company that mines and refines copper",
+        "A U.S. company that buys copper to make electrical equipment",
+        "A warehouse already holding copper in the U.S."
       ],
-      "answer": 2,
-      "why": "The gap between the two widened to 0.22 percentage points. Short yields mostly follow expected Fed moves. Long yields also reflect inflation, government borrowing and demand for long-term bonds.",
-      "term": "yield-curve"
+      "answer": 1,
+      "why": "The tariff tends to raise the U.S. copper price. That helps those who sell or already own copper here, and raises costs for those who must buy it.",
+      "term": "tariff"
     }
   ]
 }
