@@ -1,10 +1,10 @@
 {
  "meta": {
   "mode": "live",
-  "generatedAt": "2026-12-30T23:28:02.449Z",
+  "generatedAt": "2026-12-31T11:37:00.635Z",
   "generator": "scripts/fetch-earnings.mjs",
   "status": "ok",
-  "note": "The free calendar had 101 entries from 3 days ago to 7 days ahead, and 9 are large companies with a date we can use. It can miss companies or list a wrong date, so check a company's investor relations page."
+  "note": "The free calendar had 111 entries from 3 days ago to 7 days ahead, and 10 are large companies with a date we can use. It can miss companies or list a wrong date, so check a company's investor relations page."
  },
  "estimateSource": {
   "name": "Finnhub consensus",
@@ -60,7 +60,7 @@
    "ticker": "PSMT",
    "company": "PriceSmart, Inc.",
    "date": "2027-01-06",
-   "hour": "unknown",
+   "hour": "amc",
    "epsEstimate": 1.4647,
    "revenueEstimate": 1585945980,
    "dataType": "eod"
@@ -87,9 +87,18 @@
    "ticker": "WS",
    "company": "Worthington Steel Inc",
    "date": "2027-01-06",
-   "hour": "unknown",
+   "hour": "amc",
    "epsEstimate": 1.0197,
    "revenueEstimate": 3030414500,
+   "dataType": "eod"
+  },
+  {
+   "ticker": "LW",
+   "company": "Lamb Weston Holdings, Inc.",
+   "date": "2027-01-07",
+   "hour": "unknown",
+   "epsEstimate": 0.8926,
+   "revenueEstimate": 1693566262,
    "dataType": "eod"
   }
  ],
