@@ -1,7 +1,7 @@
 {
  "meta": {
   "mode": "live",
-  "generatedAt": "2027-01-01T11:35:26.098Z",
+  "generatedAt": "2027-01-01T22:22:39.257Z",
   "generator": "scripts/fetch-market.mjs",
   "status": "partial",
   "message": "Some sources failed: Treasury yields: HTTP 404; using FRED"
