@@ -445,6 +445,32 @@
         "consensus"
       ],
       "addedOn": "2026-12-31"
+    },
+    {
+      "id": "geopolitical-risk-premium",
+      "term": "Geopolitical risk premium",
+      "short": "The extra amount buyers pay for something because war or politics might disrupt its supply.",
+      "long": "The disruption has not happened yet, so the premium reflects fear, not a shortage. It can disappear quickly if tension eases, or grow if supply is really cut. Nobody can measure it exactly, because it is mixed with every other reason the price moved.",
+      "example": "On Dec. 31, 2026, Brent crude rose 7.1% to $90.33 after a report that the U.S. was considering strikes on Iran. No new strikes had happened.",
+      "related": [
+        "commodity",
+        "wti",
+        "risk-off"
+      ],
+      "addedOn": "2027-01-01"
+    },
+    {
+      "id": "hedging",
+      "term": "Hedging",
+      "short": "Taking a position that should gain if something you depend on moves against you.",
+      "long": "A hedge works like insurance: it reduces a possible loss, but it costs money or gives up some gain. Companies hedge fuel, currencies and interest rates. Investors can hedge a portfolio with options.",
+      "example": "Norwegian Cruise Line had hedged 42% of its 2027 fuel by mid-October 2026. If fuel prices rise, the hedge offsets part of the extra cost. The other 58% has no such protection.",
+      "related": [
+        "options",
+        "futures-contract",
+        "commodity"
+      ],
+      "addedOn": "2027-01-01"
     }
   ]
 }

@@ -292,6 +292,43 @@
         "vix",
         "lookback-period"
       ]
+    },
+    {
+      "id": "oil-jump-vs-energy-stocks",
+      "date": "2027-01-01",
+      "title": "Oil jumped 6%. Why did energy stocks barely move?",
+      "prompt": "Thursday, Dec. 31 (end of day): the energy fund XLE rose 0.11% while SPY fell 0.85%. XLE is up 1.95% over five sessions and 0.06% over three months. U.S. crude futures settled up 5.9% at $80.87 (TheStreet Pro).",
+      "claim": "Oil is soaring, so energy stocks should soar too. They have not caught up yet, so they must be cheap.",
+      "why": [
+        {
+          "point": "A stock is priced on years of oil, not one day.",
+          "explain": "Producers will sell oil for many years. A one-day jump matters a lot only if investors think the higher price will last. This one came from a report about a possible decision."
+        },
+        {
+          "point": "Much of the jump undid the day before.",
+          "explain": "WTI futures fell 3.3% on Wednesday to $76.36, from about $79. After Thursday's rise, oil was only about 2% higher than on Tuesday."
+        },
+        {
+          "point": "The whole market was falling.",
+          "explain": "XLE beat SPY by 0.96 percentage points. Next to other stocks, energy had a good day. The small gain hides that."
+        },
+        {
+          "point": "Part of the claim holds up.",
+          "explain": "Over longer periods, oil and energy stocks do tend to move together. Exxon was up 34.5% for 2026 as of Thursday morning, while WTI was up nearly 41% (Reuters). The link is real, but it is loose from day to day."
+        }
+      ],
+      "betterChecks": [
+        "Compare XLE with SPY, not with oil. That shows whether energy stocks are gaining on the market.",
+        "Look at oil futures for delivery a year or more ahead. If only the nearest months jump, traders expect the problem to be short.",
+        "Read what producers say about the oil price they plan around in their next earnings reports."
+      ],
+      "rule": "A stock that ignores a headline is not always late. Investors may simply doubt that the news will last.",
+      "terms": [
+        "geopolitical-risk-premium",
+        "wti",
+        "relative-strength",
+        "futures-contract"
+      ]
     }
   ]
 }

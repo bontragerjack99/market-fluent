@@ -1,44 +1,44 @@
 {
   "meta": {
     "mode": "live",
-    "generatedAt": "2026-12-31T12:44:29Z",
+    "generatedAt": "2027-01-01T12:43:37Z",
     "generator": "claude-daily-task",
     "status": "ok"
   },
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "questions": [
     {
-      "q": "SPY was down 1.03% at 1:59 p.m. ET. The Fed minutes came out at 2:00 p.m. What can you conclude?",
+      "q": "Oil jumps 7% on a report that strikes on Iran are being considered. No supply has been lost. What best describes much of the jump?",
       "choices": [
-        "The minutes caused the whole decline",
-        "The minutes did not start the decline, though they may have added to it",
-        "The minutes had no effect at all"
-      ],
-      "answer": 1,
-      "why": "A cause has to come before its effect. SPY did reach its low 42 minutes after the release, so a smaller role is still possible.",
-      "term": "fomc-minutes"
-    },
-    {
-      "q": "Analysts expected U.S. crude inventories to fall 2.1 million barrels. They rose 5 million. How would you normally expect oil to react?",
-      "choices": [
-        "Fall, because there is more unsold oil than expected",
-        "Rise, because more oil in storage means strong demand",
-        "Not move, because the report covers last week"
+        "A geopolitical risk premium",
+        "Proof that there is an oil shortage",
+        "A rise in crude inventories"
       ],
       "answer": 0,
-      "why": "More oil in storage than expected suggests supply is running ahead of demand. WTI futures fell 3.3% that day, though other news can also move oil.",
-      "term": "crude-inventories"
+      "why": "Buyers are paying extra for something that might happen. If the threat fades, that extra amount can disappear quickly.",
+      "term": "geopolitical-risk-premium"
     },
     {
-      "q": "The U.S. puts a 15% tariff on imported refined copper. Who is most likely to be hurt?",
+      "q": "Over three months, SPY is down 5.31% while equal-weight RSP is up 2.07%. What does that tell you?",
       "choices": [
-        "A U.S. company that mines and refines copper",
-        "A U.S. company that buys copper to make electrical equipment",
-        "A warehouse already holding copper in the U.S."
+        "Most large companies did well and small ones did badly",
+        "The biggest companies pulled the index down",
+        "RSP must hold different companies from SPY"
       ],
       "answer": 1,
-      "why": "The tariff tends to raise the U.S. copper price. That helps those who sell or already own copper here, and raises costs for those who must buy it.",
-      "term": "tariff"
+      "why": "Both funds hold the S&P 500. SPY gives the biggest companies more weight, so when they fall hard, SPY falls more than RSP.",
+      "term": "equal-weight"
+    },
+    {
+      "q": "The 10-year Treasury yield rose 15 basis points on Thursday. A client already owns 10-year Treasuries. What happened to the price of those bonds?",
+      "choices": [
+        "It rose, because they now pay more",
+        "It fell, because new bonds pay more than theirs",
+        "Nothing, because the government guarantees the price"
+      ],
+      "answer": 1,
+      "why": "Their bonds keep paying the old, lower rate, so buyers will only take them at a lower price. The government guarantees the payments, not the price before maturity.",
+      "term": "bond-price"
     }
   ]
 }
