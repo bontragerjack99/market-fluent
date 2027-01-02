@@ -1,44 +1,44 @@
 {
   "meta": {
     "mode": "live",
-    "generatedAt": "2027-01-01T12:43:37Z",
+    "generatedAt": "2027-01-02T12:44:47Z",
     "generator": "claude-daily-task",
     "status": "ok"
   },
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "questions": [
     {
-      "q": "Oil jumps 7% on a report that strikes on Iran are being considered. No supply has been lost. What best describes much of the jump?",
+      "q": "On Saturday, one weekend market shows U.S. crude up 14% and another shows nearly 8%. What best explains the difference?",
       "choices": [
-        "A geopolitical risk premium",
-        "Proof that there is an oil shortage",
-        "A rise in crude inventories"
+        "One of them must be reporting a false price",
+        "Few people are trading, so prices can drift apart",
+        "Oil is worth more on some platforms"
+      ],
+      "answer": 1,
+      "why": "In a busy market, traders would buy the cheaper one and sell the other until the prices matched. With low liquidity, that happens slowly.",
+      "term": "liquidity"
+    },
+    {
+      "q": "A client sets a stop-loss order at 5% below the last close. Bad news breaks over the weekend and the stock opens 9% lower. What most likely happens?",
+      "choices": [
+        "The order sells at exactly 5% down",
+        "The order is cancelled because the price was skipped",
+        "The order sells near the open, about 9% down"
+      ],
+      "answer": 2,
+      "why": "A standard stop-loss becomes a sell order at the next available price. There were no trades at 5% down, so it could not sell there.",
+      "term": "price-gap"
+    },
+    {
+      "q": "War cuts off some oil exports. Why is that harder for the Fed than ordinary inflation?",
+      "choices": [
+        "It pushes prices up and slows growth at the same time",
+        "It lowers prices, so the Fed has nothing to do",
+        "The Fed can fix it by releasing more oil"
       ],
       "answer": 0,
-      "why": "Buyers are paying extra for something that might happen. If the threat fades, that extra amount can disappear quickly.",
-      "term": "geopolitical-risk-premium"
-    },
-    {
-      "q": "Over three months, SPY is down 5.31% while equal-weight RSP is up 2.07%. What does that tell you?",
-      "choices": [
-        "Most large companies did well and small ones did badly",
-        "The biggest companies pulled the index down",
-        "RSP must hold different companies from SPY"
-      ],
-      "answer": 1,
-      "why": "Both funds hold the S&P 500. SPY gives the biggest companies more weight, so when they fall hard, SPY falls more than RSP.",
-      "term": "equal-weight"
-    },
-    {
-      "q": "The 10-year Treasury yield rose 15 basis points on Thursday. A client already owns 10-year Treasuries. What happened to the price of those bonds?",
-      "choices": [
-        "It rose, because they now pay more",
-        "It fell, because new bonds pay more than theirs",
-        "Nothing, because the government guarantees the price"
-      ],
-      "answer": 1,
-      "why": "Their bonds keep paying the old, lower rate, so buyers will only take them at a lower price. The government guarantees the payments, not the price before maturity.",
-      "term": "bond-price"
+      "why": "Higher rates fight inflation but slow the economy more. Lower rates help growth but can feed inflation. Neither one produces more oil.",
+      "term": "supply-shock"
     }
   ]
 }

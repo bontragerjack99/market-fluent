@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T12:44:29Z",
+    "generatedAt": "2027-01-02T12:44:47Z",
     "generator": "claude-daily-task"
   },
   "terms": [
@@ -471,6 +471,45 @@
         "commodity"
       ],
       "addedOn": "2027-01-01"
+    },
+    {
+      "id": "liquidity",
+      "term": "Liquidity",
+      "short": "How easily you can buy or sell something without moving its price.",
+      "long": "A liquid market has many buyers and sellers, so trades happen quickly at a fair price. In a thin market, one order can move the price a lot. Liquidity often falls at night, on weekends and during a panic.",
+      "example": "On Saturday, Jan. 2, 2027, one weekend market showed U.S. crude up about 14% while another showed nearly 8%. With more traders, that difference would quickly disappear.",
+      "related": [
+        "volume",
+        "spread",
+        "futures-contract"
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "price-gap",
+      "term": "Price gap",
+      "short": "When a market opens well above or below its last close, with no trades in between.",
+      "long": "Gaps happen when big news arrives while a market is closed. Buyers and sellers agree on a new price before the first trade. A stop-loss order does not protect you from a gap, because it fills at the next available price.",
+      "example": "On March 2, 2026, after war with Iran began over a weekend, the S&P 500 opened about 1% lower. It made up the loss by the close.",
+      "related": [
+        "close",
+        "premarket",
+        "volatility"
+      ],
+      "addedOn": "2027-01-02"
+    },
+    {
+      "id": "supply-shock",
+      "term": "Supply shock",
+      "short": "A sudden drop in the supply of something important, which pushes its price up.",
+      "long": "An oil supply shock raises costs for almost everyone and slows the economy at the same time. That is hard for the Fed: raising rates fights inflation but slows growth further, and cutting rates does the opposite.",
+      "example": "After war with Iran began in February 2026, Brent crude rose from about $70 to a peak near $119 within weeks.",
+      "related": [
+        "inflation",
+        "dual-mandate",
+        "geopolitical-risk-premium"
+      ],
+      "addedOn": "2027-01-02"
     }
   ]
 }

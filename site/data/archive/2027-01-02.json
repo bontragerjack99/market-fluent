@@ -1,0 +1,460 @@
+{
+  "meta": {
+    "mode": "live",
+    "kind": "daily",
+    "generatedAt": "2027-01-02T12:44:47Z",
+    "generator": "claude-daily-task",
+    "coversFrom": "2026-12-31T21:00:00Z",
+    "coversTo": "2027-01-02T12:44:47Z",
+    "status": "ok",
+    "message": "U.S. markets were closed Friday for New Year's Day, so every market number is from Thursday, Dec. 31 or earlier, before the new strikes on Iran. The 1W column counts five trading sessions, back to Dec. 23. The dollar card is as of Dec. 24 and WTI as of Dec. 29. War reports are changing quickly and many are not independently confirmed."
+  },
+  "headline": "U.S. and Israel resume strikes on Iran with markets closed; oil reopens Sunday, stocks Monday",
+  "summary": [
+    "The U.S. and Israel began a new bombing campaign against Iran on Friday evening, Eastern time. Iran has fired back across the region, and people have been killed in several countries. U.S. markets were closed Friday for New Year's Day, so the prices in this app are from Thursday, before the strikes.",
+    "The biggest market question is oil supply. Iran said it would ban tankers from Gulf oil terminals from 8:30 a.m. ET today and attack terminals that ignore it. Qatar closed two major ports. If less oil and gas can leave the Gulf, that is a [[supply-shock|supply shock]]: prices rise while growth slows. It would be a hard problem for a [[fed|Fed]] that markets already expect to raise rates this month.",
+    "A few small weekend markets show oil up roughly 8% to 14%. They have little [[liquidity|liquidity]], so trust the direction more than the number. Regular oil futures reopen Sunday at 6:00 p.m. ET and U.S. stocks Monday at 9:30 a.m. Prices may [[price-gap|gap]], meaning they start far from Thursday's close.",
+    "The week was already weak before this news. Over the five sessions to Dec. 31, SPY fell 1.50%, ten of 11 sectors lost ground, and the 10-year [[treasury-yield|yield]] rose 18 [[basis-point|basis points]] to 5.21%."
+  ],
+  "byAsset": [
+    {
+      "asset": "U.S. stocks",
+      "text": "Closed Friday. Over five sessions to Dec. 31: SPY -1.50%, Nasdaq -2.14%, Dow -1.17%, small caps (IWM) -2.56%. None of this includes the strikes."
+    },
+    {
+      "asset": "International",
+      "text": "Most major markets were closed Friday. Tehran's main stock index fell 4.45% today (Iran International), but few foreign investors can trade there. Asia's Monday open will be a better early sign."
+    },
+    {
+      "asset": "Bonds and yields",
+      "text": "Thursday: 10-year 5.21%, 2-year 4.98%. Do not assume bonds will rally on war news. On March 2, the first trading day after the war began, the 10-year yield rose about 8 bp instead of falling. Fear of inflation from oil is the likely reason."
+    },
+    {
+      "asset": "Currencies",
+      "text": "No new U.S. figure. Our broad dollar index is from Dec. 24, at 125.37. Currency trading restarts Sunday evening."
+    },
+    {
+      "asset": "Commodities",
+      "text": "Last official settlements, Thursday: WTI $80.87, Brent $90.33. Around 6:35 a.m. ET today, WTI contracts on the crypto platform Hyperliquid were at $92.27, up 14.1%. Broker IG showed a rise of nearly 8%."
+    },
+    {
+      "asset": "Volatility",
+      "text": "The VIX closed at 17.69 on Thursday. That is not a sign that investors are calm about the war. It was measured before the strikes."
+    },
+    {
+      "asset": "Crypto",
+      "text": "Bitcoin trades all weekend, so it reacted first. It was about $47,100 at 6:35 a.m. ET, down 3.6% (Stock Analysis). It fell like a risky asset, not like a safe haven."
+    }
+  ],
+  "takeaways": [
+    {
+      "id": "t1",
+      "title": "Thursday's prices do not know about the strikes",
+      "confidence": "well-supported",
+      "reported": "The strikes began Friday evening ET, after Trump had said \"nothing imminent\" on Thursday. Israel's prime minister said the operation may be a \"prolonged effort.\"",
+      "marketDid": "On Thursday, SPY fell 0.85%, the VIX rose 0.87 points to 17.69 and the 10-year yield rose 15 bp to 5.21%.",
+      "relationship": "Every one of those moves came before the strikes. Some of the risk was priced in, because reports on Thursday said Trump was considering an attack. The attack itself was not.",
+      "uncertain": "We cannot tell how much was already priced in. Monday's moves will show what investors had not expected.",
+      "counterpoints": [
+        "Brent had already jumped 7.1% on Thursday, so part of the oil reaction may be behind us.",
+        "Markets have seen this war before. That could make the reaction smaller, or larger if investors fear a longer fight."
+      ],
+      "wouldChange": "This one ends on its own: once oil trades Sunday evening and stocks trade Monday, there will be real prices to read.",
+      "whyMatters": "A client may look at their account this weekend and feel relieved that nothing has changed. The balance uses old prices. Always check the date on a number first.",
+      "sources": [
+        "s4",
+        "s3",
+        "s17",
+        "s5"
+      ],
+      "learn": "vix"
+    },
+    {
+      "id": "t2",
+      "title": "Weekend oil prices show the direction, not the size",
+      "confidence": "uncertain",
+      "reported": "WTI contracts on Hyperliquid were up 9.2% at $88.27 in one report this morning and up 14.1% at $92.27 in another. IG's weekend market showed a rise of nearly 8%.",
+      "marketDid": "No official move yet. U.S. crude futures last settled on Thursday at $80.87, up 5.9% that day.",
+      "relationship": "All three prices point up, and they moved after the strikes, so the link is clear. But one barrel has several prices because few people are trading. In a thin market, a small order can move the price a lot.",
+      "uncertain": "Nobody knows where oil will open. Kpler, a data firm, expects Brent near $98 on Monday. That is a forecast.",
+      "counterpoints": [
+        "These markets can also be too low. Coindoo cites one earlier case where the crypto price caught less than half of the jump in regular futures.",
+        "About $480 million traded in the two main oil contracts in 24 hours, so the signal is not meaningless."
+      ],
+      "wouldChange": "If regular futures open close to the weekend prices on Sunday, those markets deserve more trust next time.",
+      "whyMatters": "Headlines will quote the most dramatic number. Ask which market it came from, at what time, and how much was trading.",
+      "sources": [
+        "s6",
+        "s7",
+        "s5",
+        "s8"
+      ],
+      "learn": "catalysts"
+    },
+    {
+      "id": "t3",
+      "title": "Watch the ships, not just the strikes",
+      "confidence": "uncertain",
+      "reported": "Ras Laffan and Mesaieed in Qatar and Sohar in Oman told ships to leave. The U.S. military reportedly stopped protecting ships crossing the Strait of Hormuz and advised them not to cross.",
+      "marketDid": "Before this news, energy (XLE) had gained 1.95% over five sessions, while SPY lost 1.50%. XLE was the only sector to rise.",
+      "relationship": "Thursday's oil jump was mostly about what might happen. Closed ports can turn that fear into a real loss of supply, which usually matters more and lasts longer. Hormuz traffic was still only about two-thirds of its prewar level: 10.9 million barrels a day against 17.1 million (Kpler).",
+      "uncertain": "We found no confirmed report of an oil terminal hit in a Gulf exporting country. Iranian state TV says Iran's own Abadan refinery was targeted. Nobody knows how long the ports will stay closed.",
+      "counterpoints": [
+        "Before the strikes, the International Energy Agency expected supply to exceed demand by about 2.5 million barrels a day in 2027. That cushion could limit the price rise.",
+        "Saudi Arabia and the UAE can send some oil by pipeline to ports outside the strait. Those ports are possible targets too."
+      ],
+      "wouldChange": "If ports reopen within days, this looks like a short scare. If tankers or terminals are hit, the risk of lasting inflation goes up.",
+      "whyMatters": "Oil reaches clients through fuel, airfares, and then interest rates. A short spike and a long shortage have very different effects on a financial plan.",
+      "sources": [
+        "s1",
+        "s2",
+        "s5"
+      ],
+      "learn": "catalysts"
+    }
+  ],
+  "sectorNews": {
+    "energy": [
+      {
+        "text": "Qatar stopped work at Ras Laffan and Mesaieed ports. This affects natural gas as well as oil: attacks in March already knocked out 17% of Qatar's liquefied gas export capacity. Higher prices help producers only if they can still ship.",
+        "sources": [
+          "s1"
+        ]
+      }
+    ],
+    "indust": [
+      {
+        "text": "Airlines and defense companies are the ones to watch on Monday. On March 2, the first trading day after the war began, Delta and United each fell more than 2% while defense stocks gained. That is one past example, not a forecast.",
+        "sources": [
+          "s10"
+        ]
+      }
+    ],
+    "discr": [
+      {
+        "text": "Update to yesterday: the 35% tariff on Canadian cars and parts starts within a week of being published in the Federal Register. Canada's Prime Minister Carney called it \"entirely unjustified\" and said Canada will act if it takes effect. Cars that qualify under the USMCA trade deal pay only on their non-U.S. parts.",
+        "sources": [
+          "s9"
+        ]
+      },
+      {
+        "text": "Tesla is expected to report fourth-quarter deliveries around today, though it has not confirmed a date. The analyst average that Tesla published is 481,871 cars.",
+        "sources": [
+          "s14"
+        ]
+      }
+    ]
+  },
+  "watchNext": [
+    {
+      "when": "2027-01-02",
+      "event": "Tesla fourth-quarter deliveries (expected, date not confirmed)",
+      "why": "Analysts average 481,871 cars. Tesla needs 483,901 for a record year, so the \"record\" headline depends on a very small gap.",
+      "source": "s14"
+    },
+    {
+      "when": "2027-01-03T23:00:00Z",
+      "event": "Oil futures reopen",
+      "why": "The first real price for oil since the strikes. Compare Brent with $90.33 and U.S. crude with $80.87. Check again after an hour, because the first trades can be extreme.",
+      "source": "s6"
+    },
+    {
+      "when": "2027-01-04T14:30:00Z",
+      "event": "U.S. stocks reopen",
+      "why": "The first session since the strikes. On March 2, the S&P 500 opened about 1% lower and closed almost flat, so the open may not tell you much.",
+      "source": "s25"
+    },
+    {
+      "when": "2027-01-05T15:00:00Z",
+      "event": "ISM manufacturing survey for December",
+      "why": "The forecast is 55.1, down from 55.4 (FX Leaders). Above 50 means factories are growing. Look at the prices part for signs of inflation.",
+      "source": "s21"
+    },
+    {
+      "when": "2027-01-05T15:00:00Z",
+      "event": "Job openings for November (JOLTS)",
+      "why": "The forecast is 7.75 million (FX Leaders). A sharp drop would suggest companies are hiring less.",
+      "source": "s22"
+    },
+    {
+      "when": "2027-01-06T13:15:00Z",
+      "event": "ADP private payrolls for December",
+      "why": "The forecast is 45,000, down from 76,000 (FX Leaders). It is an early hint about Friday's jobs report, but the two often disagree.",
+      "source": "s15"
+    },
+    {
+      "when": "2027-01-06T13:30:00Z",
+      "event": "Richmond Fed President Barkin speaks",
+      "why": "An early chance to hear a Fed official after the strikes. Listen for whether he treats higher oil as temporary or as a reason to raise rates.",
+      "source": "s16"
+    },
+    {
+      "when": "2027-01-06",
+      "event": "Conagra earnings (morning; Q&A at 9:30 a.m. ET)",
+      "why": "Shows whether shoppers accept higher packaged-food prices or switch to cheaper brands.",
+      "source": "s27"
+    },
+    {
+      "when": "2027-01-06",
+      "event": "Constellation Brands earnings (after the close)",
+      "why": "Our calendar says Jan. 5, but the company says Jan. 6. Its beer sales are a clue about how freely people are spending.",
+      "source": "s26"
+    },
+    {
+      "when": "2027-01-06",
+      "event": "Jefferies earnings (after the close)",
+      "why": "Our calendar says Jan. 5, but the company says Jan. 6. An early look at deal and trading activity before the big banks report.",
+      "source": "s23"
+    },
+    {
+      "when": "2027-01-07T15:00:00Z",
+      "event": "ISM services survey for December",
+      "why": "The forecast is 55.3 (FX Leaders). Services are most of the economy, so this matters more than the factory survey.",
+      "source": "s21"
+    },
+    {
+      "when": "2027-01-08T13:30:00Z",
+      "event": "December jobs report",
+      "why": "The forecast is a gain of 70,000 jobs with unemployment at 4.1% (FX Leaders). Weak jobs plus rising oil would leave the Fed with two problems that need opposite answers.",
+      "source": "s22"
+    },
+    {
+      "when": "2027-01-13T13:30:00Z",
+      "event": "December consumer prices (CPI)",
+      "why": "The last CPI before the Fed decides. It covers December, so it will not show what oil does now.",
+      "source": "s22"
+    },
+    {
+      "when": "2027-01-27",
+      "event": "Fed decision (meeting Jan. 26-27)",
+      "why": "Before the strikes, futures put the odds of a quarter-point increase at about 85% (Pomegra). Watch whether that changes on Monday.",
+      "source": "s24"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Middle East ports order vessels to leave after Iran threats",
+      "publisher": "Reuters via Yahoo News",
+      "type": "reporting",
+      "url": "https://www.yahoo.com/news/world/articles/middle-east-ports-order-vessels-121816638.html",
+      "publishedAt": "2027-01-02T12:18:00Z"
+    },
+    {
+      "id": "s2",
+      "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
+      "publisher": "Reuters via Yahoo News",
+      "type": "reporting",
+      "url": "https://www.yahoo.com/news/articles/us-military-suspends-hormuz-transit-082128333.html",
+      "publishedAt": "2027-01-02T08:21:00Z"
+    },
+    {
+      "id": "s3",
+      "title": "The Latest: Iran war reignited with new strikes from US and Israel",
+      "publisher": "Associated Press via News4Jax",
+      "type": "reporting",
+      "url": "https://www.news4jax.com/news/world/2027/01/02/the-latest-iran-war-reignited-with-new-strikes-from-us-and-israel/",
+      "publishedAt": "2027-01-02T05:24:00Z"
+    },
+    {
+      "id": "s4",
+      "title": "Iran live updates: US, Israel launch fresh strikes on Iran",
+      "publisher": "ABC News (Australia)",
+      "type": "reporting",
+      "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+      "publishedAt": null
+    },
+    {
+      "id": "s5",
+      "title": "Oil prices expected to surge further after latest strikes on Iran",
+      "publisher": "The National",
+      "type": "reporting",
+      "url": "https://thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran",
+      "publishedAt": null
+    },
+    {
+      "id": "s6",
+      "title": "US and Israel resume war on Iran, oil jumps more than 10% in weekend trading",
+      "publisher": "Stock Analysis",
+      "type": "reporting",
+      "url": "https://stockanalysis.com/news/us-israel-resume-iran-war-oil-jumps",
+      "publishedAt": null
+    },
+    {
+      "id": "s7",
+      "title": "Oil-linked crypto futures surge on Hyperliquid after US-Israel strikes on Iran",
+      "publisher": "Investing.com via Yahoo Finance",
+      "type": "reporting",
+      "url": "https://au.finance.yahoo.com/news/oil-linked-crypto-futures-surge-104812586.html",
+      "publishedAt": "2027-01-02T10:48:00Z"
+    },
+    {
+      "id": "s8",
+      "title": "US-Israel Strikes on Iran Hit Crypto With Wall Street Closed",
+      "publisher": "Coindoo",
+      "type": "commentary",
+      "url": "https://coindoo.com/us-israel-strikes-on-iran-hit-crypto-with-wall-street-closed/",
+      "publishedAt": null
+    },
+    {
+      "id": "s9",
+      "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+      "publisher": "Al Jazeera",
+      "type": "reporting",
+      "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+      "publishedAt": null
+    },
+    {
+      "id": "s10",
+      "title": "Wall Street ends narrowly mixed, trading volatile after air strikes on Iran",
+      "publisher": "Reuters via SRN News",
+      "type": "reporting",
+      "url": "https://srnnews.com/wall-street-futures-slide-as-middle-east-conflict-escalates/",
+      "publishedAt": null
+    },
+    {
+      "id": "s11",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq avoid steep sell-off as oil spikes amid early Iran fallout",
+      "publisher": "Yahoo Finance",
+      "type": "reporting",
+      "url": "https://uk.finance.yahoo.com/news/stock-market-today-dow-sp-500-nasdaq-avoid-steep-sell-off-as-oil-spikes-amid-early-iran-fallout-210209121.html",
+      "publishedAt": null
+    },
+    {
+      "id": "s12",
+      "title": "US stocks swing through another shaky day as oil prices keep climbing",
+      "publisher": "Associated Press via Click2Houston",
+      "type": "reporting",
+      "url": "https://www.click2houston.com/business/2026/03/30/asian-shares-decline-as-oil-prices-soar-amid-the-war-in-iran-echoing-last-weeks-wall-street-drop/",
+      "publishedAt": null
+    },
+    {
+      "id": "s13",
+      "title": "US stocks rally and return to where they were before the US-Iran war",
+      "publisher": "Associated Press via Yahoo Finance",
+      "type": "reporting",
+      "url": "https://finance.yahoo.com/sectors/energy/articles/oil-prices-resume-climb-asian-035441278.html",
+      "publishedAt": null
+    },
+    {
+      "id": "s14",
+      "title": "Tesla Q4 2026 Deliveries: 483,901 Cars Would Make 2026 a Record Year, and Analysts Are Split on Whether It Gets There",
+      "publisher": "Learn My EV",
+      "type": "commentary",
+      "url": "https://www.learnmyev.com/post/tesla-q4-2026-deliveries-483901-record-year-forecast",
+      "publishedAt": null
+    },
+    {
+      "id": "s15",
+      "title": "Upcoming Economic Releases and Events: Dec 28, 2026 - Jan 08, 2027",
+      "publisher": "TD Economics",
+      "type": "reporting",
+      "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-24/upcoming.htm",
+      "publishedAt": null
+    },
+    {
+      "id": "s16",
+      "title": "Barkin Speaking to Raleigh Chamber on January 6",
+      "publisher": "Federal Reserve Bank of Richmond",
+      "type": "primary",
+      "url": "https://www.richmondfed.org/press_room/media_advisories/2026/20261222_barkin_raleigh",
+      "publishedAt": null
+    },
+    {
+      "id": "s17",
+      "title": "Stock Market Today, December 31, 2026: S&P 500 Falls for a Fourth Month in a Row",
+      "publisher": "StockTitan",
+      "type": "reporting",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+      "publishedAt": null
+    },
+    {
+      "id": "s18",
+      "title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+      "publisher": "Associated Press via The Northern Virginia Daily",
+      "type": "reporting",
+      "url": "https://www.nvdaily.com/associated_press_national/markets-slide-oil-prices-soar-and-treasury-yields-tick-higher-to-close-out-a-turbulent/article_9a07055d-f2f8-5293-bf26-d79f79202ad1.html",
+      "publishedAt": "2026-12-31T22:44:00Z"
+    },
+    {
+      "id": "s19",
+      "title": "Week Ahead: US Jobs Report, ISM and Eurozone Inflation Open 2027 Trading",
+      "publisher": "FX Leaders",
+      "type": "commentary",
+      "url": "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/",
+      "publishedAt": null
+    },
+    {
+      "id": "s20",
+      "title": "10-Year Treasury Yield Ends 2026 at 5.2%: Fed Hike Odds 85%",
+      "publisher": "Pomegra",
+      "type": "commentary",
+      "url": "https://pomegra.io/news/10-year-treasury-yield-ends-2026-at-52-fed-hike-odds-85",
+      "publishedAt": null
+    },
+    {
+      "id": "s21",
+      "title": "ISM PMI Reports release dates",
+      "publisher": "Institute for Supply Management",
+      "type": "primary",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "publishedAt": null
+    },
+    {
+      "id": "s22",
+      "title": "Release schedule, January 2027",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "type": "primary",
+      "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+      "publishedAt": null
+    },
+    {
+      "id": "s23",
+      "title": "Jefferies to Release its Fourth-Quarter and Annual 2026 Financial Results on January 6, 2027",
+      "publisher": "Jefferies via Business Wire / Morningstar",
+      "type": "primary",
+      "url": "https://www.morningstar.com/news/business-wire/20261216099358/jefferies-to-release-its-fourth-quarter-and-annual-2026-financial-results-on-january-6-2027",
+      "publishedAt": null
+    },
+    {
+      "id": "s24",
+      "title": "FOMC meeting calendars, statements and minutes",
+      "publisher": "Federal Reserve",
+      "type": "primary",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "publishedAt": null
+    },
+    {
+      "id": "s25",
+      "title": "NYSE Group holiday and early closings calendar, 2026 to 2028",
+      "publisher": "Intercontinental Exchange",
+      "type": "primary",
+      "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/",
+      "publishedAt": null
+    },
+    {
+      "id": "s26",
+      "title": "Constellation Brands to Report Third Quarter Fiscal 2027 Results on January 6, 2027, After Market Close",
+      "publisher": "Constellation Brands via Finviz",
+      "type": "primary",
+      "url": "https://finviz.com/news/432568/constellation-brands-to-report-third-quarter-fiscal-2027-financial-results-on-january-6-2027-after-market-close-and-host-conference-call-on-january-7-2027-at-8-00-am-et",
+      "publishedAt": null
+    },
+    {
+      "id": "s27",
+      "title": "Conagra Sets Jan. 6 Release for Fiscal 2027 Second-Quarter Results",
+      "publisher": "EconoTimes",
+      "type": "reporting",
+      "url": "https://econotimes.com/Conagra-Sets-Jan-6-Release-for-Fiscal-2027-Second-Quarter-Results-1783343",
+      "publishedAt": null
+    },
+    {
+      "id": "s28",
+      "title": "Tehran stocks plunge as renewed war rattles Iranian markets",
+      "publisher": "Iran International",
+      "type": "reporting",
+      "url": "https://www.iranintl.com/en/202701028928",
+      "publishedAt": null
+    }
+  ]
+}

@@ -329,6 +329,43 @@
         "relative-strength",
         "futures-contract"
       ]
+    },
+    {
+      "id": "sell-at-the-open-on-war-news",
+      "date": "2027-01-02",
+      "title": "War broke out over the weekend. Should you sell as soon as markets open?",
+      "prompt": "The strikes on Iran came after Thursday's close (Dec. 31), when SPY was $723.41, the VIX was 17.69 and the 10-year yield was 5.21%. This has happened once before: the war began on Saturday, Feb. 28, 2026, and stocks reopened on Monday, March 2.",
+      "claim": "Stocks are going to drop on Monday. I should sell at the open, before it gets worse.",
+      "why": [
+        {
+          "point": "By the open, the news is already in the price.",
+          "explain": "Everyone has had the weekend to read the same headlines. If stocks gap lower, you sell after the drop, not before it."
+        },
+        {
+          "point": "Last time, the open was a poor guide to the day.",
+          "explain": "On March 2, the S&P 500 opened about 1% lower. It closed up 0.04%, at 6,881.60."
+        },
+        {
+          "point": "Part of the fear was right, though.",
+          "explain": "The index kept sliding for weeks. By March 30 it was at 6,343.72, 7.8% below its March 2 close. A calm first day did not mean the danger was over."
+        },
+        {
+          "point": "Getting out is only half of the decision.",
+          "explain": "By April 13 the S&P 500 was back at 6,886.24, above its March 2 close. Someone who sold also had to choose when to buy back, while the news was still bad."
+        }
+      ],
+      "betterChecks": [
+        "Watch oil and the 10-year yield, not only stocks. Before the first strikes the yield was 3.97%. It is now 5.21%, so there is less room for another inflation scare. This time could go worse.",
+        "Compare the open with the close on Monday. A weak open and a strong close tells a different story from a slide that lasts all day.",
+        "Ask when the money is needed. Cash needed within a year or two should not depend on what stocks do on Monday, war or no war."
+      ],
+      "rule": "One past example shows what can happen, not what will. If a headline can change the plan, the plan was probably taking too much risk already.",
+      "terms": [
+        "price-gap",
+        "volatility",
+        "risk-off",
+        "supply-shock"
+      ]
     }
   ]
 }
